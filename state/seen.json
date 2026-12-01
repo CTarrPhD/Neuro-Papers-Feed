@@ -1,40 +1,5 @@
 {
  "items": {
-  "https://www.biorxiv.org/content/10.64898/2026.11.12.766207v1?rss=1": {
-   "title": "Complex Spatial and Temporal Organization of Functional Brain Networks",
-   "source": "bioRxiv Neuroscience",
-   "published": "2026-11-14T00:00:00+00:00",
-   "summary": "Recent research exploring brain-behavior associations has relied on the language of complex systems to understand how stable behavioral individual differences emerge from brain function. At the same time, advances in neuroimaging have provided greater insight into both the topological and temporal properties of macroscale cortical networks. These new approaches offer a potential avenue for understanding how functional activity in the brain might behave in a manner that aligns with complex-systems interpretations of psychological traits. The present study used resting-state data from the Human Connectome project (N = 994) to explore associations between the spatial and temporal features of fu",
-   "first_seen": "2026-11-15"
-  },
-  "https://doi.org/10.1016/j.neurobiolaging.2026.11.002": {
-   "title": "Effects of temporal and parietal cortex non-invasive brain stimulation on memory in healthy older adults, Mild Cognitive Impairment, and Alzheimer's Disease: a systematic review and meta-analysis",
-   "source": "Neurobiology of Aging",
-   "published": "2026-11-15T07:15:00+00:00",
-   "summary": "",
-   "first_seen": "2026-11-15"
-  },
-  "https://www.nature.com/articles/s41598-026-80232-7": {
-   "title": "Alzheimer’s disease fMRI image classification and hippocampal region detection using faster R-CNN deep learning algorithm",
-   "source": "Scientific Reports (Neuroscience)",
-   "published": "2026-11-15T00:00:00+00:00",
-   "summary": "",
-   "first_seen": "2026-11-15"
-  },
-  "https://www.nature.com/articles/s41598-026-79817-z": {
-   "title": "Cortical activation during hand grasping in Parkinson’s disease with different motor onset sides: an fNIRS study",
-   "source": "Scientific Reports (Neuroscience)",
-   "published": "2026-11-15T00:00:00+00:00",
-   "summary": "",
-   "first_seen": "2026-11-15"
-  },
-  "https://www.nature.com/articles/s41598-026-77542-1": {
-   "title": "ParkMultiNet combines MRI and speech data for multimodal Parkinson’s disease classification",
-   "source": "Scientific Reports (Neuroscience)",
-   "published": "2026-11-14T00:00:00+00:00",
-   "summary": "",
-   "first_seen": "2026-11-15"
-  },
   "https://www.nature.com/articles/s41593-026-02498-4": {
    "title": "Distinct prelimbic microcircuits control sensory and affective dimensions of neuropathic pain",
    "source": "Nature Neuroscience",
@@ -8091,61 +8056,1020 @@
    "published": "2026-11-28T00:00:00+00:00",
    "summary": "Highlights -NRP1 enhances the in vitro barrier function of endothelial cells -This role of NRP1 requires the presence of the PDZ-interacting domain -Peroxidase proximity biotinylation allows identification of proteins differentially localised with WT or {Delta}PDZ NRP1 -NRP1 WT is proximal to junction-related proteins with the potential to disrupt established junctions -We propose that in the absence of VEGF-A, NRP1 is present in a PDZ-dependent complex which prevents disruption of endothelial junctions In the endothelium, neuropilin 1 (NRP1) is classically viewed as a co-receptor for vascular endothelial growth factor receptor 2 (VEGFR2), a pro-permeability, pro-angiogenic tyrosine kinase. ",
    "first_seen": "2026-11-29"
+  },
+  "https://www.nature.com/articles/s41593-026-02508-5": {
+   "title": "Chronically activated microglia restrict the reactivation of latent viral infection at the expense of neuronal synaptic connectivity",
+   "source": "Nature Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Nature Neuroscience, Published online: 30 November 2026; doi:10.1038/s41593-026-02508-5 Keeping a dormant brain virus in check may come at a cost. In mice, the brain’s immune cells stay on alert to control the infection, but the ongoing defense also damages connections between brain cells, making learning and remembering more difficult.",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.28.769911v1?rss=1": {
+   "title": "Head-direction cells align with hippocampal sleep replay",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Hippocampal replay during sleep is instrumental for memory, but how its intrinsically organized content relates to upstream inputs remains unclear. Using simultaneous thalamic and hippocampal recordings in mice, we show that head-direction cells fire immediately before hippocampal neurons during sleep. After, but not before, an experience, they reactivate with hippocampal neurons and point along the replayed path. Thus, the head-direction system may orient memory replay during sleep.",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.28.769887v1?rss=1": {
+   "title": "Remember to forget: Balancing retention and clearance in working memory",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Parametric working memory, the ability to hold a continuous stimulus feature like orientation or location over a delay, supports executive control, but its neural mechanisms remain debated. Both persistent neural activity and short-term plasticity have been implicated in maintaining these memories. In delayed estimation tasks, stimulus-tuned neurons form activity bumps in feature space with a delay-period peak that predicts the subject's response. Yet memory does not reset cleanly between trials, and the mechanisms that steer delay representations leave traces that shape future encoding. Serial biases range from strongly attractive to repulsive across tasks and conditions, suggesting that no",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769823v1?rss=1": {
+   "title": "Reasoning under ambiguity in transitive inference with meta-learned plastic networks",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Transitive inference (TI) is usually studied with items that the learner can always identify. We ask what a network that learns orderings from experience does when it cannot tell two items apart. We use the meta-learned plastic recurrent network of Miconi and Kay (MK), which learns a new ordering within an episode through neuromodulated Hebbian plasticity, and replace its random item codes with a structured code in which any two items can be made exactly indistinguishable. MK's network, which never saw ambiguity during meta-training, stays accurate when the ambiguity leaves the answer determined (96.64%). Where the answer is undetermined, any agent scores 50% on average by construction, and ",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769761v1?rss=1": {
+   "title": "Statistical receptive fields in the auditory system",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Many aspects of perception involve statistics that summarize information over time. Such statistics must be computed over some temporal extent. To probe for receptive fields that might constrain this temporal extent, we measured discrimination of auditory summary statistics for different stimulus durations. Regardless of the statistic being discriminated, performance improved with duration but then approached an asymptote, suggestive of obligatory limits on the extent of integration. However, the duration at which the asymptote occurred was different for different statistics, ranging from hundreds of milliseconds to as long as several seconds. A model incorporating statistic-specific integra",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769746v1?rss=1": {
+   "title": "Disruption of Dpysl2 Causes Bilateral Optic Disc Cupping in Mice",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Optic disc cupping (ODC) is a hallmark of glaucomatous optic neuropathy, which can also occur in congenital optic nerve malformations such as morning glory disc anomaly (MGDA). Although several mouse models represent ODC phenotype, they are glaucomatous models with elevated intraocular pressure (IOP) and retinal ganglion cell (RGC) degeneration. Here, we report and characterize the unexpected identification of a bilateral ODC phenotype in dCas9-SPHki/ki mice, which express the SunTag-p65-HSF1 transcriptional activation system. Fundus imaging revealed a distinct excavation surrounding the optic nerve head, and optical coherence tomography demonstrated localized retinal thinning. dCas9-SPHki/k",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.28.769900v1?rss=1": {
+   "title": "Functional connectome fingerprinting across six years of adolescence reveals a reproducible network hierarchy",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Functional connectomes contain individually distinctive patterns of brain organization, but less is known about how these signatures persist across multiple stages of development. We examined longitudinal functional connectome fingerprinting across four developmental time points across six years using resting-state fMRI data from the Adolescent Brain Cognitive Development (ABCD) Study. Primary analyses included 157 participants with Gordon-parcellated functional connectivity matrices available at all four visits. Whole-connectome fingerprinting identified individuals by correlating each participant's connectivity pattern at one visit with all participants at another. Network-level analyses u",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.28.769646v1?rss=1": {
+   "title": "Allele-specific paired CRISPR excision of C1QTNF5 restores RPE function in Late-Onset Retinal Degeneration",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Late-onset retinal degeneration (L-ORD) is a rare autosomal dominant retinal disease with no available treatments, caused by pathogenic variants in C1QTNF5 that leads to progressive retinal pigment epithelium (RPE) dysfunction and subsequent vision loss. Due to the dominant-negative nature of C1QTNF5 pathogenic variants, selective disruption of the mutant allele may represent a viable therapeutic strategy. Here, we identified shared and targetable single nucleotide variants in a cohort of patients with L-ORD and designed an allele-specific multiplex CRISPR approach to excise the mutant C1QTNF5 allele. In patient-derived induced pluripotent stem cell (iPSC) lines carrying the prevalent p.Ser1",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.768421v1?rss=1": {
+   "title": "A multiscale state space for regional BOLD activity on the structural connectome: application to concurrent TMS-fMRI",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Regional BOLD activity reflects spatial patterns supported by the structural connectome, but regional measures rarely describe how these structural scales combine within a region. We introduce an interpretable framework for regional multiscale BOLD organization. Graph filters decompose each parcel's signal into broad, middle and fine structural scales, and at every eligible frame three coordinates describe how the scales combine: how closely their phases are aligned, how unevenly their amplitude is distributed and whether it leans toward fine or broad scales. Each parcel's trajectory is summarized by its centroid, distribution, spread and movement. We applied it to 145 participants scanned a",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.26.769606v1?rss=1": {
+   "title": "Causal inference from noisy partial observations of linear stochastic systems via observable subspace inclusion",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Causal inference from neural time series is confounded by correlations induced by hidden common inputs, a problem especially acute in neuroscience because the full set of variables shaping neural activity is rarely accessible. Prediction-based methods such as Granger causality can therefore falsely attribute such dependencies to causal influence. In contrast, delay coordinate reconstruction, closely connected to observability in control theory, offers an alternative approach. The basic principle is that, in deterministic systems, downstream delays can reconstruct upstream state, but not generally vice versa. This asymmetry in reconstructability provides a signature of causality and underlies",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769755v1?rss=1": {
+   "title": "Engram neurons retain a causal role in memory retrieval for up to one year",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Neural representations change over time, raising questions about how memories persist. Using activity-dependent tagging, we labeled neurons recruited during fear learning and examined their contribution to memory across extended retention intervals. Optogenetic inhibition and activation revealed that amygdala and hippocampal engram neurons retain a causal role in memory expression for up to one year, even as the neural circuits supporting memory evolve over time.",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.28.769925v1?rss=1": {
+   "title": "Firing Rate Homeostasis Supports Spike-based Learning Through Irregular Spiking",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Neuronal activity in the mammalian forebrain is characterized by irregular spiking at low baseline rates, which are maintained by \"homeostatic\" plasticity of synapses and excitability. This homeostatic plasticity is similar to regularization in machine learning, where auxiliary losses that minimize neural networks' activity improve their performance and generalization abilities. Whether homeostatic plasticity serves a similar function in networks of neurons that communicate with spikes, rather than scalar rates, remains unknown. To investigate the interplay between homeostatic plasticity, spiking statistics, and learning, we trained spiking neural networks to perform reinforcement learning t",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.28.769855v1?rss=1": {
+   "title": "Event-based machine-learned reduction of biophysically detailed neuron models",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Biophysically detailed neuron models preserve details that enable insights into neural mechanisms and possible interventions, but this introduces computational costs that make scaling them to large networks where functional outcomes arise impractical. Instead of traditional differential equation-based simulation, we propose a new strategy to help bridge these two competing goals. In our strategy, a bidirectional LSTM (or bidirectional GRU) is trained on biophysical simulation experiments to produce an embedding of recent stimuli and spiking history which is used by a multilayer perceptron (MLP) to predict spike presence and spike times. For biophysical models of moderate complexity or more t",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769286v1?rss=1": {
+   "title": "Impaired Proteostasis and 4-phenylbutyrate-based Restoration in GABRG2 Associated Epileptic Encephalopathy",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Objective: GABAA receptor subunit gene mutations are frequently associated with epilepsy including Dravet syndrome. We previously identified that 4-phenylbutyrate (PBA) alone or in combination with Diazepam can effectively enhance GABAergic neurotransmission and mitigate seizures in Gabrg2+/Q390X knockin mice. Here we report on a novel disease mechanism, impaired proteostasis and PBA-based restoration. Methods: We used both cell and mouse models expressing the mutant {gamma}2(Q390X) subunit as our model system. We determined the proteasome activity, chaperone expression in both total and different cellular compartments such as endoplasmic reticulum (ER) and cytosol with sucrose discontinuous",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.28.769918v1?rss=1": {
+   "title": "A behavioral, pupillometry and EEG dataset from rats performing an auditory-visual attentional set-shifting task",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Attentional set-shifting tasks ask how an animal discovers that a stimulus feature it has learned to ignore now predicts reward. We describe trial-resolved behavior from 40 male Lister Hooded rats that performed a Go/NoGo set-shifting task while head-fixed on a self-propelled treadmill. In the main task, each trial paired a pure tone with a drifting grating. At each unannounced shift, both tones and both gratings changed. The reward-predictive modality stayed the same in an intra-dimensional shift (IDS) and switched in an extra-dimensional shift (EDS). The dataset comprises 671,835 trials across 1,134 sessions from 40 rats, including 115 stimulus shifts (63 IDS and 52 EDS). Trial identities,",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769754v1?rss=1": {
+   "title": "Body-to-brain signaling architecture revealed by X-ray-based trigeminal projectome reconstruction",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Understanding the relationships of body and brain requires wire-by-wire tracing of sensory afferents from periphery to brain1-4; this challenge is rarely met in mammals because centimeter-long distances are involved. Here, we confronted this by reconstructing the body-to-brain projectome of trigeminal vibrissa innervation through multiscale X-ray imaging at two synchrotron sources. Nerve, ganglion and brainstem showed strict vibrissa-to-vibrissa but not within-vibrissa topography. We observed a highly stereotyped axonal architecture of axon diameters and Ranvier node spacing along the body-to-brain path. Ranvier nodes were closely spaced and estimated conduction velocity was low in the folli",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769766v1?rss=1": {
+   "title": "Novelty Reveals Functionally Distinct Hippocampal Inhibitory Populations",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Systems that integrate new information with existing knowledge must balance plasticity and stability. One solution may be segregated circuits specialized for either stability or plasticity. To probe circuit structure during learning, we imaged neuronal activity as mice moved from a familiar virtual environment to a new one, focusing on parvalbumin-expressing (PV+) interneurons, which provide powerful somatic inhibition. Average PV+ activity decreased on first exposure to the new environment, but modulation varied widely across cells. We split the population into \"highly suppressed\" and \"less suppressed\" cells. Strikingly, cells that would become highly suppressed were already strongly correl",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.768408v1?rss=1": {
+   "title": "Mitigating Mustard Vesicant-Induced Corneal Injury via Topical Oxygen Emulsion: Targeting Hypoxia, Mitochondrial Dysfunction and Inflammation",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Purpose: Mustard vesicants, sulfur and nitrogen mustard (NM) are chemical weapons that can cause blindness without effective treatment. This study characterizes NM-induced ocular changes, investigates metabolic and mitochondrial dysfunction, and explores hypoxia-inducible factor (HIF) signaling in a murine NM keratopathy model. Additionally, it evaluates the therapeutic potential of topical supersaturated oxygen emulsion (SSOE) in mitigating this injury. Methods: A murine model of NM keratopathy was developed via the topical application of NM (3 L of 5 mg/mL) to the cornea for 5 minutes, and disease progression was evaluated using slit-lamp biomicroscopy, OCT, corneal fluorescein staining, a",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.28.769848v1?rss=1": {
+   "title": "Decoding Genetic and Environmental Influences on Brain Areas through Multilayer Connectomics",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "The human connectome is a complex, multiscale system comprising anatomically constrained white-matter tracts (structural connectivity; SC) and dynamic macroscale neural interactions (functional connectivity; FC). Traditional connectomic twin studies evaluate pair similarity using one-dimensional edge vector correlations or univariate graph metrics computed on isolated single-subject networks, discarding higher-order topological alignment and tensor-level relationships between twin connectomes. Here, we investigate the genetic architecture of human connectomes by formalizing each twin pair from the Human Connectome Project twin pairs (83 pairs, 166 individuals: 56 monozygotic, 27 dizygotic) a",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.23.768718v1?rss=1": {
+   "title": "Breathing interoception of the anterior cingulate cortex in common marmosets",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Breathing links brainstem homeostatic circuits with cortical interoceptive processing: its fundamental rhythm is generated in the brainstem, continuously monitored by the suprabrainstem regions, and rapidly modulated by emotionally salient states [1-10]. Although the anterior cingulate cortex (ACC) has been implicated in autonomic control and the affective representation of bodily states, its causal role in regulating respiratory states remains unknown [11-14]. Here, we show that early-life disruption of the ACC in common marmosets selectively blunts the ventilatory response to a fear-evoking stimulus later in development, while preserving the overall pattern of breathing dynamics. These fin",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.19.767925v1?rss=1": {
+   "title": "Sex- and Cell Type-Specific Mitochondrial Drug Responses in Patient-Derived Models of Sporadic Alzheimers Disease",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Alzheimers disease (AD) is associated with mitochondrial dysfunction, yet therapeutic discovery has often overlooked cell-type-specific vulnerabilities and biological sex. We performed a high-throughput screen of a mitochondrial-targeted library in induced pluripotent stem cell (iPSC)-derived neurons and astrocytes from AD and age/sex-matched non-demented (ND) donors. Oxygen consumption rate (OCR) was used as the primary functional readout, with screening performed separately in male and female cells. Male and female AD neurons exhibited impaired mitochondrial respiration across complexes I-IV, whereas astrocytes displayed divergent phenotypes characterized by reduced respiration in males an",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.25.769127v1?rss=1": {
+   "title": "Deep mutational scanning reveals a shared glycine packing constraint underlying amyloid fibril formation",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Amyloid fibrils formed from unrelated proteins adopt diverse folds, yet all consist of identical subunits stacked in register along the fibril axis. Whether this universal architecture imposes common constraints on amino-acid identity has remained unknown. Here, we identify a sequence-independent packing constraint imposed by fibril architecture and use it to predict substitutions that block assembly. Using aggregation-coupled deep mutational scanning, we measured the effects of every amino-acid substitution in -synuclein on aggregation and abundance. Suppressors clustered at two fibril-core glycines, Gly68 and Gly73, where all substitutions reduced aggregation; G68E and G73C were the strong",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.22.768460v1?rss=1": {
+   "title": "Investigating the composition of motor volleys directed to the hand through microneurography during transcranial magnetic stimulation of the motor cortex",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "IntroductionCorticospinal volleys (CSV) induced by transcranial magnetic stimulation (TMS) of the primary motor cortex (M1) have been previously recorded via epidural spinal electrodes. Here we sought to determine whether individual components of CSVs - early waves evoked by direct excitation of pyramidal tract neurones (D-waves) and later waves generated by indirect excitation via interneurons (I-waves) - could be recorded from peripheral nerve in the upper arm via microneurography. MethodA tungsten microelectrode was inserted into the ulnar or median nerve of the upper arm in eleven participants and directed into a fascicle supplying intrinsic hand muscles, confirmed by evoked muscle twitc",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.24.768659v1?rss=1": {
+   "title": "A mesoscale cortical lattice",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Graph-theoretic analyses of functional connectivity have informed our understanding of cortical network architecture primarily at the macroscale of cortical parcels. To gain insights into whole-brain, near-mesoscale organization, we examined vertex-level resting-state fMRI correlation matrices, focusing on strong, short-range (3-20 mm) functional connections. In 151 Human Connectome Project 7T subjects, these connections reveal a partition between posterior-central and prefrontal cortex along a belt of regions anterior to the central sulcus. The posterior-central block is characterized by dense local connectivity and hierarchical organization (lattice cortex), whereas prefrontal connectivity",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.25.768835v1?rss=1": {
+   "title": "Astrocyte mitochondrial dysfunction and maladaptive lactate supply in multiple sclerosis",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Disruption of metabolic functions underlies the complex responses of astrocytes to neuroinflammation. However, the bioenergetic implications of astrocyte dysfunction in the demyelinating neurodegenerative context of multiple sclerosis remain poorly understood. Here, we investigated the features and mechanistic basis of astrocyte metabolic reprograming in autoimmune demyelinating disease in terms of mitochondrial dysfunction and lactate supply. Ultrastructural analysis revealed that the induction of experimental autoimmune encephalomyelitis (EAE) increased the numbers and reduced the size of mitochondria in cortical astrocytes. Interestingly, we found that astrocytes purified from the brain o",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.23.768676v1?rss=1": {
+   "title": "Nanofabricated ultraflexible electrodes for chronic, high-density neural recording and stimulation",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Flexible neural probes enable stable, long-term recording and stimulation with minimal tissue disruption, but their electrode density and channel count remain limited. Here, we report an electron-beam lithography (EBL) manufacturing strategy for ultraflexible polymer probes that increases channel density by over tenfold, accommodating up to 512 channels within a cross-sectional area of 240 {micro}m2. These high-density probes improve single-unit isolation, resolve functional connectivity, and enable months-long tracking of neuronal ensembles. Combined intracortical microstimulation and simultaneous recordings further enable spatially selective modulation and mapping of local microcircuits. W",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.30.769001v1?rss=1": {
+   "title": "Transformation of orientation coding along the ventral visual system",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Orientation is typically considered a low-level feature processed in primary visual cortex (V1). Yet in natural images, some orientations carry more useful cues for behavior than others. For example, identifying upright faces relies preferentially on horizontally-oriented face information. The high-level face-preferring fusiform face area (FFA) also responds most strongly to horizontal orientations in upright faces. This suggests that low-level features are not discarded at higher stages, as assumed by feedforward pooling models, but transformed to support behavior. How this transformation unfolds along the visual hierarchy remains unclear. Using fMRI and representational similarity analysis",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.29.770082v1?rss=1": {
+   "title": "Exploring neutrophil extracellular vesicles and astrocyte morphology in the CVN Mouse Model",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Neuroinflammation is an important contributor to Alzheimers Disease (AD) pathology. Although previous studies showed neutrophil recruitment to the AD brain to be critical to disease progression, their interaction with astrocytes in AD is still unclear. In this project, we used the APPSwDI-Nos2-/- (CVN) mouse model of amyloidosis to characterize the interaction and potential effect of neutrophils infiltration on astrocytes in disease progression. Brain characterization of the CVN mouse showed abundant presence of neutrophil particles reminiscent of neutrophil-derived extracellular vesicles (nEVs). nEVs are bioactive vesicles that carry proteins and genetic material, influencing immune and inf",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.29.770025v1?rss=1": {
+   "title": "Suppressing retinal ganglion cell hyperactivity improves rod-driven signal fidelity during photoreceptor degeneration",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Spontaneous hyperactivity of retinal ganglion cells (RGCs) is generally thought of as a pathological outcome of photoreceptor loss that results in an increase in background noise and therefore corrupts the retinal output signals on which many novel therapies (gene, cell, prosthetic and optogenetic) are predicated. This view is based almost entirely on data from fast-degenerating models recorded once rod loss is complete and thus describes cone-driven signaling at late-stage disease. We have now recorded rod-driven RGC responses during slow degeneration in P23H rhodopsin knock-in mice crossed onto a Gnat2-/- background in which the cones are structurally intact but do not generate any light r",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.30.769874v1?rss=1": {
+   "title": "Distinct and common motor and auditory predictive correlates during cue-outcome ‎association learning",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "The ability to predict the sensory consequences of movements is a crucial component of goal-directed behavior. A central question in predictive processing is whether the brain relies on a domain-general mechanism or whether modality-specific predictive mechanisms exist. We used EEG (n = 30) and a de-novo learning task to compare neural activity associated with learning motor-visual and auditory-visual associations. Participants learned to associate either button-presses or tones with corresponding visual stimuli presented 500ms later. With respect to learning, we find less negative EEG signal during the delay period, as the association between predictor and visual stimulus strengthened. Whil",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.24.768162v1?rss=1": {
+   "title": "Movement during path integration discriminates age in a virtual-reality navigation task",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Healthy ageing brings about changes in our cognitive capabilities and how we interact with our environment. These changes are particularly evident in the way we approach complex tasks of daily living such as navigation. To understand how ageing affects different cognitive processes underlying navigation, we built a virtual reality task where 54 participants (ages 18-84) navigated a maze-like environment. They were then asked to point to their start locations and the locations of hidden distal landmarks. We computed error metrics based on the accuracy of their responses, and also tracked the continuous position and orientation of their head, hand and virtual body. Metrics indicative of path i",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.11.29.26369232v1?rss=1": {
+   "title": "Limited Predictive Value of α-Synuclein Seed Amplification Assay Time-to-Threshold for Cognitive Decline in Parkinson's Disease",
+   "source": "medRxiv Neurology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Background: Cognitive decline (CD) is a major source of disability in Parkinson disease (PD). Whether time to threshold (TTT) in the cerebrospinal fluid (CSF) -synuclein seed amplification assay (Syn-SAA) predicts CD remains uncertain. This study assessed its association with CD and incremental predictive value beyond CSF biomarkers. Methods: This longitudinal cohort study used data from the Parkinson's Progression Markers Initiative (PPMI), including demographics and baseline CSF biomarkers: Syn-SAA TTT, amyloid-{beta}1-42, total tau, phosphorylated tau 181, and -synuclein. First, Cox proportional hazards models assessed whether fast baseline TTT was associated with incident CD (MoCA[≤] 21)",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.11.28.26368855v1?rss=1": {
+   "title": "Assisting the Radiologist: Lateralizing MRI Negative Temporal Lobe Epilepsy Using Deep Learning",
+   "source": "medRxiv Neurology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Objective: In temporal lobe epilepsy (TLE), MRI is read qualitatively by a radiologist, sometimes assisted by quantitative hippocampal volumetry. However, up to half of patients are read as negative for mesial temporal sclerosis (MTS). We assessed whether vision AI models (convolutional neural networks; CNN) could identify lateralizing imaging features concordant with the seizure focus when both radiological readings and hippocampal volumetry are negative, and whether an advanced AI model improves performance in MTS-negative cases specifically. Methods: We analyzed 3204 T1-weighted scans (1071 left-TLE, 777 right-TLE, 1356 controls) from 28 institutions on five continents. Patients were part",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.11.29.26369206v1?rss=1": {
+   "title": "A retrospective EEG analysis for quantitative markers of poor neurological outcome post subarachnoid hemorrhage",
+   "source": "medRxiv Neurology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Objective: Identification of secondary complications post aneurysmal arachnoid hemorrhage (aSAH) remains one of the major challenges and hinders favorable patient outcomes. Here, we explored distinct quantitative EEG (qEEG) measures that could serve as prognostic markers of poor outcomes in aSAH patients. Methods: We analyzed EEG data (n=60) of aSAH patients admitted in Tampere University Hospital, free from sedatives effect. Nineteen EEG features related to power spectrum, nonlinearity and spectral slope were investigated. Support Vector Machine, Random Forest (RF), and Extreme Gradient Boost (XGB) classified Glasgow Outcome Scale - extended scores into good or poor (n = 32, 28) outcome. Re",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.11.29.26369220v1?rss=1": {
+   "title": "Longitudinal fixel-based analysis reveals degeneration of speech motor white matter networks in nonfluent primary progressive aphasia",
+   "source": "medRxiv Neurology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Speech production depends on distributed white matter networks. How degeneration of these networks, however, relates to progressive motor speech impairment in primary progressive aphasia (PPA) remains unclear. Previous characterisations of white matter integrity in PPAs have largely used diffusion tensor imaging analyses. Single-orientation tensor metrics, however, cannot accurately model crossing fibres and offer limited biological specificity. Fixel-based analysis (FBA) addresses these limitations by resolving individual fibre populations within each voxel. We applied whole-brain FBA, with a two-stage longitudinal slope approach, to characterise fibre-specific degeneration in the nonfluent",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.11.25.26369003v1?rss=1": {
+   "title": "Real-time Detection of Blast Overpressure Effects on Human Brain Function Using Portable Electroencephalography",
+   "source": "medRxiv Neurology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Repeated low-level blast exposure (LLBE) is associated with cognitive, psychological, and physical symptoms, but evidence of its immediate effects on brain function is lacking. We hypothesized that portable electroencephalography (EEG) detects real-time changes in brain function associated with LLBE. Twelve law enforcement personnel experienced a mean of 11 blasts during a 5-day breaching course (maximum, 3.1 psi). EEG was recorded via headphones before and after breaching and with a portable headset during breaching. Symptoms were monitored using the Neurobehavioral Symptom Inventory (NSI), and balance, reaction time, and working memory were tested via a mobile app. Primary outcomes were ch",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.11.28.26369189v1?rss=1": {
+   "title": "Antibiotic-induced microbial amino acid biosynthesis interferes with intestinal drug absorption",
+   "source": "medRxiv Neurology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Despite the clinical implications of drug-drug interactions (DDIs), their ability to be influenced by the gut microbiome remains unknown. Here, we describe a microbiome-dependent pathway by which the antibiotic rifaximin reduces levodopa (L-dopa) bioavailability, a cornerstone of Parkinson's disease (PD) treatment. Rifaximin altered the gut microbiota in PD patients and the 6-hydroxydopamine PD mouse model. Rifaximin ameliorated L-dopa-induced dyskinesias, consistent with a microbiota-dependent decrease in circulating L-dopa. Metagenomic and fasting experiments suggest that rifaximin enhances microbial amino acid biosynthesis, thereby increasing amino acids that compete with L-dopa for absor",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.11.28.26369194v1?rss=1": {
+   "title": "Does Nucleus Basalis-Network Functional Connectivity Explain Cognition in Parkinson's Disease Beyond Structural and Free-Water Imaging?",
+   "source": "medRxiv Neurology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Background: The nucleus basalis of Meynert (Ch4) supplies most cortical cholinergic innervation, including regions supporting attention and executive functions. Previous studies linked lower Ch4 gray-matter density (GMD) and higher free water (FW) to cognitive impairment in Parkinson's disease (PD), but the added value of Ch4 functional connectivity (FC) remains unclear. Objectives: To map Ch4 FC across PD cognitive groups and test whether FC adds to Ch4 GMD and FW in explaining differences in global cognition. Methods: This cross-sectional study included 81 PD participants (37 with normal cognition, 34 with mild cognitive impairment, 10 with dementia); 16 healthy controls served as a descri",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.11.29.26369237v1?rss=1": {
+   "title": "Mechanical Thrombectomy for Large Vessel Occlusion in Patients with Active or Remote Cancer: A Single-Center Descriptive Analysis",
+   "source": "medRxiv Neurology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Introduction: Whether active versus remote cancer influences outcomes after endovascular thrombectomy for large vessel occlusion (LVO) stroke remains incompletely characterized. We compared outcomes between patients with active and remote malignancy in a single-center cohort. Methods: We retrospectively studied all patients with a history of malignancy who underwent thrombectomy for acute LVO stroke at our institution between June 2024 and January 2026. Active cancer was defined as diagnosis within one year, ongoing treatment, or recurrent/metastatic disease; remote cancer as prior malignancy without active disease. The primary outcome was 90-day modified Rankin Scale (mRS) 0?2. Secondary ou",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.11.29.26369228v1?rss=1": {
+   "title": "Associations of tau, amyloid-β, α-synuclein and TDP-43 pathologies with cholinergic basal forebrain atrophy in Alzheimer's and Lewy body disease",
+   "source": "medRxiv Neurology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Objective: The cholinergic basal forebrain degenerates in Alzheimer's and Lewy body disease, in which amyloid-{beta}, tau, -synuclein and TDP-43 pathology often coexist. We asked which pathology is associated with basal forebrain atrophy when all are considered together. Methods: We measured basal forebrain volume on repeated magnetic resonance imaging in 2,968 participants. In 1,276 Alzheimer's Disease Neuroimaging Initiative participants, models entered cerebrospinal fluid -synuclein seeding status with amyloid-{beta} and tau measured in cerebrospinal fluid, plasma or positron emission tomography. In 734 autopsied National Alzheimer's Coordinating Center participants, neuropathology stages",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.11.26.26369091v1?rss=1": {
+   "title": "Provider attitudes toward precision medicine for brain arteriovenous malformations: a survey study",
+   "source": "medRxiv Neurology",
+   "published": "2026-11-29T00:00:00+00:00",
+   "summary": "Objective: Somatic KRAS and BRAF mutations drive sporadic brain arteriovenous malformations (bAVMs) through endothelial RAS-MAPK hyperactivation, suggesting opportunities for molecularly targeted treatment. We assessed cerebrovascular specialists attitudes toward precision therapies to guide patient selection and inform clinical trial design. Methods: A cross-sectional survey comprising 35 general questions and 12 case vignettes was distributed to 70 cerebrovascular specialists in October-December 2025. Mixed-effects logistic regression with a random intercept for each respondent assessed endorsement of any molecular therapy by Spetzler-Martin (SM) grade. Secondary analyses assessed therapy ",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35539": {
+   "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35539v1 Announce Type: new Abstract: A person who falls asleep usually wakes up knowing that they are the same person. However, it is unclear what constitutes a self in an artificial agent, and what allows it to persist through interruptions, changes in implementation, or duplication. Here we propose an account of functional selfhood based on autobiographical organization, building on existing accounts of agency and AI welfare (Long et al., 2024, 2026). A functional self has four components: self-attribution, autobiographical memory, a self-model and beliefs, and goals and evaluations. These components make up a functional self when they work together to guide behavior and connect",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35941": {
+   "title": "Forecasting Behavioral Events from Dopamine-Circuit Activity: Temporal Hyperparameter Search",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35941v1 Announce Type: new Abstract: In the present study, we examine how choices of temporal hyperparameters affect forecasting performance in models that predict physiological processes. Our dataset consists of fiber-photometry recordings of GCaMP6 calcium signal from the population of dopaminoceptive neurons in the ventrolateral striatum, together with licking behavior in a head-fixed protocol. We use generalized linear models (GLMs) to predict individual licking events and burst onsets from the recorded neural signal while scanning a grid of history-window lengths and forecast horizons to evaluate cross-subject generalization. We compare the DA channel against an isosbestic ba",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.36098": {
+   "title": "Higher-order plasticity: from information to function",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.36098v1 Announce Type: new Abstract: Plasticity, the capacity of a system to change, can be defined as the inverse of configurational constraint. Current network measures estimate this constraint from pairwise interactions, although complex systems may also contain higher-order interactions. Here we ask how much additional constraint higher-order interactions impose beyond what pairwise statistics capture. Addressing this question calls for a conceptual shift in the study of higher-order networks: from information to function, that is, from describing statistical dependencies among elements to understanding how their interactions give rise to system-level properties, such as the c",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.37089": {
+   "title": "An axiomatic theory of spatial and spatio-temporal receptive fields with associated predicted variabilities under geometric image transformations",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.37089v1 Announce Type: new Abstract: Receptive fields in the primary visual cortex vary in both their shape and their selectivity properties, but the principles underlying these variabilities remain an important question regarding models of vision. Here, we review main components in a normative theory for visual receptive fields, that relates such variabilities to the influence of the geometric image transformations induced by varying the viewing conditions between different views of the same object or spatio-temporal event. The theory predicts that the responses from simple cells from different views can be matched, by transforming the shape parameters of the receptive fields, pr",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.37250": {
+   "title": "Crouching Task, Hidden State: Why Condition Decoding Does Not Establish State Decoding",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.37250v1 Announce Type: new Abstract: Stress classifiers are commonly trained to predict experimental conditions and interpreted as readouts of internal state. But condition decoding and state decoding are not the same objective: a model can improve condition classification by exploiting task structure without improving correspondence with behaviour. We examine this problem in a multimodal classifier of seven prescribed conditions of the Mannheim Multicomponent Stress Test (MMST), using behavioural correspondence, eye-tracking contrasts, and transfer to Multiple Object Tracking (MOT). Condition accuracy and behavioural correspondence were dissociable. Removing eye tracking markedly",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35531": {
+   "title": "Family-Constrained Metamers Reveal Symmetric and Antisymmetric Organization of Visual Encoding Models",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35531v1 Announce Type: cross Abstract: Visual encoding models are typically compared by their neural-response prediction accuracy, which does not reveal whether image changes preserving one model's predicted responses also preserve another's. We examine this directional correspondence using family-constrained metamers jointly optimized to preserve the predicted responses of encoding models within each architecture family. Using the Natural Scenes Dataset, we fit 1,280 voxel-wise encoding models spanning 80 pretrained backbones, 15 architecture families, eight subjects, and V1 and hV4. We synthesize 9,000 metamers from models fitted to three subjects and evaluate transfer with mode",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35686": {
+   "title": "Neural strategy of cognitive map representation informs position encoding in visual transformer",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35686v1 Announce Type: cross Abstract: Background. Band cells and grid cells coexist in the cognitive map of both biological navigation circuits and optimization-based artificial intelligence (AI) models, yet their distinct computational functions and division of labour in spatial cognition remain unclear. Methods. We combine numerical circuit simulations, theoretical analysis and neural network optimization to dissect this division of labour and to carry the resulting spatial metric into transformer position encoding. Results. Band cells perform neuron-efficient path integration, whereas grid cells form an isotropic metric representation of two-dimensional Euclidean space. Projec",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35812": {
+   "title": "Speed-driven plasticity tunes chaotic fluctuations: dynamical mean-field theory and generalized Schr\\\"odinger equation",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35812v1 Announce Type: cross Abstract: Synapses in neural circuits can strongly interact with rapidly changing neural activity. Recent theoretical and computational studies revealed that speed-driven synaptic plasticity plays an important role in biological dendritic predictive learning and memorization-to-generalization in recurrent generative models. Here, we characterize this joint system of both neurons and synapses by developing dynamical mean-field theory and a generalized Schr\\\"odinger equation. Three insights from the theory are provided. First, speed-drive plasticity does not alter the chaotic transition. Second, negative plasticity acts as a brake on the neural activity.",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.36444": {
+   "title": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.36444v1 Announce Type: cross Abstract: Brain decoding typically aligns neural recordings with features from a pretrained vision model. To enrich this target, prior work aligns brain signals to multiple layers of a model, mirroring the visual hierarchy, or fuses features from several models. Both, however, distill into a single target space, whose similarity geometry need not retain the complementary structure that each teacher captures. We introduce BHA (Beyond Hierarchical Alignment) to learn shared brain-visual alignment while composing predictions across distinct visual spaces. BHA jointly learns the brain encoder and the fused visual target, allowing visual supervision to adap",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.36740": {
+   "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.36740v1 Announce Type: cross Abstract: Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment. Prior NeuroAI work is fragmented across datasets and modalities, making it difficult to determine robust scaling trends. Here, we systematically investigate the scaling laws of model-to-brain alignment across 8 neural datasets (spanning electrophysiology, fMRI, EEG, and MEG) and over 600 models with diverse architectures and pretraining configurations. We report three scaling trends: (1) Pretraining saturation: Alignment improves with pretraining compute and da",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2603.04149": {
+   "title": "Topological Origin of the Diversity of Timescales in Recurrent Neural Circuits",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2603.04149v2 Announce Type: replace Abstract: Structural and functional heterogeneities are hallmarks of cortical circuits: broad degree distributions characterize neuronal connectivity, while intrinsic timescales vary across neurons within the same circuit. However, a mechanistic link explaining how functional diversity emerges from heterogeneity in connectivity is lacking. To bridge this gap, we introduce a random recurrent network in which connectivity is generated by a configuration model with tunable degree heterogeneity, and synaptic weights exhibiting varying levels of correlation. Using generating-functional methods, we derive a heterogeneous dynamical mean-field theory (hDMFT)",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2604.17151": {
+   "title": "Causality as a Minimum Energy Principle",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2604.17151v2 Announce Type: replace Abstract: Classical causal models, such as Granger causality and structural equation modeling, are largely restricted to acyclic interactions and struggle to represent cyclic and higher-order dynamics in complex networks. We introduce a causal framework grounded in a variational principle, interpreting causality as directional energy flow from high- to low-energy states along network connections. Using Hodge theory, network flows are decomposed into dissipative components and a persistent harmonic component that captures stable cyclic interactions. Applied to resting-state fMRI connectivity, our variational framework reveals robust cyclic causal patt",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2604.22018": {
+   "title": "Foundation models for discovering robust biomarkers of neurological disorders from dynamic functional connectivity",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2604.22018v2 Announce Type: replace Abstract: Several brain foundation models (FM) have recently been proposed to predict brain disorders by modelling dynamic functional connectivity (FC). While they demonstrate remarkable model performance and zero- or few-shot generalization, the salient features identified as potential biomarkers are yet to be thoroughly evaluated. We propose RE-CONFIRM, a framework for evaluating the robustness of potential biomarker candidates elucidated by deep learning (DL) models including FMs. Experiments across five datasets covering Autism Spectrum Disorder (ASD), Attention-deficit Hyperactivity Disorder (ADHD), and Alzheimer's Disease (AD), including two ex",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2610.08228": {
+   "title": "Neural networks as decision trees: an analytical solution for learning and neural selectivity",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2610.08228v2 Announce Type: replace Abstract: Nonlinear neural networks develop structured internal representations, yet how their geometry is determined by the tasks being learned remains poorly understood. Here, we develop an analytical framework for piecewise-linear feedforward and recurrent networks that links learning, activation-region structure, and neural selectivity. We show that, at any stationary point of gradient-aligned learning, a nonlinear network decomposes into local linear regressions over its activation regions. Deviations from the corresponding least-squares solutions are jointly constrained by network weights shared across regions and vanish in the low-error regime",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2608.01481": {
+   "title": "Interpretable MEG Decoding of Perceived Speech: Source-Space Patterns and the Stimulus Features That Drive Retrieval",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2608.01481v2 Announce Type: replace-cross Abstract: Short segments of perceived speech can be retrieved from non-invasive magnetoencephalographic (MEG) recordings by deep networks trained with a CLIP-style objective against wav2vec 2.0 audio embeddings. However, their learned weights are difficult to interpret physiologically, and it remains unclear which speech properties drive retrieval. We study a decoder with a physiologically motivated, factorized spatial-temporal front end that permits joint interpretation of spatial and temporal patterns. We replace planar Fourier spatial attention with spherical harmonics, reduce the subject-specific representation from 270 to 25 branches, and ",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2608.07393": {
+   "title": "FedDOSE: Federated Learning Framework Decomposing Site Effects for Modeling Brain Dynamic Functional Connectivity",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2608.07393v2 Announce Type: replace-cross Abstract: Functional Magnetic Resonance Imaging (fMRI) data are often pooled into collaborative multi-site consortia, as deep learning models for analyses require large datasets to generalize well. While Federated Learning (FL) offers a privacy-preserving paradigm for collaborative training, standard approaches continue to struggle with statistical heterogeneity. In particular, site differences pose a key challenge in multi-site data settings. Additionally, existing FL approaches for fMRI rely on static Functional Connectivity (FC), omitting dynamic information in brain networks. To address this, we propose FedDOSE, a novel framework that expli",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2609.26940": {
+   "title": "The Computational Value of Sensory-Aligned Receptive Fields Depends on Neuronal Expressivity",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2609.26940v2 Announce Type: replace-cross Abstract: Biological sensory neurons have selective receptive fields organized along meaningful stimulus coordinates, such as frequency, motion direction, or retinotopic position. Such structure may arise from efficient coding and biological constraints on activity, connectivity, and wiring, as computational studies of simple neurons have shown across modalities. This raises a question: do structured receptive fields confer a computational advantage beyond resource efficiency itself, and does this advantage persist when individual neurons are highly expressive? We address this question in recurrent networks of Expressive Leaky Memory neurons, w",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2609.34354": {
+   "title": "FAST-Brain: A Flow-Aligned Spatio-Temporal Surrogate Brain Model",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2609.34354v2 Announce Type: replace-cross Abstract: Modeling resting-state functional magnetic resonance imaging (rs-fMRI) data is crucial for understanding brain-wide neural activity. However, traditional methods struggle to capture complex temporal dynamics over long horizons, to account for the brain's anatomical spatial structure, and to model high-dimensional ambient signals that lie on a low-dimensional intrinsic subspace. We propose FAST-Brain, a unified flow-aligned spatio-temporal surrogate brain model that addresses all three challenges. At its core is a flow-aligned generative framework that directly predicts the clean blood-oxygen-level-dependent (BOLD) signal, paired with ",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.nature.com/articles/s41583-026-01116-3": {
+   "title": "Food preferences",
+   "source": "Nature Reviews Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Nature Reviews Neuroscience, Published online: 30 November 2026; doi:10.1038/s41583-026-01116-3 Flavour–nutrient learning, which has a role in the development of food preferences, is shown here to involve a subpopulation of cholecystokinin-expressing dopaminergic neurons that project from the ventral tegmental area to the anterior basolateral amygdala.",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.nature.com/articles/s41583-026-01114-5": {
+   "title": "Reply to ‘Time is missing from an integrative account of metacognition’",
+   "source": "Nature Reviews Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Nature Reviews Neuroscience, Published online: 30 November 2026; doi:10.1038/s41583-026-01114-5 Reply to ‘Time is missing from an integrative account of metacognition’",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.nature.com/articles/s41583-026-01113-6": {
+   "title": "Time is missing from an integrative account of metacognition",
+   "source": "Nature Reviews Neuroscience",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Nature Reviews Neuroscience, Published online: 30 November 2026; doi:10.1038/s41583-026-01113-6 Time is missing from an integrative account of metacognition",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.nature.com/articles/s41380-026-03959-9": {
+   "title": "Cell-type-specific transcriptomics of clozapine: implications for treatment-resistant schizophrenia",
+   "source": "Molecular Psychiatry",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Molecular Psychiatry, Published online: 30 November 2026; doi:10.1038/s41380-026-03959-9 Cell-type-specific transcriptomics of clozapine: implications for treatment-resistant schizophrenia",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.nature.com/articles/s41380-026-03991-9": {
+   "title": "Neuronal O -GlcNAcylation couples exercise-induced metabolic remodeling to dopaminergic neuroprotection",
+   "source": "Molecular Psychiatry",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Molecular Psychiatry, Published online: 30 November 2026; doi:10.1038/s41380-026-03991-9 Neuronal O -GlcNAcylation couples exercise-induced metabolic remodeling to dopaminergic neuroprotection",
+   "first_seen": "2026-11-30"
+  },
+  "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.71990?af=R": {
+   "title": "Associations of outdoor and household air pollution levels with cognitive performance in older adults in India",
+   "source": "Alzheimer's & Dementia",
+   "published": "2026-11-30T02:56:09+00:00",
+   "summary": "Alzheimer's &Dementia, Volume 22, Issue 11, November 2026.",
+   "first_seen": "2026-11-30"
+  },
+  "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.72014?af=R": {
+   "title": "Brain-derived and total plasma p-tau217 diverge with comorbidity in Down syndrome",
+   "source": "Alzheimer's & Dementia",
+   "published": "2026-11-29T22:06:11+00:00",
+   "summary": "Alzheimer's &Dementia, Volume 22, Issue 11, November 2026.",
+   "first_seen": "2026-11-30"
+  },
+  "https://doi.org/10.1001/jamaneurol.2026.4573": {
+   "title": "Comparative Efficacy of Antiplatelet and Thrombolytic Therapies for Acute Minor Ischemic Stroke",
+   "source": "JAMA Neurology",
+   "published": "2026-11-30T16:30:41+00:00",
+   "summary": "Importance The optimal treatment strategy for minor ischemic stroke remains uncertain, particularly following recent randomized clinical trials of intravenous thrombolytic drug treatment, which found no evidence of superiority over dual antiplatelet therapy. Objective To compare the efficacy and safety of intravenous thrombolytic drugs, dual antiplatelet therapy, and single antiplatelet therapy in patients with minor ischemic stroke. Data Sources MEDLINE, Embase, and the Cochrane Central Register of Controlled Trials (CENTRAL) were searched from 1966 through April 1, 2026. Data were analyzed from April 1, 2026, through April 25, 2026. Study Selection Randomized clinical trials evaluating acu",
+   "first_seen": "2026-11-30"
+  },
+  "https://doi.org/10.1001/jamaneurol.2026.4535": {
+   "title": "Comparative Infection Risk of Disease-Modifying Therapies in Multiple Sclerosis",
+   "source": "JAMA Neurology",
+   "published": "2026-11-30T16:30:31+00:00",
+   "summary": "Importance Extended use of high-efficacy disease-modifying therapies (DMTs) in patients with multiple sclerosis (MS) has raised concerns about increased infection risk. However, real-world studies comparing infection risk across multiple DMTs are scarce. Objective To compare infection risk across DMTs in patients with MS and develop a model for individualized infection risk prediction. Design, Setting, and Participants This nationwide registry-based cohort study with up to 7 years of follow-up (January 1, 2017, to December 31, 2024) used Danish Multiple Sclerosis Registry linked with other nationwide Danish registries. Follow-up began at treatment initiation and ended at treatment discontinu",
+   "first_seen": "2026-11-30"
+  },
+  "https://doi.org/10.1016/j.neurobiolaging.2026.11.004": {
+   "title": "Blood biomarkers of neurodegenerative disease and astrocyte activation, but not inflammatory cytokines, are altered in dementia with Lewy bodies compared to age-matched controls.",
+   "source": "Neurobiology of Aging",
+   "published": "2026-11-30T20:51:30+00:00",
+   "summary": "",
+   "first_seen": "2026-11-30"
+  },
+  "https://doi.org/10.1186/s13195-026-02147-9": {
+   "title": "Repeated cognitive assessments improve prediction of clinical progression in cognitively unimpaired older adults at risk for Alzheimer’s disease",
+   "source": "Alzheimer's Research & Therapy",
+   "published": "2026-12-01T01:36:07+00:00",
+   "summary": "Abstract Background Repeated cognitive assessments have shown promise for early prediction of Alzheimer’s Disease (AD) but remain underutilised in clinical practice. Incorporating these repeated assessments may improve the prediction of time to early changes in the Clinical Dementia Rating (CDR), providing benefits for the clinical management of cognitively unimpaired (CU) older adults at risk for AD. Methods This study analysed CU adults (age > 65) from the Anti-Amyloid in Asymptomatic Alzheimer’s Disease (A4) study, a placebo-controlled trial with six-monthly assessments over six years. Objective cognition was evaluated using component tests of the Preclinical Alzheimer Cognitive Composite",
+   "first_seen": "2026-11-30"
+  },
+  "https://doi.org/10.1186/s13195-026-02272-5": {
+   "title": "Plasma synaptic biomarkers and clinical progression in mild-to-moderate alzheimer disease",
+   "source": "Alzheimer's Research & Therapy",
+   "published": "2026-11-30T17:05:59+00:00",
+   "summary": "",
+   "first_seen": "2026-11-30"
+  },
+  "https://elifesciences.org/articles/111303": {
+   "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
+   "source": "eLife",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Sudden unexpected death in epilepsy (SUDEP) is the leading cause of death in epilepsy. Although SUDEP results from cardiorespiratory arrest, its underlying mechanisms are poorly understood. Considering the association between stress-related disorders and epilepsy, we hypothesized that stress exaggerates autonomic reflexes critical in cardiorespiratory function to increase SUDEP susceptibility. Experiments were performed using a novel mouse model of SUDEP where hyperreactivity of central corticotropin-releasing hormone (CRH) neurons, produced by conditional deletion of Kcc2 in CRH neurons ( Kcc2 conditional knockout [cKO]), predisposes mice to SUDEP following seizure induction using the ventr",
+   "first_seen": "2026-11-30"
+  },
+  "https://elifesciences.org/articles/111731": {
+   "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
+   "source": "eLife",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Loss of estrogens at menopause is linked to impaired brain metabolism and increased risk of Alzheimer’s disease (AD). However, estrogen replacement therapies are limited due to the deleterious effects of estrogen on peripheral organs, and an increased risk of vascular dementia. We have developed a non-steroidal estrogenic compound, STX, which does not bind to the classical estrogen receptors α and β but mimics estrogenic signaling in the central nervous system (CNS) without eliciting peripheral reproductive actions. STX protects against neurodegeneration in stroke and AD models, but its molecular targets are unknown. Here, we identified and validated molecular targets of STX using chemoprote",
+   "first_seen": "2026-11-30"
+  },
+  "https://elifesciences.org/articles/107993": {
+   "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+   "source": "eLife",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Unilateral spatial neglect (USN) is a common consequence of right-hemisphere stroke, traditionally attributed to structural lesions and dysfunctional attention networks. However, the brain is fundamentally a rhythmic and dynamical system, and how disrupted neural synchronization underlies USN remains unknown. We recorded steady-state visual evoked potentials (3–30 Hz flicker) in human stroke patients with USN, without USN, and healthy controls. Only the USN group exhibited significant hemispheric asymmetry at 9 Hz, driven by exaggerated responses in the intact hemisphere rather than suppression in the lesioned hemisphere. This effect appeared only during stimulation, not at rest, indicating ",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.29.770010v1?rss=1": {
+   "title": "Associating estimated gene expression with neuroimaging phenotypes across people and brain regions with AGENT-P.",
+   "source": "bioRxiv Genomics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Investigations of the genetic basis of neuroimaging phenotypes largely center around genome-wide association studies (GWAS) or transcriptomic analyses. Transcriptome-wide association studies (TWAS) offer a middle ground by linking neuroimaging phenotypes with genetically regulated gene expression. Despite the potential of TWAS, however, these methods remain underused in neuroimaging research, in considerable part due to a fragmented set of methodologies. Here, we increase the accessibility of this approach by developing AGENT-P (Association of Gene Expression to Neural Traits Pipeline), an integrated, comprehensive, and accessible pipeline for TWAS of neuroimaging phenotypes. AGENT-P integra",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769677v1?rss=1": {
+   "title": "A Strategy to Assess Variation in HLA Genes and Pharmacogenes in Autism",
+   "source": "bioRxiv Genomics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Autism is a highly heritable neurodevelopmental disorder affecting approximately 1 in 31 individuals. Both common and rare genetic variants contribute to autism risk. While most prior studies have relied on chromosome microarray and whole-exome sequencing, recent advances in whole-genome sequencing (WGS) now allow investigation of genomic regions that were previously difficult to assess, including rare noncoding variants and complex loci. This technical proof-of-concept study examines genes in two such regions: human leukocyte antigen (HLA) genes (HLA-A, HLA-B, HLA-C, HLA-DQA1, HLA-DQB1, HLA-DRB1) and pharmacogenes (CYP2C9, CYP2B6, CYP2C19, CYP2D6, CYP3A5, NUDT15). Previous autism studies in",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769772v1?rss=1": {
+   "title": "Negative control genes calibrate differential expression of microglia in Alzheimer's disease",
+   "source": "bioRxiv Genomics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Microglia are central to the genetics of Alzheimer's disease (AD), yet the differentially expressed genes (DEGs) reported by single-nucleus RNA sequencing studies rarely recur across cohorts. Across eight studies of the human prefrontal cortex, over 4,600 genes were nominated as AD microglial DEGs, but only 34% appeared in two or more studies. While these studies used varying analytical pipelines, we show that even applying a single unified workflow across four AD datasets results in inflated false discoveries when case-control statuses are randomly permuted. To overcome this dataset-to-dataset variability, we developed a two-part framework that first identifies disease-invariant negative co",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.34959": {
+   "title": "Fixed modal compression makes delay-augmented covariance estimable for motor-imagery EEG decoding: a cross-disciplinary benchmark",
+   "source": "arXiv q-bio.QM",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.34959v1 Announce Type: new Abstract: Motor-imagery EEG decoders usually rely on spatial filters, band powers or covariance matrices. A delay-augmented covariance matrix (ACM) adds short-lag dynamics to that object but grows quadratically with channel count and becomes hard to estimate from few trials. We show that projecting the delayed state onto a small fixed set of scalp-mesh modes makes the augmented covariance usable in that regime. Ten closed-form representations adapted from meteorology, quantum information, seismology, cosmology and related fields were benchmarked against four controls on three public datasets (BNCI2014-001, Lee2019-MI, PhysionetMI; 169 participants; 22, 6",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.34974": {
+   "title": "A Mental Health Monitoring Framework via EEG-Based Mixed Emotion Recognition",
+   "source": "arXiv q-bio.QM",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.34974v1 Announce Type: new Abstract: Mental health monitoring relies on accurately characterizing emotional states as key indicators of psychological well-being. These states range from positive and negative affect to mixed conditions, in which both are experienced simultaneously. Automatic recognition systems are essential for enabling continuous and passive monitoring in real-world settings. EEG is a promising modality for affective state recognition, yet its application to mixed emotions remains underexplored, with most studies targeting binary valence or standard discrete categories. This study proposes an EEG-based framework for mixed emotion recognition and evaluates it on t",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.36326": {
+   "title": "Does Agreement with Clonal Fate Measure Inferred Cell Dynamics?",
+   "source": "arXiv q-bio.QM",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.36326v1 Announce Type: new Abstract: Methods that infer cell dynamics from single-cell snapshots, from RNA velocity to optimal transport, flow matching and neural differential equations, often support their dynamics with one test: predict the fate of early cells and compare it with the fate their sister cells reach, as recorded by heritable barcodes. We ask whether this test measures dynamics. As an opponent we use a random walk that ignores direction, on the same neighbour graph and towards the same terminal states. Of 48 method-data set pairs (18 methods, three lineage-traced data sets), none beats it: 36 score below it and 12 cannot be separated from it. On the 335 test cells o",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35055": {
+   "title": "Triangles Are All You Need: Subcubic Protein Structure Prediction with TriHyena",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35055v1 Announce Type: new Abstract: Triangle attention (TriAttn) and triangle multiplication (TriMul) are core operations in protein structure models, but their cubic scaling limits training and inference on large biomolecules. We introduce TriHyena, a gated FFT-based triangle mixer with O(L^2 logL) compute complexity. At sequence length 2048, TriHyena trains 3.2 - 7.0x faster than TriAttn and 1.5 - 1.7x faster than TriMul across NVIDIA B300, B200, H200, H100, and A100 GPUs, with further gains at wider pair representations. In reduced-scale RoseTTAFold3 (RF3) ablations, replacing TriAttn with TriHyena preserves baseline protein and protein-protein interface lDDT. Replacing both T",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35133": {
+   "title": "Hit Expansion via Localized Exploration of Synthesizable Chemical Space",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35133v1 Announce Type: new Abstract: Generative models for drug discovery which directly produce synthesis routes have gained significant popularity due to their ability to constrain the search space to synthetically accessible molecules. However, existing methods have focused primarily on de novo molecular design, and rarely start the generation process from known binders. In this paper, we present HELiX: a template-based GFlowNet for localized exploration of chemical space. HELiX learns to partially decompose a given synthetic trajectory to an intermediate state, and then perform forward synthesis in a manner that preserves synthetic accessibility, leading to diverse, high-rewar",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35669": {
+   "title": "Behavioral Traits as Privileged Supervision for Self-Distilled Reasoning",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35669v1 Announce Type: new Abstract: Behavioral traits are commonly studied as alignment targets for large language models. These general dispositions also shape how models approach reasoning and problem solving, motivating their use as reusable teaching principles. We propose trait-guided on-policy self-distillation ($\\tau$-OPSD), which converts behavioral traits into privileged supervision for reasoning. A trait-conditioned self-teacher provides dense token-level guidance on student-generated trajectories, enabling the student to learn from these qualities without retaining trait instructions at inference. We instantiate the framework with truthfulness, encouraging justified inf",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.36663": {
+   "title": "Borrowed Models & Synthetic Pre-Training: Efficient Alternatives to Domain-Specific Foundation Models",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.36663v1 Announce Type: new Abstract: Large-scale pre-trained foundation models can facilitate the process of training task-specific models in scientific research, but many downstream tasks still lack a suitable in-domain foundation model. In these settings, possible strategies include 1) borrowing large foundation models trained on billions of physics examples from another domain or 2) pre-training lightweight models using several thousand examples of cheaply-generated synthetic data designed to approximately reflect the target domain. We assess these two strategies on an astrophysical regression task and a cosmological regression task. We find that when fine-tuning datasets are v",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.36759": {
+   "title": "Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.36759v1 Announce Type: new Abstract: Early detection and measurement of Alzheimer's disease (AD) has the potential to delay disease progression, yet existing fluid-based and imaging diagnostic and monitoring approaches are often costly and typically used only after clinical symptoms appear. Electroencephalography (EEG) offers a low-cost, non-invasive and portable alternative, but substantial inter-subject variability has limited its potential as a practical screening tool. EEG foundation models (EEG-FMs), pre-trained on large-scale unlabeled datasets, offer the prospect of learning representations that generalize across individuals. However, their effectiveness on AD-related tasks",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.36884": {
+   "title": "HINT-AD: Hierarchical and Interpretable Transformer for Speech-Based Alzheimer's Disease Staging and Marker Discovery",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.36884v1 Announce Type: new Abstract: Speech-based studies of cognitive impairment often distinguish patients from cognitively normal controls. We study cross-sectional staging within mild cognitive impairment (MCI): can a picture description distinguish an early MCI (eMCI) label from a late MCI (lMCI) label at the same assessment? HINT-AD uses marker-specific queries to retrieve acoustic evidence and transcript spans. Four successive stages carry phonological, syntactic, semantic, and cognitive-linguistic evidence forward, so a discourse marker can be interpreted alongside the words and pauses that precede it. We studied 420 English and Mandarin recordings from 218 participants. B",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.37044": {
+   "title": "Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.37044v1 Announce Type: new Abstract: Tissue function emerges from the spatial organization of cells across multiple scales. Local interactions shape the state of each cell, and their collective effects give rise to multicellular structures. Spatial transcriptomics (ST) now profiles millions of cells at known coordinates, making it possible to learn this organization from data. Most existing pre-training methods, however, focus on masked reconstruction at fixed masking rates to learn representations. Others generate cells autoregressively along an order that tissue does not have. Here we present SUDOKU, a spatial foundation model that learns tissue organization through spatial disc",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.37414": {
+   "title": "Transferring Dense Response Contrasts to Distinguish Unseen Perturbations",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.37414v1 Announce Type: new Abstract: Predicting how unseen perturbations alter gene expression is essential for prioritizing biological experiments. Through a systematic analysis of single-cell perturbation prediction, we show that post-perturbation expression changes combine each target gene's typical response across perturbations with the perturbation-specific effect on that gene. Capturing only the first component via a training-only gene prior (assigning each target gene its majority training label) already attains a differential-expression (DE) Macro-F1 of 0.8814, surpassing every language-model and expression-based predictor we evaluate. LLM mechanistic reasoning stays near ",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.07487": {
+   "title": "When Does Blockwise Additivity Break? Diagnosing and Repairing the Additive Assumption in Distillation-Based Architecture Search",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.07487v2 Announce Type: cross Abstract: Blockwise distillation methods for architecture search, such as DNA, DONNA, LANA and Puzzle, score each candidate replacement block in isolation and combine the scores additively. We ask at which budgets this additivity assumption fails, whether fine-tuning repairs the failure, what diagnoses it, and how it can be repaired cheaply. On DeiT-S, DeiT-B, Swin-T and Qwen2.5-0.5B with seven latency budgets each, an additive integer program trails a pairwise interaction-aware program after fine-tuning by at most 1.6 top-1 points on ImageNet-1k at the mildest budgets, but by up to 17.5 points, and a factor of 1.9 in perplexity, at aggressive ones. Af",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.34982": {
+   "title": "MotionPlan: Training-Free LLM-Guided Residue Motion Planning for Protein Dynamics Generation",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.34982v1 Announce Type: cross Abstract: Protein dynamics generators can produce plausible states and temporally ordered rollouts, yet their objectives largely fit marginal distributions rather than the inter-residue coordination organizing transitions; coordination errors therefore accumulate over long horizons. Retraining for explicit residue-level control is costly and requires paired motion supervision rarely available in MD data. We introduce MotionPlan, a training-free framework in which a large language model (LLM) infers per-residue coordination roles and confidence from sequence and structural context. The plan becomes a localized, confidence-weighted intervention on a froz",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35022": {
+   "title": "Scalable and Accurate Generative Sampling of Molecular Equilibrium Ensembles",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35022v1 Announce Type: cross Abstract: Sampling equilibrium ensembles is central to predicting molecular behavior and thermodynamic properties, yet becomes increasingly difficult as systems grow. Generative models offer a promising route to accelerating these calculations, but scaling them while retaining reliable statistical estimates remains a major challenge. Here we introduce Archimedes, a multiscale diffusion framework that uses physical hierarchies to generate molecular configurations from coarse to fine while retaining evaluable path probabilities for statistical correction. The framework enables physically realistic all-atom protein generation beyond 1,000 atoms and suppor",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35032": {
+   "title": "ADD-Net+: A Leakage-Free and Explainable Deep Learning Framework for Alzheimer's Disease Staging from MRI",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35032v1 Announce Type: cross Abstract: Alzheimer's disease (AD) staging from MRI is often benchmarked against ADD-Net, whose evaluation protocol applies SMOTETomek resampling before train/validation/test partitioning. This ordering creates a risk of information leakage across splits that may lead to optimistic estimates of model generalisation. We introduce ADD-Net+, a leakage-free, attention-enhanced, explainable convolutional framework that enforces stratified partitioning before any resampling, embeds Squeeze-and-Excitation attention, and integrates Grad-CAM, t-SNE, Expected Calibration Error (ECE), and Brier score as intrinsic evaluation components rather than post-hoc additio",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35048": {
+   "title": "Generative reasoning emulating expert curation moves protein functional annotation beyond pattern matching at scale",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35048v1 Announce Type: cross Abstract: Protein functional annotation remains a bottleneck despite rapid advances in genomic sequencing and structure prediction. Expert curators integrate heterogeneous computational evidence and resolve biological conflicts, whereas automated pattern-matching tools often yield fragmented labels lacking mechanistic context. We ask whether this integrative reasoning can be emulated computationally at scale. We introduce SeqStudio, a generative system that integrates sequence homology, domain architecture, three-dimensional structural similarity, and membrane topology within a large language model reasoning framework. Benchmarked against expert-curate",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35176": {
+   "title": "Predicting Pulse Responses in Water Radiolysis with Compact World Models",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35176v1 Announce Type: cross Abstract: A world model that compresses a particle cloud must retain enough geometry to predict its response to an intervention. We tested which geometry transfers when the energy of a radiation track or the timing of a later molecular pulse changes. We trained at 200 eV per electron and predicted the change in seven species counts at 20 ns against repeated Geant4-DNA simulations of water radiolysis. At 400 eV, a model retaining each species' center and spread (600 bytes per branch, 4,377 weights) had 57% lower normalized mean squared error (NMSE) than equivariant pooling with C64 (608 bytes, 64,517 weights) and 42% lower error than C32. All five momen",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.37057": {
+   "title": "Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.37057v1 Announce Type: cross Abstract: Clinical information extraction (IE) converts unstructured clinical narratives into structured patient information. Adapting large language models (LLMs) for IE requires task-specific annotations that are difficult to pool across institutions. Federated learning enables collaborative LLM adaptation without sharing raw clinical records. Existing approaches typically start with task-naive adapters and rely on local annotations to learn extraction. Pub2FedIE prepares reusable low-rank adaptation (LoRA) adapters on public biomedical named-entity recognition (NER) and relation extraction (RE) datasets. It uses supervised fine-tuning (SFT) or aggre",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2605.13789": {
+   "title": "ENSEMBITS: an alphabet of protein conformational ensembles",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2605.13789v3 Announce Type: replace Abstract: Protein structure tokenizers (PSTs) are workhorses in protein language modeling, function prediction, and evolutionary analysis. However, existing PSTs encode local geometry of static structures and miss the correlated motions and alternative conformational states revealed by protein ensembles. Here we introduce ENSEMBITS, the first learned tokenizer that maps a conformational ensemble to a single token per residue. ENSEMBITS addresses challenges inherent to tokenizing dynamics: deriving informative geometric descriptors across conformations, permutation-invariant encoding of variable-size ensembles, and conquering sparsity in dynamics data",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2606.00306": {
+   "title": "Rethinking the Role of Temperature in Large Language Model Distillation",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2606.00306v2 Announce Type: replace Abstract: Reverse Kullback-Leibler (RKL) divergence is widely favored over forward KL (FKL) in large language models (LLM) distillation, yet this preference is largely based on comparisons that omit the temperature $\\tau$, overlooking its central role in softening teacher distributions and improving knowledge transfer. In this work, we revisit temperature in LLM distillation and show that it fundamentally changes the comparison between FKL and RKL. Our analysis reveals an asymmetric effect: temperature substantially enriches FKL with non-dominant token signals, whereas it mainly rescales RKL gradients, causing FKL to benefit much more from $\\tau$ sca",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2607.26278": {
+   "title": "FloDR: An invertible dimensionality reduction method based on a normalising flow",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2607.26278v2 Announce Type: replace Abstract: Maps of high-dimensional data are read for their neighbourhoods and global arrangements. Methods such as t-SNE and UMAP keep one at the expense of the other. We introduce FloDR, which fits the map as the first two coordinates of an invertible normalising flow trained on a neighbour objective and an ordinal term ranking input distances. Across seven data sets, raising the ordinal weight increased the rank correlation of input and map distances by 0.13 to 0.70, while neighbourhood recall moved by at most 0.015. On three of four single-cell atlases, FloDR kept more neighbours than UMAP and ranked distances better. On both versions of the OpenP",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2610.01819": {
+   "title": "ProbeAudit: Evaluating the Reliability of Experiment Selection in AI Scientists",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2610.01819v2 Announce Type: replace Abstract: Benchmarks for AI scientists usually grade end-to-end outcomes. This conflates three questions: whether an agent chose a good experiment, whether its estimate of each experiment's value was trustworthy, and whether its final conclusion was right. We present ProbeAudit, a stage-level instrument that audits experiment-selection decisions against a declared utility. Matched-seed pilot runs and simultaneous confidence bounds label each proposed probe as supported, contradicted or unresolved; an anytime-valid race covers the policy's own choices, and a covariance-aware (Hotelling) cross-probe audit covers externally proposed actions. On 167,328 ",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2610.08816": {
+   "title": "The Cost of Long Memory: State, Context, and Stability Complexity in Sequence Models",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2610.08816v2 Announce Type: replace Abstract: Long-range temporal dependence poses a resource question for sequence models: for a specified predictive-memory law, how much state, context, or dynamical criticality is required in order to forecast accurately? We study this question directly in forecasting risk. For algebraically decaying predictive memory, we prove matching upper and lower approximation bounds for exponential and finite-state modes. The best $r$-mode forecast error decays as $e^{-\\Theta(\\sqrt r)}$, so reaching forecast error $\\tau$ needs $r=\\Theta(\\log^2(1/\\tau))$ states or modes. Earlier curse-of-memory results establish broad limitations of stable recurrent models unde",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2505.07244": {
+   "title": "The Influence of the Memory Capacity of Neural DDEs on the Universal Approximation Property",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2505.07244v3 Announce Type: replace-cross Abstract: Neural Ordinary Differential Equations (Neural ODEs) are the continuous-time analog of Residual Neural Networks (ResNets). Similarly, Neural Delay Differential Equations (Neural DDEs) can be interpreted as an infinite-depth limit of Densely Connected Residual Neural Networks (DenseResNets). Unlike ResNets, DenseResNets have shortcut connections across all layers, introducing memory as in modern architectures such as U-Nets and LSTMs. We study how the memory capacity of neural DDEs influences the universal approximation property. The key parameter is the product $K\\tau$ of the Lipschitz constant of the vector field and the delay. For n",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2605.22878": {
+   "title": "SciAtlas: A Computable Atlas of Science for Knowledge-Grounded AI Research",
+   "source": "arXiv cs.LG",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2605.22878v3 Announce Type: replace-cross Abstract: Artificial intelligence is rapidly entering the core workflows of scientific research. Yet reliable scientific reasoning requires access to accumulated scientific knowledge with sufficient breadth, depth, and standardization. Current AI scientists typically assemble scientific knowledge through workflow- and discipline-specific pipelines, which provide incomplete coverage, leave relations implicit, and make knowledge acquisition pathways fragmented. Here we present SciAtlas, a shared, machine-actionable cross-disciplinary scholarly knowledge infrastructure that integrates evidential, conceptual, disciplinary, expertise, and normative ",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01500-7?rss=yes": {
+   "title": "The androgen receptor-stress granule axis regulates mRNA sequestration in aromatase inhibitor-resistant ER+ breast cancer",
+   "source": "Cell Reports",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Xin et al. demonstrate that the androgen-dominant state arising during aromatase inhibitor therapy creates a vulnerability to stress granule disruption. Chronic adrenal androgen exposure, modeling post-menopausal breast cancer, enhances interactions between cytoplasmic androgen receptors and stress granules, increasing post-transcriptional regulation and promoting pro-survival cellular stress response mechanisms.",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01453-1?rss=yes": {
+   "title": "Case-enriched rare variants in Alzheimer’s disease show higher predicted regulatory impact",
+   "source": "Cell Reports",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Jo et al. applied AlphaGenome regulatory predictions to 9,943 rare variants in 85 Alzheimer’s disease-associated genes across 24,595 ADSP participants. Case-enriched noncoding variants carry modestly higher predicted impact; microglial-gene variants are more strongly case-enriched, neuronal-gene variants have larger predicted effects, and the signal direction holds in an independent cohort.",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.29.769912v1?rss=1": {
+   "title": "Base editing of the Ashkenazi Jewish WFS1 p.Arg558Cys founder variant rescues neural and islet dysfunction in Wolfram syndrome",
+   "source": "bioRxiv Genetics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Wolfram syndrome is an autosomal recessive disorder in which biallelic WFS1 pathogenic variants disrupt endoplasmic reticulum (ER) calcium handling and stress signaling, causing pancreatic {beta}-cell failure, vision loss, and progressive neurodegeneration. Despite its well-defined genetic etiology, no disease-modifying therapy is currently available. In the Washington University International Registry and Clinical Study cohort of 33 individuals homozygous for the Ashkenazi Jewish WFS1 founder allele c.1672C>T (p.Arg558Cys), the median recorded ages at onset of diabetes and optic atrophy were 24 and 29.5 years, respectively, compared with 5.35 and 12 years in individuals with other biallelic",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769688v1?rss=1": {
+   "title": "An Asymmetric Bimolecular Fluorescence Complementation Assay Identifies Drugs That Reduce α-Synuclein Expression",
+   "source": "bioRxiv Cell Biology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Reducing the cellular burden of alpha-synuclein (ASYN) is a rational disease-modifying strategy for Parkinson's disease and related synucleinopathies, but the discovery of small molecules that lower ASYN has been limited by the absence of scalable, direct cellular readouts of its abundance. Here we describe LIPS-ASYN, a bimolecular fluorescence complementation assay in which a doxycycline-inducible ASYN-GFP11 fusion complements a constitutively expressed cytosolic GFP1-10 fragment, reconstituting superfolder GFP fluorescence in proportion to newly synthesized ASYN. A clonal HEK293 Flp-In T-REX line showed no detectable leakage, near-complete induction of GFP-positive cells, and screening-gra",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.26.766845v1?rss=1": {
+   "title": "A human lung neuroendocrine cell atlas reveals cellular and regional diversity and injury-primed progenitors",
+   "source": "bioRxiv Cell Biology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Although single cell atlas projects have generated molecular profiles of millions of human cells and defined thousands of molecular types, determining their 3D cellular structures, locations, and functions within intact organs remains a major challenge. We created the first systematic histologic and spatial atlas of a human lung cell type, pulmonary neuroendocrine cells (PNECs), sparse neuroepithelial cells serving important roles in airway sensing, inflammation, regeneration, and tumorigenesis. Mapping across the entire bronchoalveolar tree identified 18 PNEC morphotypes, most not previously recognized, including neuron-like cells with elaborate extensions. The striking morphotype and molec",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.24.768961v1?rss=1": {
+   "title": "A de novo Syntabulin variant identified in an individual with autism causes synaptic and behavioral dysfunction by disrupting kinesin-1-dependent presynaptic cargo transport",
+   "source": "bioRxiv Cell Biology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Neurodevelopmental disorders (NDDs), including autism spectrum disorders (ASDs), are characterized by impaired synaptic connectivity and function. Although synapse assembly and maintenance require long-range delivery of synaptic components, whether defective presynaptic cargo transport contributes directly to ASD-associated synaptic and behavioral dysfunction remains poorly understood. Addressing this question is challenging because kinesin motors transport diverse cargos and organelles, making it difficult to distinguish selective defects in presynaptic cargo delivery from broader neuronal transport disruptions. Here, we address this gap using a CRISPR/Cas9-generated knock-in mouse model ca",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.23.768531v1?rss=1": {
+   "title": "Human intestinal organoids from spondyloarthritis, Crohns disease and healthy controls: an integrated workflow for expansion, biobanking, differentiation, and characterization",
+   "source": "bioRxiv Cell Biology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Human adult stem cell-derived intestinal organoids (HIOs) are self-organized three-dimensional multicellular structures that recapitulate key architectural and cellular features of the human intestinal epithelium. HIOs retain the donors genetic background and provide a model for basic and translational research with possible applications in precision medicine. Here, we present an integrated workflow to generate adult human donor-derived organoids from endoscopic caecal biopsies, expand them, and drive their epithelial differentiation. Following primary culture, the workflow uses two in-house-formulated culture media -- an expansion medium to maintain the stem cell lineage, and a differentiat",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769805v1?rss=1": {
+   "title": "Dynamic interaction topology shapes transporter selectivity of urate-lowering agents",
+   "source": "bioRxiv Molecular Biology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Against a rising global burden of gout, impaired urate excretion remains the dominant pathophysiological abnormality, making selective inhibition of urate transporter 1 (URAT1)-mediated reabsorption, while preserving urate elimination and drug disposition, a central therapeutic goal. Established urate-lowering agents such as benzbromarone and febuxostat show broad or off-target transporter inhibition, whereas selective URAT1 inhibitors dotinurad and recently approved ruzinurad, achieve clinical urate-lowering efficacy. The molecular basis of these divergent transporter profiles remains unresolved. Here, we compared dotinurad, ruzinurad, benzbromarone, and febuxostat across URAT1, ATP-binding",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.23.768706v1?rss=1": {
+   "title": "Engineered TasR genome editors enhance target-motif-independent editing in plants",
+   "source": "bioRxiv Molecular Biology",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "TIGR-Tas systems are a new class of compact RNA-guided DNA endonucleases that are structurally and mechanistically distinct from CRISPR-Cas systems. Unlike CRISPR-Cas nucleases and other miniature RNA-guided endonucleases, which depend on restrictive target motifs such as PAMs or TAMs, TIGR-Tas effectors function without stringent motif requirements. Although an expanded target space is highly desirable, wild-type TasR enzymes exhibit very low editing activity, which limits their practical use. Here, we engineered ParTasR to enhance its activity for genome editing using functional yeast-based screens on diverse iterative libraries. We identified high-activity variants and evaluated them in p",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.26.769613v1?rss=1": {
+   "title": "Multiscale analysis of hyperbolic geometry across neuroscience and artificial intelligence",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "For decades, neuroscience and artificial intelligence have promoted each others development through a reciprocal exchange of ideas. However, whether biological and artificial neural networks may share common geometric principles remains unresolved. The growing evidence of hyperbolic geometry in biological neural systems, together with its increasing use in artificial intelligence, motivates this cross-scale investigation. Here, we synthesize existing research and present three complementary MRI-based analyses: we examined geometric constraints and uncertainty in brain microstructure, investigated hyperbolic interventions in the latent space of MRI generative models, and found that hyperbolic",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769739v1?rss=1": {
+   "title": "Calculating the number of epigenetic age tests needed to differentiate interventional signal from noise in cohorts and individuals",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Using replicate datasets and principal component (PC) epigenetic clocks, we modeled the sample sizes required to differentiate technical noise from real interventional signal across single-arm, two-arm, and individual-level study designs. We observed substantial performance differences between clocks for effect sizes ranging from 0.1 to 5 years. For a 1-year effect size and a two-arm design, the total number of tests required ranged from 12 (pcGrimAge in buccal) to 688 (pcHannum in blood). Effect sizes of 0.1 and 0.25 years frequently required hundreds to thousands of samples. Our findings establish minimum sample size benchmarks for designing interventional trials using epigenetic clocks.",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769793v1?rss=1": {
+   "title": "Haplotype-resolved expression provides a cis-specific benchmark for sequence-to-function models",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Current evaluations of sequence-to-function (S2F) models such as Enformer, Borzoi and AlphaGenome conflate cis-regulatory effects with trans-acting and environmental variation, underestimating their ability to predict personalized regulatory effects. We introduce a haplotype-contrast evaluation framework to isolate cis-regulatory effects, revealing substantially better performance of existing S2F models without fine-tuning across GTEx and MAGE data. We conclude that haplotype-resolved expression provides a more direct benchmark for regulatory variant effect prediction.",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.28.769723v1?rss=1": {
+   "title": "scMultiSDE: Learning stochastic developmental dynamics from unpaired multimodal single-cell data",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Measuring multiple molecular modalities in single cells across developmental time can reveal how cellular programmes unfold, but such data are usually unpaired across modalities and time points, and irregularly sampled. Existing integration methods treat developmental data as a single static collection, while methods that model dynamics either take a single modality as input or rely on deterministic dynamics and cell-level matching whose cost grows at least quadratically with the number of cells. Here we propose scMultiSDE, a probabilistic model that learns a shared latent space and the developmental dynamics on it from unpaired multimodal single-cell data. A multimodal variational autoencod",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.29.769941v1?rss=1": {
+   "title": "seqMAE: a sequence-based multiomics autoencoder reveals cellular transcription factor binding landscapes",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Single-cell multi-omics (scMultiomics) technologies with paired transcriptome and chromatin accessibility bring great promise to identify the master regulators of cellular differentiation or disease occurrence. However, existing methods for inferring cellular activity landscapes of transcription factors (TF) are hindered by the high data sparsity and incompleteness of annotated sequence motifs. Here, we introduce seqMAE, a DNA sequence-based deep learning method that utilizes TF's RNAs and chromatin accessibility in scMultiomics to decode the binding of hundreds of TFs in each cell and each region. After achieving accurate reconstruction, we derived multiple TF-predictive features and demons",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.26.769387v1?rss=1": {
+   "title": "CARD: causal representation and continuous dynamics for generalizable cellular perturbation response prediction",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Predicting cellular responses to genetic perturbations remains challenging because systematic variation can obscure perturbation-specific effects, while endpoint-based models provide limited insight into how interventions reshape cellular states. Here we introduce CARD, a generative framework coupling causal regulatory representation with continuous dynamics to model perturbation-induced responses. CARD integrates initial cellular state, perturbed-gene semantics and local causal regulatory context to condition a rectified-flow model of continuous transitions from unperturbed to perturbed states. Across five single-cell perturbation datasets, CARD consistently outperformed established methods",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.28.768767v1?rss=1": {
+   "title": "TRACE integrates spatial and single-cell transcriptomics to resolve cellular composition and tissue organization",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Spatial transcriptomics reveals tissue organization, yet estimating underlying cellular mixtures remains challenging due to molecular heterogeneity and spatial complexity. We introduce TRACE (Tissue-aware Reference-Anchored Composition Estimation), a semi-supervised framework integrating single-cell RNA-seq references with spatial transcriptomics through graph-based variational representation learning. TRACE jointly represents real spatial spots and reference-derived pseudo-spots in a shared graph that combines spatial relationships and transcriptional similarities to support the transfer of cell-type information. A variational graph encoder learns spatially informed representations, while a",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.27.769813v1?rss=1": {
+   "title": "SampleDisco: harmonizing single-cell data across studies and modalities to reveal sample heterogeneity",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Single-cell studies increasingly profile large numbers of biological samples, creating new opportunities to investigate sample-level heterogeneity, identify disease subtypes, and characterize cellular programs associated with disease progression. These opportunities, however, introduce challenges beyond conventional cell-level analyses. Accurately quantifying sample similarity is essential but remains challenging when sample phenotypes are unknown, samples originate from different studies with batch effects, or samples are profiled using distinct omics modalities. Here, we present SampleDisco, an unsupervised computational framework for harmonizing samples across modalities and studies in a ",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.25.769275v1?rss=1": {
+   "title": "Selective correspondence between brain transcriptional patterns and plasma proteomics in Alzheimer's disease",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "INTRODUCTION: It remains unclear to what extent Alzheimer's disease (AD)-associated transcriptional changes in the brain are reflected in plasma proteomics. We examined whether brain RNA effects could guide the selection of circulating proteins and whether such selection improves their relevance to AD neuropathology. METHODS: Using transcriptomic data from six brain cell types and plasma proteomic data from 4,265 participants across seven cohorts, we developed two protein selection approaches that differed in whether candidates were restricted to brain differentially expressed genes. Both optimized the correlation between RNA and plasma AD effects. We evaluated correspondence in held-out par",
+   "first_seen": "2026-11-30"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.11.17.767183v1?rss=1": {
+   "title": "Cardiomyograph: a robust tool for evaluating contraction of cardiomyocytes and cardiac organoids with ECG-like reports",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "BackgroundCardiomyocytes are the only cells in the human body that can beat autonomously and rhythmically. Quantification of cardiomyocyte contraction is key to understand the cellular mechanisms underlying cardiac disease and drug responses. However, temporal accuracy and spatial resolution are rarely achieved together in measurements of cardiomyocyte contraction. ObjectiveTo quantify the contraction of in vitro cardiomyocyte models accurately in both time and space. MethodsHere we develop an automated, open-source software (Cardiomyograph) that allows the user to process multiple videomicroscopy to obtain contractility parameters and quantitative analysis of cardiomyocyte contraction. Resu",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35455": {
+   "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35455v1 Announce Type: new Abstract: Test-time learning (TTL) lets a frozen language-model agent keep improving after deployment by turning its own experience into natural-language lessons read from its context. Its accuracy gains, however, do not reveal what the learned experience changes; this question remains under-explored for deep research, where an agent must repeatedly search, verify evidence, and decide when to answer. We present a process-level study on BrowseComp-Plus: we assign every incorrect trajectory from three frozen backbones a primary failure family and use the same families to classify the behavioral targets of experience learned by two representative TTL method",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35868": {
+   "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35868v1 Announce Type: new Abstract: AI agents are moving from static recall toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets and cannot verify whether deliverables pass scientific acceptance. We introduce DeltaScience, an open evaluation platform for large models and AI agents in real scientific scenarios, dedicated to connecting frontier scientific discovery with real-world industrial R&D and testing AI scientific capability on problems that truly matter, turning capability gains into retestable scientific increments ($\\delta$). DeltaScience uses a three-layer decoupled governance architecture: the non-profit DeltaScience Benchmark se",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.36169": {
+   "title": "Building Conversational Digital Twins of Natural Ecosystems with Reactive Artificial Intelligence",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.36169v1 Announce Type: new Abstract: A framework for building a conversational digital twin of a natural ecosystem (DTE) is presented. Its reactive architecture uses semantic routing and predefined analytical workflows to separate scientific computation from language generation. The framework integrates harmonised and live data, scientific literature, species distributions, ecosystem risk assessment, and scenario simulation. A Massaciuccoli Lake basin case study (Tuscany, Italy) compares two LLM-led retrieval baselines, termed agentic in this study, with four reactive configurations: Llama-3.2-3B and Gemini-3.5-Flash in both architectures, plus reactive Llama-4-Scout and Qwen3-8B.",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.37553": {
+   "title": "ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.37553v1 Announce Type: new Abstract: Applying a published chemical synthesis in an automated laboratory requires pre-execution review of whether current reagents, apparatus and controls support the proposed run. We evaluated how large language models convert local laboratory records into pre-execution decisions across 102 human-reviewed matched cases from 34 open-access publications, varying one decisive record so that a fixed proposal was supported, unresolved or contradicted. We compared a single-model reviewer (GPT-5.6 Sol), a specialist committee (ChemConsensus) and ChemTriage, a requirement-ledger workflow combining monotone early stopping with selective verification. The two",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35258": {
+   "title": "Rapid Detection of Neurological Anomaly using Deep Representation Learning of Normative Molecular MRI",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35258v1 Announce Type: cross Abstract: The sharp increase in magnetic resonance imaging (MRI) examinations over the last decade has opened new opportunities for improved medical diagnostics, but has also substantially increased the radiologist workload. Here we show that multiple sclerosis, Parkinson's disease, brain cancer, and aging effects can be automatically detected in mice (n=82, 22% test set) using an unsupervised anomaly detection (UAD) framework that learns the normative distribution of molecular MRI. The framework fuses forward-diffusion noising with a saturation transfer excitation-informed vision transformer to achieve an area under the receiver operating characterist",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35896": {
+   "title": "Why Does Deepfake Detection Fail in the Real World? A Comprehensive Study and Dataset",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35896v1 Announce Type: cross Abstract: The rapid evolution of deepfake technologies, particularly with the emergence of advanced AIGC models, erodes digital trust and is even weaponized for fraud and harassment. Although state-of-the-art detectors report high detection accuracy, they often fail in many real-world scenarios. This failure stems from a fundamental disconnect between controlled laboratory datasets and the ``in-the-wild'' characteristics of online content. To dissect this failure, we conduct a comprehensive study of real-world deepfakes. We present {DeepFake-MIX}, a comprehensive and challenging benchmark curated from 50,000+ video clips. The dataset uniquely incorpora",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.36529": {
+   "title": "LesionSpeak: Segmentation-guided LoRA adaptation of a vision-language model for grounded brain MRI report generation",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.36529v1 Announce Type: cross Abstract: Brain MRI report generation requires more than fluent text. A useful model must identify the lesion, use the MRI sequence context appropriately, and describe findings that match the input image. However, vision-language models trained only on image-report pairs often produce plausible reports that still confuse lesion side, misidentify sequence type, or mention unsupported findings. We present LesionSpeak, a segmentation-guided LoRA adaptation framework that uses lesion masks as training-time supervision without requiring masks at inference. Using 1,938 training MRI-report records from the AutoRG-Brain RadGenome-Brain MRI dataset, we encode s",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.36784": {
+   "title": "SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.36784v1 Announce Type: cross Abstract: AI scientists can already search the literature, propose hypotheses and design experiments, yet wet-lab execution still largely depends on human researchers. Embodied agents could take over these complex, repetitive operations, but training them directly on real instruments is risky, making simulation a practical alternative. Existing simulation assets, however, primarily target household settings and lack realistic instrument behavior. To address this critical gap, we present SciGenesis, a library of 500 high-quality scientific instrument assets across five disciplines: general laboratory work, chemistry, biology, medical laboratory science ",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.37386": {
+   "title": "Towards LLM-Driven Automation of Lagrangian Relaxation Design for Mixed-Integer Linear Programs",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.37386v1 Announce Type: cross Abstract: Lagrangian relaxation (LR) exploits the structure of mixed-integer linear programs (MILPs), but choosing constraints to dualize and designing primal heuristics require problem- specific expertise. Existing automated methods rely on matrix structure and problem-independent rules rather than the algebraic formulation. Large language models (LLMs), by contrast, can reason over both formulations and solver feedback. We present AutoLR, a computational laboratory where LLM agents score relaxations via Dual AUC and generate solver-free primal recovery and improvement programs. Across twenty MILP benchmarks, ten from published LR studies and ten held",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.37768": {
+   "title": "Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&E with IHC, Transcriptomics, and Proteomics",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.37768v1 Announce Type: cross Abstract: Accurate HER2 assessment guides breast cancer therapy, yet most deep learning approaches rely on a single stain or modality and a single cohort. The motivation of the study is driven by the need to understand the implications of both transcriptomics and proteomics data in informing multimodal contrastive learning of heterogeneous pathology. In addition, we seek to know if staged pairing of multimodal data can improve HER2 scoring since HER2-low matters clinically and H&E-only scoring is hard. We aim to leverage this multimodal contrastive learning to improve tumor classification, HER2 scoring, and typing of expressed protein. We present a mul",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2502.17132": {
+   "title": "Applications of Large Models in Medicine",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2502.17132v3 Announce Type: replace Abstract: This paper explores the advancements and applications of large-scale models in the medical field, with a particular focus on Medical Large Models (MedLMs). These models, encompassing Large Language Models (LLMs), Vision Models, 3D Large Models, and Multimodal Models, are revolutionizing healthcare by enhancing disease prediction, diagnostic assistance, personalized treatment planning, and drug discovery. The integration of graph neural networks in medical knowledge graphs and drug discovery highlights the potential of Large Graph Models (LGMs) in understanding complex biomedical relationships. The study also emphasizes the transformative ro",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2610.25089": {
+   "title": "DAGLoop: Aligning Method Design with Experimental Feedback in Automated AI Research",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2610.25089v2 Announce Type: replace Abstract: Automated AI research agents aim to improve machine learning methods by iteratively proposing, implementing, and evaluating candidate methods. Existing work uses the outcome of each evaluation to determine how the next candidate should be revised for performance improvement. However, a candidate often combines multiple design decisions, and its overall outcome alone does not reveal which decisions produced their expected effects, whether their required conditions were satisfied, or which decisions should be retained or revised. Inspired by ablation studies in the machine learning community, we propose DAGLoop to test the expected effect of ",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2603.25322": {
+   "title": "AD-CARE: A Criteria-guided LLM Agent Framework for Alzheimer's Disease Dementia Assessment from Heterogeneous Routine Clinical Data",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2603.25322v2 Announce Type: replace-cross Abstract: Alzheimer's disease (AD) dementia assessment in routine practice requires integrating heterogeneous, often incomplete clinical evidence while distinguishing AD from normal cognition, mild cognitive impairment, and non-AD dementia. Existing multimodal models typically collapse this evidence into end-point predictions, lacking the staged, criteria-based differential reasoning that clinical assessment requires, whereas generic large language model (LLM) reasoning remains clinically underconstrained and unreliable under incomplete inputs. Here we present AD-CARE, a criteria-guided LLM agent that performs four-class differential diagnosis ",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2608.07154": {
+   "title": "Representation Handoffs for OpenArm-Based Laboratory Mobile Manipulation",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2608.07154v2 Announce Type: replace-cross Abstract: Open-source robotics and foundation models have lowered the barrier to embodied AI, yet language-guided laboratory automation still requires reliable alignment from instructions and observations to safe actions. This field report presents an OpenArm-based mobile manipulation prototype for laboratory-style tasks, built by integrating dual OpenArm manipulators with a mobile base, vertical slide, RGB-D sensing, lidar-based mapping, ROS2/MoveIt execution, and profile-defined skill interfaces. The system is organized around representation handoffs: natural language requests are constrained into registered skill calls, sensor observations a",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2610.24002": {
+   "title": "spora: A Unified Multimodal Dataset and Platform for Spatial Proteomics",
+   "source": "arXiv cs.AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2610.24002v2 Announce Type: replace-cross Abstract: Spatial proteomics (SP) captures the molecular composition and spatial organization of tissues at single-cell resolution, opening a direct view of the cellular ecosystems that drive disease. Protein panels, acquisition platforms, and tissue contexts differ from one cohort to the next, and a coherent picture of tissue biology can only emerge from models trained to bridge this heterogeneity. Foundation models offer the natural path forward, but their training depends on large, harmonized corpora that span platforms, panels, and cohorts. No public resource currently approaches that scale; available data sit in small, narrowly scoped rele",
+   "first_seen": "2026-11-30"
+  },
+  "https://arxiv.org/abs/2611.35497": {
+   "title": "Releasing Low-Carbon Concrete Mixes on Model Predictions: A Case Study of Miscalibration at the Selected Mix and of Release Protocols with a Guaranteed Failure Rate",
+   "source": "arXiv stat.ML",
+   "published": "2026-11-30T05:00:00+00:00",
+   "summary": "arXiv:2611.35497v1 Announce Type: cross Abstract: A ready-mixed concrete producer who adopts a new low-carbon mix must release it before its 28-day compressive strength, which decides compliance, can be measured. We present a case study of this quality decision on 103 laboratory mixes from a public data set, over 300 replications, using established statistical tools. A Gaussian process strength model of the kind used in constrained Bayesian optimization predicted strength with a root mean squared error of 0.9 MPa, yet at the cheapest mix it rated compliant it stated a compliance probability of 0.985 while that mix complied in only 0.727 of replications. Choosing the most favorable mix select",
+   "first_seen": "2026-11-30"
   }
  },
  "feed_status": {
-  "Nature Neuroscience": "0 new of 8",
-  "bioRxiv Neuroscience": "0 new of 30",
-  "medRxiv Neurology": "0 new of 30",
-  "arXiv q-bio.NC": "no entries (HTTP 200)",
+  "Nature Neuroscience": "1 new of 8",
+  "bioRxiv Neuroscience": "30 new of 30",
+  "medRxiv Neurology": "10 new of 30",
+  "arXiv q-bio.NC": "18 new of 18",
   "Nature Medicine": "0 new of 8",
   "Nature Genetics": "0 new of 8",
   "Nature Aging": "0 new of 8",
-  "Nature Reviews Neuroscience": "0 new of 8",
+  "Nature Reviews Neuroscience": "3 new of 8",
   "Nature Reviews Neurology": "0 new of 8",
   "Nature Methods": "0 new of 8",
   "Nature Biotechnology": "0 new of 8",
-  "Molecular Psychiatry": "0 new of 8",
+  "Molecular Psychiatry": "2 new of 8",
   "Nature Machine Intelligence": "0 new of 8",
   "Neuron": "0 new of 12",
   "Cell Stem Cell": "0 new of 19",
   "Stem Cell Reports": "0 new of 12",
-  "Alzheimer's & Dementia": "0 new of 71",
+  "Alzheimer's & Dementia": "2 new of 73",
   "Lancet Neurology": "0 new of 23",
-  "Acta Neuropathologica": "0 new of 3 (via Crossref)",
+  "Acta Neuropathologica": "0 new of 100 (via Crossref)",
   "Molecular Neurodegeneration": "0 new of 100 (via Crossref)",
   "Brain": "0 new of 100 (via Crossref)",
-  "JAMA Neurology": "0 new of 100 (via Crossref)",
-  "Annals of Neurology": "0 new of 3 (via Crossref)",
-  "Neurobiology of Aging": "0 new of 1 (via Crossref)",
-  "Alzheimer's Research & Therapy": "0 new of 3 (via Crossref)",
+  "JAMA Neurology": "2 new of 2 (via Crossref)",
+  "Annals of Neurology": "0 new of 2 (via Crossref)",
+  "Neurobiology of Aging": "1 new of 2 (via Crossref)",
+  "Alzheimer's Research & Therapy": "2 new of 4 (via Crossref)",
   "Nature Reviews Drug Discovery": "0 new of 8",
   "Nature Biomedical Engineering": "0 new of 8",
-  "Molecular Therapy": "0 new of 2 (via Crossref)",
+  "Molecular Therapy": "0 new of 100 (via Crossref)",
   "Journal of Clinical Investigation": "0 new of 100 (via Crossref)",
-  "Cell Reports Medicine": "0 new of 100 (via Crossref)",
+  "Cell Reports Medicine": "0 new of 1 (via Crossref)",
   "Nature": "0 new of 75",
   "Nature Communications": "0 new of 8",
   "Scientific Reports (Neuroscience)": "0 new of 30",
-  "eLife": "0 new of 50",
-  "bioRxiv Genomics": "0 new of 30",
-  "arXiv q-bio.GN": "no entries (HTTP 200)",
-  "arXiv q-bio.QM": "no entries (HTTP 200)",
-  "arXiv cs.LG": "no entries (HTTP 200)",
+  "eLife": "3 new of 50",
+  "bioRxiv Genomics": "3 new of 30",
+  "arXiv q-bio.GN": "0 new of 5",
+  "arXiv q-bio.QM": "4 new of 16",
+  "arXiv cs.LG": "28 new of 635",
   "Science": "0 new of 36",
   "Science Translational Medicine": "0 new of 7",
   "Cell": "0 new of 22",
-  "Cell Reports": "0 new of 44",
-  "bioRxiv Genetics": "1 new of 30",
-  "bioRxiv Cell Biology": "2 new of 30",
-  "bioRxiv Molecular Biology": "0 new of 30",
-  "bioRxiv Bioinformatics": "1 new of 30",
-  "arXiv cs.AI": "no entries (HTTP 200)",
-  "arXiv stat.ML": "no entries (HTTP 200)",
+  "Cell Reports": "2 new of 56",
+  "bioRxiv Genetics": "2 new of 30",
+  "bioRxiv Cell Biology": "6 new of 30",
+  "bioRxiv Molecular Biology": "4 new of 30",
+  "bioRxiv Bioinformatics": "12 new of 30",
+  "arXiv cs.AI": "19 new of 656",
+  "arXiv stat.ML": "1 new of 79",
   "American Journal of Human Genetics": "0 new of 14",
   "Cell Genomics": "0 new of 14",
   "Genome Research": "0 new of 100 (via Crossref)",
-  "Genome Biology": "0 new of 2 (via Crossref)"
+  "Genome Biology": "0 new of 1 (via Crossref)"
  },
- "updated": "Sun Nov 29, 1:25 PM PST"
+ "updated": "Mon Nov 30, 6:49 PM PST"
 }
