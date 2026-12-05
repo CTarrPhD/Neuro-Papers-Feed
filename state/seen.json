@@ -15273,11 +15273,18 @@
    "published": "2026-12-04T00:00:00+00:00",
    "summary": "Large omics matrices often exceed the resolution available in a heatmap. We present TileSig, an open-source Python package for producing annotated, aligned heatmaps with access from R through reticulate. TileSig combines native rendering, reusable row and column orders, and numerical aggregation within predefined groups. We evaluated PNG, PDF and SVG export and demonstrated TileSig on cancer genomics and single-cell datasets. In a fetal lung RNA benchmark of 10,000 genes and 71,752 cells, median times from loaded inputs to PNG export were 5.85 s with TileSig, 330.76 s with PyComplexHeatmap and 588.74 s with R ComplexHeatmap. In a separate fetal lung demonstration, TileSig exported aligned RN",
    "first_seen": "2026-12-05"
+  },
+  "https://www.nature.com/articles/s41467-026-79948-x": {
+   "title": "Neuronal coupling of CG and non-CG DNA methylation is an evolutionarily conserved mechanism linking aging, development, and synaptic function",
+   "source": "Nature Communications",
+   "published": "2026-12-05T00:00:00+00:00",
+   "summary": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79948-x Aging is associated with widespread epigenetic changes in the brain, but the mechanisms underlying these changes remain unclear. Here, the authors identify an evolutionarily conserved coupling between CG and non-CG DNA methylation that strengthens with age and is linked to opposing patterns of gene expression in developmental and neuronal pathways.",
+   "first_seen": "2026-12-05"
   }
  },
  "feed_status": {
   "Nature Neuroscience": "0 new of 8",
-  "bioRxiv Neuroscience": "3 new of 30",
+  "bioRxiv Neuroscience": "0 new of 30",
   "medRxiv Neurology": "0 new of 30",
   "arXiv q-bio.NC": "no entries (HTTP 200)",
   "Nature Medicine": "0 new of 8",
@@ -15287,12 +15294,12 @@
   "Nature Reviews Neurology": "0 new of 8",
   "Nature Methods": "0 new of 8",
   "Nature Biotechnology": "0 new of 8",
-  "Molecular Psychiatry": "1 new of 8",
+  "Molecular Psychiatry": "0 new of 8",
   "Nature Machine Intelligence": "0 new of 8",
   "Neuron": "0 new of 12",
   "Cell Stem Cell": "0 new of 12",
   "Stem Cell Reports": "0 new of 12",
-  "Alzheimer's & Dementia": "1095 new of 1110",
+  "Alzheimer's & Dementia": "0 new of 1110",
   "Lancet Neurology": "0 new of 23",
   "Acta Neuropathologica": "0 new of 100 (via Crossref)",
   "Molecular Neurodegeneration": "0 new of 3 (via Crossref)",
@@ -15307,8 +15314,8 @@
   "Journal of Clinical Investigation": "0 new of 100 (via Crossref)",
   "Cell Reports Medicine": "0 new of 6 (via Crossref)",
   "Nature": "0 new of 75",
-  "Nature Communications": "0 new of 8",
-  "Scientific Reports (Neuroscience)": "1 new of 30",
+  "Nature Communications": "1 new of 8",
+  "Scientific Reports (Neuroscience)": "0 new of 30",
   "eLife": "0 new of 100",
   "bioRxiv Genomics": "0 new of 30",
   "arXiv q-bio.GN": "no entries (HTTP 200)",
@@ -15320,8 +15327,8 @@
   "Cell Reports": "0 new of 79",
   "bioRxiv Genetics": "2 new of 30",
   "bioRxiv Cell Biology": "1 new of 30",
-  "bioRxiv Molecular Biology": "2 new of 30",
-  "bioRxiv Bioinformatics": "4 new of 30",
+  "bioRxiv Molecular Biology": "1 new of 30",
+  "bioRxiv Bioinformatics": "3 new of 30",
   "arXiv cs.AI": "no entries (HTTP 200)",
   "arXiv stat.ML": "no entries (HTTP 200)",
   "American Journal of Human Genetics": "0 new of 9",
@@ -15329,5 +15336,5 @@
   "Genome Research": "0 new of 1 (via Crossref)",
   "Genome Biology": "0 new of 10 (via Crossref)"
  },
- "updated": "Sat Dec 5, 12:46 PM PST"
+ "updated": "Sat Dec 5, 1:25 PM PST"
 }
