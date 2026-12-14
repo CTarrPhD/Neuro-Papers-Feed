@@ -15046,8 +15046,8 @@
  },
  "feed_status": {
   "Nature Neuroscience": "0 new of 8",
-  "bioRxiv Neuroscience": "21 new of 30",
-  "medRxiv Neurology": "5 new of 30",
+  "bioRxiv Neuroscience": "0 new of 30",
+  "medRxiv Neurology": "0 new of 30",
   "arXiv q-bio.NC": "no entries (HTTP 200)",
   "Nature Medicine": "0 new of 8",
   "Nature Genetics": "0 new of 8",
@@ -15064,8 +15064,8 @@
   "Alzheimer's & Dementia": "0 new of 1114",
   "Lancet Neurology": "0 new of 23",
   "Acta Neuropathologica": "0 new of 1 (via Crossref)",
-  "Molecular Neurodegeneration": "1 new of 1 (via Crossref)",
-  "Brain": "1 new of 1 (via Crossref)",
+  "Molecular Neurodegeneration": "0 new of 1 (via Crossref)",
+  "Brain": "0 new of 1 (via Crossref)",
   "JAMA Neurology": "0 new of 100 (via Crossref)",
   "Annals of Neurology": "0 new of 100 (via Crossref)",
   "Neurobiology of Aging": "0 new of 1 (via Crossref)",
@@ -15079,7 +15079,7 @@
   "Nature Communications": "0 new of 8",
   "Scientific Reports (Neuroscience)": "0 new of 30",
   "eLife": "0 new of 100",
-  "bioRxiv Genomics": "2 new of 30",
+  "bioRxiv Genomics": "1 new of 30",
   "arXiv q-bio.GN": "no entries (HTTP 200)",
   "arXiv q-bio.QM": "no entries (HTTP 200)",
   "arXiv cs.LG": "no entries (HTTP 200)",
@@ -15088,15 +15088,15 @@
   "Cell": "0 new of 22",
   "Cell Reports": "0 new of 1",
   "bioRxiv Genetics": "0 new of 30",
-  "bioRxiv Cell Biology": "4 new of 30",
-  "bioRxiv Molecular Biology": "1 new of 30",
-  "bioRxiv Bioinformatics": "3 new of 30",
+  "bioRxiv Cell Biology": "1 new of 30",
+  "bioRxiv Molecular Biology": "0 new of 30",
+  "bioRxiv Bioinformatics": "2 new of 30",
   "arXiv cs.AI": "no entries (HTTP 200)",
   "arXiv stat.ML": "no entries (HTTP 200)",
   "American Journal of Human Genetics": "0 new of 9",
   "Cell Genomics": "0 new of 12",
   "Genome Research": "0 new of 2 (via Crossref)",
-  "Genome Biology": "0 new of 100 (via Crossref)"
+  "Genome Biology": "0 new of 1 (via Crossref)"
  },
- "updated": "Sun Dec 13, 7:54 PM PST"
+ "updated": "Sun Dec 13, 8:31 PM PST"
 }
