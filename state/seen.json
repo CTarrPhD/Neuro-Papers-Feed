@@ -27663,61 +27663,796 @@
    "published": "2026-12-14T00:00:00+00:00",
    "summary": "In human females, every cell inactivates one of its X chromosomes (X1 or X2). We developed a way to recognize each cell's X-inactivation choice from snRNA-seq data, then analyzed the neocortex of 75 brain donors. X-inactivation proportions varied widely across females and by cell type, in patterns that reflected developmental lineages. Gene-expression differences between X1-active and X2-active cells, which were negligible in most females, were profound in Rett syndrome (caused by X-linked MECP2 mutations) and CDKL5 Deficiency Disorder (CDD, caused by X-linked CDKL5 mutations). Though CDD and Rett have similar clinical symptoms, the cell-autonomous effects of MECP2 and CDKL5 mutations were u",
    "first_seen": "2026-12-15"
+  },
+  "https://www.nature.com/articles/s41593-026-02528-1": {
+   "title": "A cortical functional network mediating naturalistic navigation in humans",
+   "source": "Nature Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Nature Neuroscience, Published online: 15 December 2026; doi:10.1038/s41593-026-02528-1 Zhang et al. used fMRI and encoding models to map 11 functional regions in the human cerebral cortex that mediate naturalistic spatial navigation. Tuning in these regions is high dimensional and varies along broad gradients that span the cortex.",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.09.772765v1?rss=1": {
+   "title": "EEG temporal persistence and avalanche statistics during meditation: an exploratory sham-controlled photobiomodulation crossover study",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Background. Studies of photobiomodulation (PBM) and EEG have mostly measured oscillatory power, which shows how amplitude is spread across frequencies but not how large events are ordered and grouped in time. We asked whether PBM during meditation changes this temporal organization. Methods. In a randomized, double-blind, sham-controlled crossover experiment, 19 experienced meditators received 810-nm stimulation pulsed at 4, 10, 40 or 120 Hz, or sham. We pooled negative EEG peaks across channels and analyzed the same events at two levels that accounts of near-critical dynamics link: the ordering of inter-event intervals, quantified by the Hurst exponent from detrended fluctuation analysis, a",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.14.774030v1?rss=1": {
+   "title": "Central neuroimmune regulation of pain during sickness",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Heightened pain sensitivity is a hallmark of sickness, yet how the brain contributes to this phenomenon remains largely unknown. Here, we identify a population of sickness-responsive neurons in the ventral bed nucleus of the stria terminalis (vBNST) that regulates pain sensitivity during systemic inflammation. Activation of these neurons induces mechanical and thermal hypersensitivity and affective-motivational pain behaviors without reproducing the broader sickness state. Conversely, neuronal ablation attenuates mechanical hypersensitivity following distinct systemic immune challenges without alleviating thermal hypersensitivity or other sickness symptoms. Molecular profiling reveals expres",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773756v1?rss=1": {
+   "title": "Amyloid and caveolin-1 remodel the aging hippocampal proteome in Alzheimer's disease",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "INTRODUCTION Alzheimers disease (AD) is a neurodegenerative disorder characterized by progressive memory loss and cognitive decline. The hallmarks of AD are amyloid deposits and neurofibrillary tangles in the hippocampal formation and cortex. Caveolin-1 (CAV1) is the structural protein of caveolae and a scaffold that mediates signaling at the plasma membrane. CAV1 levels were shown to decline in patients and mouse models of type-2-diabetes, a risk factor of AD, and this decline correlates with the presentation of amyloidosis. On the other hand, CAV1 is elevated in postmortem brains of AD. Its genetic removal accelerates neurodegenerative phenotypes in mice, but what CAV1 contributes to the d",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.11.773356v1?rss=1": {
+   "title": "Contraction and Methylation of G4C2 Nucleotide Repeat Expansion by dCas9-Dnmt3a Alleviate the Pathology of C9orf72-associated ALS and FTD",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Nucleotide repeat expansion mutations have emerged as a new category of genetic cause for neurological diseases, so approaches to selectively modify expanded repeats within their genomic context are needed. Focusing on the GGGGCC (G4C2) repeat expansion in C9orf72 locus, the most common genetic cause for ALS and FTD (C9-ALS/FTD), we report that CRISPR/dCas9-Dnmt3a can contract and methylate the G4C2 repeat expansion. Using patient-derived iPSC and motor neurons, we find that targeting G4C2 repeats by dCas9-Dnmt3a results in the contraction of hundreds of pathological G4C2 repeats without detectable off-target effects at the transcriptional level. Mechanistically, G4C2 repeat contraction can ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.14.774047v1?rss=1": {
+   "title": "NPTX2 dynamics link ibogaine to inhibitory circuit remodeling and plasticity",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "We report that ibogaine can reinstate ocular dominance plasticity in mature mouse visual cortex and implicate neuronal pentraxin 2 (NPTX2) trafficking. Three days of monocular deprivation shifted cortical responses toward the open eye, a hallmark of critical-period plasticity. As in the juvenile visual cortex, overexpression of NPTX2, which stabilizes pyramidal inputs onto parvalbumin (PV) interneurons, prevented the shift. Ibogaine induced a rapid loss of synaptic NPTX2, consistent with shedding, and increased microglial uptake of PV postsynaptic material. Chemogenetic PV suppression reproduced this loss, indicating a critical role for PV activity in NPTX2 retention. PV cells were less like",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.14.773828v1?rss=1": {
+   "title": "Substantia nigra dopamine reshapes inhibition in the amygdala to allow fear extinction plasticity and learning",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Fear extinction updates threat memories, but how dopamine enables this process remains unclear. Here we identify a substantia nigra-amygdala pathway that supports extinction learning in rats. Combining synaptic physiology, pharmacology, optogenetics and dopamine imaging, we show that endogenous dopamine acts through D1 receptors to reshape the local environment synaptic environment. Dopamine reduces the amplitude and duration of local GABAergic inhibition in the anteroventral intercalated cell cluster (ITCav), without directly hyperpolarizing neurons, potentially creating a permissive environment for synaptic strengthening. Inhibiting nigral terminals during shock omission prevented extincti",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.14.773818v1?rss=1": {
+   "title": "Anatomical wiring and cognitive learning make distinct contributions to human cortical organisation",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "The human cortex supports diverse cognitive functions through specialised yet interconnected systems. Whether this organisation arises from anatomical wiring constraints or develops through cognitive learning remains unclear. Here we used recurrent networks mapped onto 200 cortical regions to separate these contributions from the spatial organisation of information pathways. Stronger wiring penalties increased modularity more consistently than increasing task diversity, and cost-only controls reproduced or exceeded trained modularity at matched sparsity. Anatomically placed inputs and outputs promoted alignment with cortical systems, which was markedly reduced by random placement. Functional",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773741v1?rss=1": {
+   "title": "Early-life adversity alters the development of corticotropin-releasing hormone-expressing neurons and their synaptic connections in the central nucleus of the amygdala",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Early-life adversity (ELA) is a risk factor for developing neuropsychiatric disorders like depression, which often involve aberrant stress reactivity and anhedonia. The central nucleus of the amygdala (CeA) is a stress-sensitive region involved in threat- and reward-related behaviors. Previous work investigating another stress-related brain region, the paraventricular nucleus of the hypothalamus (PVN), has shown that increased excitatory synapses onto corticotropin-releasing hormone (CRH)-expressing neurons is associated with increased threat reactivity in males later in life. However, it is unknown whether the effect of ELA on CRH+ neuronal development is conserved in other CRH-dense region",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.12.773587v1?rss=1": {
+   "title": "Actin-dependent peripheral localization of Myosin Id in immature neurons",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Myosin Id accumulates in the actin-rich spines of hippocampal neurons. We asked whether it also concentrates at the tips of growing neurites early in development and whether this localization depends on filamentous actin (F-actin). We expressed EGFP-Myosin Id in primary mouse hippocampal neurons and examined its distribution by confocal microscopy at 5 days in vitro (DIV5). In vehicle-treated neurons, EGFP fluorescence was prominent at neurite tips and along phalloidin-positive regions of the cell periphery. After 30 min of exposure to latrunculin A, phalloidin labeling was sparse. EGFP fluorescence remained visible along neurites, but the enrichment at their tips was no longer apparent. In ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773733v1?rss=1": {
+   "title": "Branching neurons produce rare, strong connections",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Across different animals, connections in the brain are universally heavy-tailed: compared to the average number of synapses in a connection, some rare connections are orders of magnitude stronger. Although these strong connections are critical for neural function, it remains unclear how neurons construct them. Here, we show that by branching during growth, neurons naturally produce heavy-tailed connections. Branching generates preferential attachment among synapses, which, in turn, leads to the emergence of strong connections. Across multiple species and neural systems, a minimal model predicts distributions of connection strength that quantitatively match large-scale connectomes. Moreover, ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.14.773838v1?rss=1": {
+   "title": "Widespread Inputs to the Nucleus of the Brachium of the Inferior Colliculus Connect Auditory Processing with Circuits Involved in Stress and Defensive Behavior",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "The nucleus of the brachium of the inferior colliculus (NBIC) is a large midbrain nucleus associated with spatial hearing, orienting, and auditory modulation of attention. Understanding the functional contributions of the NBIC has been limited by a lack of information on its inputs. Anterograde tracing studies identified projections to the NBIC from the inferior colliculus, auditory cortex and a few non-auditory regions, but there has not been a general survey of inputs to the NBIC. We used retrograde tracers to identify inputs to the NBIC in adult mice. We confirmed inputs from the auditory cortex and inferior colliculus and discovered substantial inputs from the auditory thalamus, superior",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.772739v1?rss=1": {
+   "title": "DSS-induced colitis reprograms neuron-glia metabolic coupling in the brain",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Inflammatory bowel disease (IBD) is frequently accompanied by cognitive and affective symptoms, yet the mechanisms linking peripheral intestinal inflammation to brain dysfunction remain incompletely understood. We hypothesized that colitis alters neuron-glia metabolic coupling, which is essential for maintaining brain energy homeostasis and neuronal function. To test this hypothesis, we investigated cerebral energy metabolism in a dextran sulfate sodium (DSS)-induced colitis model using multimodal metabolic imaging and spatial transcriptomics. We observed a striking dissociation between cerebral glucose uptake and downstream pyruvate metabolism. FDG-PET revealed increased glucose uptake, whe",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.14.773473v1?rss=1": {
+   "title": "Metabolic Architecture in Treatment-Resistant Depression and Brain Stimulation Effects Converge on Medial Prefrontal-Basal Ganglia Circuits",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Current understanding of the neural circuitry of treatment-resistant depression (TRD) derives largely from resting-state fMRI, which may not fully capture the brain's metabolic architecture. How this architecture is altered in TRD, and whether brain stimulation can modify it, remains unclear. Here we combined FDG-PET and fMRI to characterize cerebral metabolism across regional, inter-regional and network scales, and investigated how this architecture responds to sham-controlled left DLPFC 10-Hz rTMS, iTBS or sham stimulation. TRD showed a concordant multiscale fronto-limbic metabolic disturbance that converged most consistently on medial prefrontal-basal ganglia circuits and persisted after ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773566v1?rss=1": {
+   "title": "CHARACTERIZATION OF LATERAL REACTIVE STEPPING IN PEOPLE WITH MULTIPLE SCLEROSIS",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Multiple sclerosis (MS) is associated with impaired reactive balance, yet lateral reactive stepping responses in this population remain poorly understood. This study examined reactive stepping strategies and kinematics during lateral perturbations in people with MS (PwMS) compared to healthy controls. Methods: Fifteen PwMS and 18 age-matched healthy controls underwent lateral, from-stance surface perturbations delivered through an instrumented treadmill. Reactive stepping strategy (side vs. crossover), kinematics (latency and length of reactive step), and margin of stability at the first foot contact were assessed. Results: PwMS used the crossover step strategy significantly more frequently ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.12.773573v1?rss=1": {
+   "title": "Movement-induced changes in subthalamic stimulation-evoked recurrent neural activity",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Background: While beta-frequency oscillations are a promising feedback signal for adaptive deep brain stimulation (aDBS), their amplitudes can be attenuated during movement and stimulation. Evoked recurrent neural activity (ERNA), a circuit signature of the basal ganglia indirect pathway, represents a potential complementary biomarker that can be robustly measured during stimulation. Objective: To investigate whether ERNA dynamics are modulated by movement. Methods: Microelectrode recordings were acquired during awake DBS surgeries from eight people with Parkinson's disease (10 hemispheres). Stimulation was delivered at rest and during finger tapping to characterize movement-related changes ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.09.772337v1?rss=1": {
+   "title": "Conditional effects of FlyWire topology on learning efficiency and graph routing in a mushroom body GraphSAGE benchmark",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Connectome-constrained models are often used to test whether biological wiring confers computational advantage, but interpretation is difficult when sensory drive, degree structure, optimization, and readout vary together. We separated fixed anatomical PN->KC sensory input from directed message-passing adjacency in a two-layer GraphSAGE benchmark of the Drosophila mushroom body. The confirmatory comparison used one FlyWire FAFB v783 reconstruction, 30 paired task/initialization seeds, and 60 degree-preserving rewires per seed. The real graph reached a criterion of 0.75 in a trailing 20-trial held-out discrimination mean at a median of 748.5 updates, compared with 424.0 for within-seed pooled",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.08.772214v1?rss=1": {
+   "title": "The paroxysmal extreme pain disorder associated NaV1.7 variant F1462V enhances evoked but not spontaneous activity in human iPSC-derived sensory neurons",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Paroxysmal extreme pain disorder (PEPD) is a rare inherited pain disorder caused by gain-of-function variants in SCN9A, encoding the voltage-gated sodium channel NaV1.7. PEPD-associated variants are known to impair channel inactivation and increase excitability in heterologous systems and rodent sensory neurons. However, their effects in human sensory neurons have not been studied. Here, we investigated the PEPD-associated F1462V variant using sensory neurons from patient-derived induced pluripotent stem cells (iPSC-SNs) and CRISPR/Cas9-engineered isogenic iPSC lines carrying heterozygous or homozygous F1462V. Knock-in of the inherited erythromelalgia (IEM)-associated NaV1.7 I234T variant to",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773727v1?rss=1": {
+   "title": "Multisensory integration in thalamoamygdala pathway for fear representation shared between self and others",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Witnessing others' trauma evokes a similar traumatic experience in an observer. How does the brain feed the sensory signals of observed threats into the fear-processing center to produce a shared traumatic experience? Using a \"horror play\" paradigm to induce observational fear in mice, we found that Adcyap1-expressing neurons in the medial sector of the auditory thalamus (ATm) are required for both observational and self-experienced fear. By integrating auditory, visual, and nociceptive inputs from multiple brainstem regions, these neurons encode both observed and self-experienced threats. They relay shared threat representations to the lateral amygdala (LA), where they release Adcyap1-encod",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.12.773439v1?rss=1": {
+   "title": "From slides to atlas in minutes: adaptive slide scanning and damage-robust 3D brain registration",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Sections on slides remain the most common route to cellular-resolution brain maps, but automatic registration assumes one intact plane per section, and real sections tear, split, and lie face down. Slide scanners also spend a fixed focusing effort on every field, making them slow or inaccurate. We present DEPTH for mouse brain atlas registration and FathomScan for slide imaging. DEPTH replaces the single cutting plane with a dense prediction that gives every point of a section its own atlas coordinate and an estimate of that coordinate's error. Because manual alignment cannot label damaged tissue, DEPTH learns from synthetic sections cut digitally from the atlas and damaged in the ways real ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.10.773128v1?rss=1": {
+   "title": "Vascular Leakage Contributes to Secondary Cone Degeneration in a Mouse Model of Retinitis Pigmentosa",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Retinitis pigmentosa (RP), a leading cause of hereditary blindness, is a genetically heterogeneous retinal degenerative disease characterized by primary rod photoreceptor loss followed by secondary cone photoreceptor loss. Because cones mediate high-acuity daytime vision, this secondary cone degeneration accounts for the most severe vision loss and impairment experienced by patients. However, the mechanisms underlying secondary cone degeneration remain incompletely understood. Although vascular remodeling and blood-retinal barrier (BRB) dysfunction are common features of RP, whether vascular leakage contributes to secondary cone degeneration remains unclear. Here, we investigated the causal ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.11.772890v1?rss=1": {
+   "title": "Spatially-resolved multimodal profiling of entorhinal cortex layer IIa neurons in health and early amyloidosis",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "The entorhinal cortex (EC) is essential for episodic memory formation and a pathological hotspot in Alzheimer's disease (AD). During preclinical stages of AD, while amyloid plaques accumulate throughout the cortex, a subset of neurons from layer IIa of entorhinal cortex (ECIIa) are the first to undergo neurofibrillary tangle (NFT) formation and neurodegeneration. ECIIa neurons are heterogeneous at the molecular, morphological and electrophysiological levels, but how this heterogeneity is organized anatomically, how it relates to gene expression, and how amyloid-{beta} (A{beta}) perturbs it, remain unknown. We combined whole-cell patch-clamp, morphological reconstruction and RNA-sequencing at",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773642v1?rss=1": {
+   "title": "A resting-state repertoire for diverse cortical task responses",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "When different tasks engage the same region of the cerebral cortex, what do their responses have in common? Cortical geometry shapes the large-scale structure of brain activity, and measurements at rest can predict task responses. In five association and visual cortical regions, three tasks preferentially used spatial patterns estimated from that region's resting connectivity with distant brain systems. This preference persisted after partial sleep deprivation and after removing group-average responses. Within individuals, tasks expressed different combinations of these patterns. With the same resting basis and task-specific covariances, a zero-mean model predicted held-out maps better than ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.09.767731v1?rss=1": {
+   "title": "Post-encoding hippocampal-targeted transcranial temporal interference stimulation alleviates forgetting of object-location associations",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Background: The post-encoding wakeful period is a critical window for memory consolidation, yet whether hippocampal-targeted transcranial temporal interference stimulation (tTIS) delivered during this period can enhance episodic memory retention, and whether its effects depend on stimulation envelope frequency, remains unknown. Objective: We investigated whether post-encoding hippocampal tTIS alleviates forgetting of object-location associations and whether its effects are envelope-frequency-specific. Methods: In a single-blind, sham-controlled, between-participants study, ninety healthy young adults learned object-location associations and then received 30-min tTIS targeting the left hippoc",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.12.773484v1?rss=1": {
+   "title": "RISE: fine-grained mapping of regional functional identity in individual human brains",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "The cortex is a mosaic of areas whose distinct molecular, cytoarchitectonic and functional identities support its diverse functions. Yet quantifying how these identities vary across living individuals remains challenging. Here we introduce Regional Identity Signature Expression (RISE), which learns a latent space of regional identity from connectivity, gradients and dynamics in resting-state functional MRI and measures how strongly each ~15 mm2 parcel of an individual cortex expresses it. Without knowing a parcel's location, RISE recognized its area in held-out data (93.4% accuracy; chance, 5%). Across 61 behavioral traits, it predicted nearly twice as accurately as voxel-based morphometry a",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.10.773089v1?rss=1": {
+   "title": "LUMINAS: An accessible spatial proteomics framework for interrogating the nervous system in development and disease",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Understanding the molecular and spatial complexity of the nervous system requires approaches that capture proteins within their native cellular environments. Here, we describe LUMINAS (layered uncovering of molecules via iterative neuro-antibody staining), an accessible spatial proteomic framework that expands the molecular resolution of conventional immunofluorescence experiments, and Callisto, an accompanying analysis R package. LUMINAS facilitates successive rounds of immunolabeling in sections of neural tissue and wholemount preparations. We demonstrate its utility in uncovering developmental trajectories within the embryonic forebrain, capturing differentiation state-dependent alteratio",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.11.773035v1?rss=1": {
+   "title": "Empathic pain elicits brain-body state matching in mice",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Empathy, the capacity to perceive and share anothers internal state, is one of the defining features of social life, and is critical for health and wellbeing. The neural mechanisms of empathy related behaviors, like state matching, are increasingly understood. Yet the whole-body physiological consequences of state matching are unknown. Here, we compared behavioral, neural, metabolic, immune, and fecal microbial responses following our social transfer of pain paradigm. During this state matching assay mice with inflammatory pain socially interact with a familiar uninjured bystander. After a one hour interaction bystanders developed mechanical hypersensitivity matching the pain partner and sho",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.12.773572v1?rss=1": {
+   "title": "Repeated winning experiences of C57BL/6J mice lead to variable outcomes in competition with ICR mice",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Successful and failure experiences shape subsequent behavior, with substantial individual differences in the direction and magnitude of these behavioral changes. Although the behavioral effects of such experiences have been studied extensively in rodents, the underlying mechanisms of individual differences in these effects remain poorly understood. Here we examined behavioral adaptation of C57BL/6J mice following repeated winning experience against a larger ICR mice using forced-win tube test, a modified method that a shutter was used to ensure wins behind the C57BL/6J mice. Repeated winning experience shifted from loser to winner in C57BL/6J mice with substantial individual differences. Int",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773529v1?rss=1": {
+   "title": "NeuroSeq: A Functional Network Method for Analyzing Sets of Neural Spike Trains",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Cortical populations traverse metastable states, but inferring state sequences from spike trains usually means fitting a generative model with a prespecified number of states to short, trial-aligned windows. We introduce NeuroSeq, which defines states by the community structure of functional networks inferred from simultaneously recorded neurons and detects transitions as stable network reconfigurations. NeuroSeq infers the number of states from the data and uses a fixed parameterization that does not grow with ensemble size, so it applies to long continuous recordings. In synthetic spike trains, NeuroSeq localized transitions to the resolution set by its analysis window and recovered state ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773660v1?rss=1": {
+   "title": "Does alpha frequency support temporal parsing in visual perception?",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Alpha oscillations have been proposed to define temporal integration windows, such that faster alpha yields finer temporal resolution (the temporal integration window account). Using identical stimuli in a segregation (odd-element) and an integration (missing-element) task, a previous MEG study reported that alpha frequency is strategically adjusted to temporal task demands, being higher when two successive displays must be segregated than when they must be integrated. Given the potentially broad theoretical implications of such a finding, we conducted a higher-powered EEG replication. Alpha frequency was estimated with instantaneous frequency analysis, using both fixed and personalized filt",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773649v1?rss=1": {
+   "title": "A laminar spatially heterogeneous whole-brain model captures resting-state EEG and fMRI",
+   "source": "bioRxiv Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "While simultaneous electroencephalography (EEG) and functional MRI (fMRI) are routinely recorded and the empirical link between their signals is extensively studied, how both signals arise from the same underlying dynamics remains poorly understood. Here, we present a laminar, spatially heterogeneous whole-brain model that generates both EEG and blood-oxygen-level-dependent (BOLD) signals endogenously from its neuronal population activity. Each of the 41 cortical areas is modeled as an eight-population laminar microcircuit, coupled via empirical structural connectivity, with cortical hierarchy derived from the T1-weighted/T2-weighted (T1w/T2w) ratio modulating local properties, thalamic inpu",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.14.26370407v1?rss=1": {
+   "title": "Day-to-day symptom burden in Long COVID and its relation to measures of pain sensitivity, pain modulation, and objective sleep",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Chronic pain, poor sleep, and fatigue are debilitating symptoms in Long COVID (LC). Whether alterations in objective sleep and central pain modulation contribute to this burden remains unclear. This exploratory study investigated day-to-day symptom burden in LC compared to fully recovered and never-infected controls, and its relation to measures of objective sleep, pain sensitivity and modulation. Participants: N=31 with LC, N=8 with complete recovery from SARS-CoV-2 infection (No LC), N=31 with no infection (Never-Infected). Study design: Combined 14-day at-home and 1-day in-laboratory protocol to assess (1) day-to-day symptom burden, (2) pain sensitivity, central pain inhibition and facili",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.14.26368977v1?rss=1": {
+   "title": "Individualised brain signatures in a FTLD clinical cohort: cognitive relevance and disease progression",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Background: Frontotemporal lobar degeneration (FTLD) is a highly heterogeneous neurodegenerative disease, and its variability in pathology and symptoms makes individual diagnosis and prognosis challenging. Most neuroimaging research assumes homogeneity within patient cohorts, but neuroanatomical normative modelling allows for the estimation of individual deviations from the norm, across different brain regions. This study quantifies neuroanatomical dissimilarity patterns in FTLD patients, including longitudinally, and their links with cognition. Methods: Volumetric T1-weighted brain MRIs of 496 participants (89 healthy controls (HC), 149 behavioural variant frontotemporal dementia (bvFTD), 2",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.14.26370271v1?rss=1": {
+   "title": "Clinical Genetic Testing in Parkinson's Disease: Update from 34,575 PD GENEration Participants",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Objectives: Despite significant advances, the genetics of Parkinson's disease (PD) remain incompletely characterized due to a historical focus on select genes, variants, or populations. PD GENEration is an international study providing genetic testing and counseling to people with PD (PwP) at no cost to advance genetic discovery and facilitate precision medicine trial enrollment. Here, we characterize genetic findings from the expanded international cohort. Methods: PwP enrolled in PD GENEration underwent clinical exome or whole genome sequencing at a clinically certified laboratory with variants curated for seven PD-related genes (LRRK2, GBA1, PRKN, SNCA, PINK1, PARK7, and VPS35). Pathogeni",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.14.26370456v1?rss=1": {
+   "title": "The shape of relief: cluster-free EEG microstates, unlike band power, follow the analgesic course of neuromodulation within single patients",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Tracking slowly evolving brain states within a single electroencephalographic (EEG) recording is essential for objective monitoring in clinical neuroscience and neuromodulation. Over prolonged sessions, vigilance and impedance changes produce gradual drift, whereas electrical stimulation can shift global oscillatory amplitude without clinical benefit. EEG microstates remove global amplitude by normalising scalp potential maps, yet classical discrete clustering forces smooth spatial transitions into rigid class boundaries. Which components of microstate representations genuinely outperform band power and spatial covariance on the same recordings, and under which confounds, has remained unclea",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.11.26370239v1?rss=1": {
+   "title": "Which hubs pay the cost? Dimensions of hubness and ionic homeostasis signature in focal epilepsies",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Brain hubs are conceptually defined as highly central and connected regions, associated with high metabolic demands and could be more susceptible to energetic stress. On the other hand, high connectivity of within-hub networks could provide protective redundancy. These concepts need clarification when studying drug-resistant focal epilepsies, which are prototypical network diseases with surgical implications. Yet, there is no consensus definition of \"hubness\", and hubs represent different objects when considering structural, functional connectivity or different graph metrics. Whether this diversity of mathematical and methodological definitions reflects an underlying physiology with clinical",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.12.26370320v1?rss=1": {
+   "title": "Attenuated gait-phase-related spectral dynamics in early Parkinson's disease",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Gait impairments in Parkinson's disease (PD) become more pronounced when walking is combined with a cognitive task (dual-tasking) or constrained by the environment. However, it is not well understood how the disease, cognitive load, and environmental constraints interact during walking, and how this interaction is reflected in cortical activity. In this cross-sectional study, 11 individuals with PD (61.7 {+/-} 6.5 years; 4 women) and 13 healthy controls (HC; 63.0 {+/-} 6.8 years; 5 women) completed a walking task, manipulating task condition (single- vs. cognitive-motor dual-task) and lane width (wide vs. narrow). A 128-channel mobile electroencephalography (EEG) synchronized with motion cap",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.13.26370114v1?rss=1": {
+   "title": "GABA, Glx and Related Neurometabolites in Narcolepsy and Idiopathic Hypersomnia: A Harmonized Spectroscopy Study",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Introduction: Narcolepsy type 1 (NT1), narcolepsy type 2 (NT2) and idiopathic hypersomnia (IH) are central disorders of hypersomnolence (CDH). The neurometabolic effects of hypocretin deficiency in NT1 remain unclear, and NT2 and IH lack reliable biomarkers. Structural and functional alterations have been observed in default mode network regions of CDH patients, yet neurochemical drivers remain under-investigated. We investigated whether neurometabolites in medial prefrontal cortex (mPFC) and posterior cingulate cortex (PCC) differ between CDH groups and healthy controls (HC), relate to symptom burden, and aid in subtype differentiation. Methods: In this harmonized multicenter study, CDH pat",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.13.26370358v1?rss=1": {
+   "title": "MRI and entorhinal tau PET for three-year risk prediction in preclinical Alzheimer's disease",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Background Do brain scans improve three-year forecasts of clinical progression once cognitive performance and amyloid burden are known? We also asked whether adding entorhinal tau would change whom a study invites for follow-up. Methods We conducted a post hoc analysis of 1,059 cognitively unimpaired A4 trial participants with elevated amyloid. Progression required a global Clinical Dementia Rating of at least 0.5 at two consecutive visits. We compared models in the same participants across five test folds. We assessed probability error, risk ranking, calibration and hypothetical invitations at fixed capacity. Results By three years, 104 participants had confirmed progression. With features ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.14.26370410v1?rss=1": {
+   "title": "Aperiodic neural activity predicts the effect of dopaminergic medication on Parkinson's disease symptom laterality",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Motor-symptom laterality is a defining clinical feature of Parkinson's disease, yet its neurophysiological basis and its reconfiguration by dopaminergic treatment remain poorly characterized. Here we quantify intra- and interhemispheric imbalances in the aperiodic components of resting-state MEG recordings, acquired from 20 patients with Parkinson's disease under both ON and OFF dopaminergic medication. The directional propagation bias of aperiodic neural activity was measured as the asymmetric component of Avalanche Transition Matrices (ATMs). We show that intrahemispheric ATM propagation asymmetry across subcortical and cortical connections correlates with contralateral symptom intensity (",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.11.26370244v1?rss=1": {
+   "title": "Imaging and clinical features associated with epilepsy in glioblastoma: an exploratory consensus feature-selection analysis",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Epileptic seizures are a frequent symptom of glioblastoma, yet it remains unclear which features are associated with epilepsy, as clinical, volumetric, spatial, and radiomic descriptors are usually examined separately. We analyzed preoperative MRI of 176 patients with glioblastoma (107 with epilepsy, which manifested at presentation in 64 and after diagnosis in 43). We segmented the tumors by fusing the outputs of four BraTS challenge algorithms and extracted 952 features from six complementary families, ranging from morphology and anatomical localization to radiomics and clinical variables. Features were selected by a consensus of univariate correlation, univariate logistic regression, and ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.11.26369234v1?rss=1": {
+   "title": "Temporal Irreversibility Improves EEG-Based Characterization of Brain States after Cardiac Arrest",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Objective: To determine whether temporal irreversibility, a measure of temporal asymmetry in neural dynamics, adds information beyond established EEG measures for identifying and characterizing electrophysiological phenotypes after cardiac arrest. Methods: We retrospectively studied 73 adults not following commands who underwent EEG within the first three post-arrest days. Using unsupervised clustering without outcome information, patients were grouped first using spectral EEG features alone, then after adding complexity and connectivity measures, and finally after adding temporal irreversibility. Bootstrap resampling assessed cluster reproducibility and separation. Stage comparisons used fa",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.14.26370393v1?rss=1": {
+   "title": "Smaller hippocampal volume is indirectly associated with a larger brain age gap through DTI-ALPS in left-sided temporal lobe epilepsy with hippocampal sclerosis",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Objective: To examine how ipsilateral hippocampal volume and the diffusion tensor image analysis along the perivascular space (DTI-ALPS) index relate to structural brain age gap (BAG) in unilateral temporal lobe epilepsy with hippocampal sclerosis (TLE-HS), including the statistical indirect association through DTI-ALPS. Methods: This single-center cross-sectional study included 65 patients with left-sided TLE-HS, 70 with right-sided TLE-HS, and 65 healthy controls. We used covariate-adjusted Welch-type models for group comparisons and multiple linear regression with Benjamini-Hochberg false discovery rate (FDR) correction for within-group associations. In each patient group, we estimated th",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.13.26370338v1?rss=1": {
+   "title": "NULISA singleplex plasma brain-derived pTau217 detects abnormal brain amyloid burden with high accuracy and predicts cognitive decline in an Asian cohort",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Background: Plasma phosphorylated Tau217 (pTau217) has demonstrated superior performance as a biomarker of Alzheimers disease (AD)-associated brain amyloid pathology, but most assays use detection antibodies which do not discriminate between alternatively spliced brain vs peripheral sources of pT217, and studies have focused on western populations. Methods: We used a novel NULISAqpcr-based singleplex assay which detects brain-derived pTau217 (BD-pTau217) plasma concentrations, and evaluated both its diagnostic and prognostic performance in a longitudinally assessed Asian cohort, of which 217 participants also underwent amyloid positron emission tomography (PET) scans. Outcomes measured were ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.13.26370367v1?rss=1": {
+   "title": "NULISA-Based Plasma Proteomic Signatures of Regional Synaptic Loss in Alzheimer's Disease and Cognitive Decline",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "INTRODUCTION: Synaptic loss is a key driver of cognitive decline, yet related plasma biomarkers remain largely unexplored. We combined 18F-SynVesT-1 SV2A PET with NULISA proteomics to identify plasma protein signatures associated with regional synaptic density. METHODS: 86 individuals with cognitive decline were included (44 with Alzheimer's disease (AD) and 42 non-AD). The NULISA-based plasma proteomic profile, constituted by factor analysis of NULISA quantification values into seven covarying factors, was related to 18F-SynVesT-1 PET. Loading-weighted composite scores were correlated with partial-volume-corrected standardized uptake value ratios referenced to the centrum semiovale (SUVR-CS",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.11.26370282v1?rss=1": {
+   "title": "Frozen brain foundation model representations versus quantitative electroencephalography for predicting neurological outcome after cardiac arrest",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Aim: To determine whether frozen representations from a general-purpose brain foundation model, the Universal Brain Model (UBM), predict poor neurological outcome after cardiac arrest better than conventional quantitative electroencephalography (qEEG). Methods: We analysed 1,020 comatose patients in the International Cardiac Arrest Research (I-CARE) EEG database using the PhysioNet Challenge 2023 partitions (development 714, test 306). From the last 5 minutes of each recording hour we extracted frozen UBM embeddings and 18 qEEG features. Models combining each feature set with clinical variables were selected on validation data by one pre-specified rule and tested at 12, 24, 48 and 72 hours a",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.11.26370289v1?rss=1": {
+   "title": "When Breathing Loses Its Rhythm: Exercise Unmasks Ventilatory Instability After Stroke",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Background: Exercise oscillatory ventilation (EOV) is a manifestation of ventilatory instability associated with adverse clinical outcomes in heart failure. Clinical and preclinical evidence suggests that stroke can disrupt respiratory regulation. However, the temporal characteristics of ventilation during exercise after stroke remain poorly understood. We sought to identify and characterize patterns of oscillatory breathing (OB) during exercise after stroke and describe accompanying clinical, physiological, and functional characteristics. Methods: This secondary analysis included raw breath-by-breath data from baseline graded exercise testing in 48 individuals with chronic stroke enrolled i",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.13.26370352v1?rss=1": {
+   "title": "Cohort profile: the Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD), a self-sustained research cohort in memory care, southern Brazil",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Purpose The Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD) was established to test whether structured, harmonisable, longitudinal research data and biobanking can be generated within routine secondary care for cognitive disorders, without a dedicated research grant. Participants PORTO-AD is based at the Memory Center of Hospital Moinhos de Vento, a philanthropic, private secondary-care service in Porto Alegre, southern Brazil. All patients aged 18 years or older seen since the service opened in October 2023 are enrolled. As of 28 October 2026, 547 participants had been enrolled (mean age 70.7 years; 66% women; median 16 years of schooling; 95% White ancest",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.14.26370426v1?rss=1": {
+   "title": "Sodium channel mosaicism links variant burden to cortical malformation, network dysfunction, and antisense oligonucleotide rescue",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Prenatal channelopathies are severe disorders caused by abnormal ion channel function in developing tissues associated with germline heterozygous variants. Here we evaluate how the variant allele fraction (VAF) of a pathogenic variant correlates with disease severity in a brain malformation (MCDs) associated gene SCN3A. We find that a gain-of-function ion-channel pathology in only a subset of cells may be sufficient to trigger MCDs with a spectrum of severity. We identify two unrelated individuals with the same de novo p.R1621Q mutation in SCN3A, one mosaic and one germline. The individual with a mosaic variant (~17% VAF) presented with bilateral Perisylvian polymicrogyria (PMG). The individ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.medrxiv.org/content/10.64898/2026.12.12.26370329v1?rss=1": {
+   "title": "Amygdala Subregion Atrophy in Parkinson's Disease is associated with Visual Hallucinations and Cognitive Impairment",
+   "source": "medRxiv Neurology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Background The amygdala is implicated in the non-motor manifestations of Parkinsons disease (PD), but the longitudinal changes and clinical associations of its subregions remain unclear. Methods We examined whole-amygdala and subregional volumes in 468 participants with PD and 165 healthy controls, including 228 with longitudinal imaging. Subregions comprised the superficial cortex-like laminated region (sCLR), basolateral amygdala (BLA) and centromedial amygdala (CMA). We assessed associations with visual hallucinations (VH), cognitive impairment and clinical subtypes defined by motor and non-motor burden. Results Baseline volumes did not differ between PD and controls. Whole-amygdala volum",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23308": {
+   "title": "The brain learns building topology before it knows the building",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23308v1 Announce Type: new Abstract: People who live and work in a building come to know its layout implicitly, often before they can describe it. We tested whether this implicit knowledge depends jointly on the building's topology and on whether room contents follow a topology-aligned rule. Thirty-five adults navigated an eight-room virtual building extinguishing fires; the extinguisher was placed by a wing-contingent rule (Structured) or randomly per room (Unstructured). Structured participants extracted an abstract wing-level regularity that generalised across rooms in a wing, paid a categorical retrieval cost at community boundaries, and approached a lower asymptotic floor rea",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23510": {
+   "title": "A simple origin for diverse scaling laws in neural activity",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23510v1 Announce Type: new Abstract: Scale-free patterns across neural populations are observed throughout the brain, with a zoology of scaling exponents reported across brain regions, species, and experimental conditions. Why these differences arise is not known. Scaling has been reproduced by networks tuned to criticality and by models in which neurons are coupled to a few latent inputs. We ask how each accounts for differences in exponents and explains empirical observations better. In a locally interacting network tuned to criticality, we show that measured exponents depend on network size and on whether neurons are sampled locally or randomly, even within a field of view much",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.24080": {
+   "title": "Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.24080v1 Announce Type: new Abstract: Human cortical organoids are increasingly used as computational substrates in organoid intelligence, where patterned electrical stimulation is used to train networks, and their evoked responses are read out to classify inputs or drive behaviour. This premise assumes that stimulus-evoked plasticity is a stable, reliable property of the tissue. We tested this assumption directly by characterizing stimulus-evoked network dynamics in human cortical organoids on high-density microelectrode arrays under two stimulation regimes differing in their intra-burst frequency. We first developed a graph-computational framework to quantify stimulus-evoked sign",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.24200": {
+   "title": "Developmental Reorganization of Neuronal Activity from One-Mode to Many-Mode Criticality",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.24200v1 Announce Type: new Abstract: In the developing brain, spontaneous activity guides circuit formation, with highly synchronized bursts progressively giving way to weakly correlated, sparse activity as inhibition matures. How this transition reshapes the collective and informational organization of neural activity beyond the reduction in mean pairwise correlations, and which circuit changes underlie it, remain unclear. Combining longitudinal two-photon calcium imaging of developing mouse somatosensory cortex, adult recordings and a minimal model of a sparse excitatory-inhibitory network, we show that the collective structure of cortical activity reorganizes in a coordinated w",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.21961": {
+   "title": "How learning shapes connectivity in low-rank recurrent neural networks",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.21961v1 Announce Type: cross Abstract: As biological and artificial networks learn tasks, their connectivity and activity acquire structure. What does this structure look like? We develop a Bayesian theory of learning in low-rank recurrent networks, whose dynamics are described by a few collective variables. For large networks, we derive the distribution of learned connectivity weights in closed form, self-consistently with these dynamics. As task pressure grows, the connectivity distribution develops correlations at a first-order transition, then becomes non-Gaussian, forming subpopulations of functionally specialized units shaped by the activation function.",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23153": {
+   "title": "The AKT1-MMP9 self-reinforcing pathological loop in neurological Long COVID",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23153v1 Announce Type: cross Abstract: Long COVID (LC) is a multisystem syndrome characterized by persistent fatigue, neurocognitive dysfunction and neurovascular changes following SARS-CoV-2 infection, yet its precise molecular mechanisms remain unclear. This review proposes a literature-derived reciprocal AKT1-MMP9 network wherein intracellular AKT1 functions as a central signaling hub and extracellular MMP9 as its principal proteolytic effector. This network may integrate four interconnected pathological processes, viz. neuroinflammation and immune dysregulation, impaired autophagy and mitophagy, mitochondrial dysfunction with metabolic and bioenergetic failure associated with ",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.24729": {
+   "title": "Neural Decoding for Brain-Machine Interfaces: A Review and Roadmap via the Lens of Signal Separation",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.24729v1 Announce Type: cross Abstract: Neural decoding for intracortical brain-machine interfaces (BMIs) faces two persistent challenges: achieving high within-domain accuracy and maintaining cross-domain robustness. Substantial trial-to-trial variability and limited understanding of complex neural structures and their behavioral roles complicate decoder design, while cross-session nonstationarity undermines robustness. We classify and analyze existing decoders through two complementary lenses: neural signal separation and the model-objective-algorithm triad. The former considers an idealized additive decomposition of neural observations in which the relevant component retains all",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.24853": {
+   "title": "How recurrent networks learn from many patterns: a forward-backward dynamical mean-field theory",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.24853v1 Announce Type: cross Abstract: Recurrent networks learn by reshaping the weights that govern their dynamics, and how they do so, when the number of training patterns is comparable to the number of neurons, has remained beyond the reach of existing theories. In this work, we develop a dynamical mean-field theory of Bayesian learning in this regime. For linear networks trained on sequences of T steps, learning is described by a single T x T matrix, the covariance of the readout weights carried backward through the dynamics, whose size does not depend on the number of patterns. This matrix is determined by a forward-backward self-consistency that balances the fit to the targe",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.24909": {
+   "title": "A foundation model of visual brain activity across modalities and species",
+   "source": "arXiv q-bio.NC",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.24909v1 Announce Type: cross Abstract: Most brain foundation models are specific to a single recording modality or species. Here we introduce NeuroPlato, a model that maps between visual stimuli and neural recordings by aligning them in a shared representation space. Our training and evaluation corpus comprises 4.4 million human and macaque trials. We jointly pretrain the neural backbone from scratch on electroencephalography, magnetoencephalography, functional magnetic resonance imaging, multi-unit activity and local field potentials. With repetition-averaged embeddings, top-1 image retrieval accuracy among 200 candidates reaches 96.3% on THINGS-EEG2 and 81.2% on THINGS-MEG. Unde",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.nature.com/articles/s41588-026-02874-7": {
+   "title": "Genetic and functional analysis of unproductive splicing using LeafCutter2",
+   "source": "Nature Genetics",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Nature Genetics, Published online: 15 December 2026; doi:10.1038/s41588-026-02874-7 LeafCutter2 identifies and quantifies alternative splicing that triggers nonsense-mediated mRNA decay. The authors map unproductive splicing across human tissues and non-human species, and link it to gene expression and Alzheimer’s disease risk.",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.nature.com/articles/s43587-026-01280-2": {
+   "title": "Fusing depth and breadth in plasma proteomics to scale deep Alzheimer’s phenotyping to global cohorts",
+   "source": "Nature Aging",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Nature Aging, Published online: 15 December 2026; doi:10.1038/s43587-026-01280-2 Tasaki et al. use deeply characterized cohorts to predict approximately 100 clinical and neuropathological traits from plasma proteins in nearly 19,000 individuals, improving the performance and interpretability of proteomics-based Alzheimerʼs disease classification.",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.nature.com/articles/s41583-026-01118-1": {
+   "title": "Reply to ‘A balanced view of the causal mapping of human brain function’",
+   "source": "Nature Reviews Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Nature Reviews Neuroscience, Published online: 15 December 2026; doi:10.1038/s41583-026-01118-1 Reply to ‘A balanced view of the causal mapping of human brain function’",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.nature.com/articles/s41583-026-01119-0": {
+   "title": "A balanced view of the causal mapping of human brain function",
+   "source": "Nature Reviews Neuroscience",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Nature Reviews Neuroscience, Published online: 15 December 2026; doi:10.1038/s41583-026-01119-0 A balanced view of the causal mapping of human brain function",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.nature.com/articles/s41380-026-03999-1": {
+   "title": "Perinatal sevoflurane preconditioning confers durable offspring resilience to PTSD-like behaviors via coordinated remodeling of the gut-microbiota-brain axis and activation of the hippocampal SIRT1-BDNF signaling cascade",
+   "source": "Molecular Psychiatry",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Molecular Psychiatry, Published online: 15 December 2026; doi:10.1038/s41380-026-03999-1 Perinatal sevoflurane preconditioning confers durable offspring resilience to PTSD-like behaviors via coordinated remodeling of the gut-microbiota-brain axis and activation of the hippocampal SIRT1-BDNF signaling cascade",
+   "first_seen": "2026-12-15"
+  },
+  "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.72063?af=R": {
+   "title": "Participant attitudes toward returning individual results from CADASIL research",
+   "source": "Alzheimer's & Dementia",
+   "published": "2026-12-15T08:50:22+00:00",
+   "summary": "Alzheimer's &Dementia, Volume 22, Issue 12, December 2026.",
+   "first_seen": "2026-12-15"
+  },
+  "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.72062?af=R": {
+   "title": "Detection of tau spatial extent using MK6240 and flortaucipir PET",
+   "source": "Alzheimer's & Dementia",
+   "published": "2026-12-15T08:45:12+00:00",
+   "summary": "Alzheimer's &Dementia, Volume 22, Issue 12, December 2026.",
+   "first_seen": "2026-12-15"
+  },
+  "https://doi.org/10.1186/s13024-026-01019-y": {
+   "title": "Cross-platform reproducible plasma proteomic signals implicate early immune–axonal and lipid dysregulation in Parkinson’s disease",
+   "source": "Molecular Neurodegeneration",
+   "published": "2026-12-16T00:01:45+00:00",
+   "summary": "Abstract Background Large-scale plasma proteomics increasingly relies on aptamer-based SomaScan and antibody-based Olink assays, yet limited cross-platform reproducibility undermines the reliability of detected signals and obscures biological interpretation. We sought to resolve this discordance, identify reproducible plasma signals in Parkinson’s disease (PD), and characterize the early biology they capture. Methods We integrated two international PD plasma proteomic resources generated on SomaScan and Olink, and quantified the extent and sources of cross-platform discordance. We then restricted model development to proteins showing concordant directional changes across platforms, derived a",
+   "first_seen": "2026-12-15"
+  },
+  "https://doi.org/10.1186/s13024-026-01029-w": {
+   "title": "High-plex CSF proteomics highlights vascular and immune alterations in β-amyloid-negative corticobasal syndrome",
+   "source": "Molecular Neurodegeneration",
+   "published": "2026-12-15T15:58:09+00:00",
+   "summary": "Abstract Background The clinical phenotype of corticobasal syndrome can be caused by aggregation of various proteins in the brain, including 4-repeat tau in a substantial proportion of the patients. Reliable biomarkers for differentiating corticobasal syndrome with aggregation of 4-repeat tau from related parkinsonian disorders remain limited. We therefore aimed to (i) map syndrome-associated CSF proteomic profiles across various parkinsonian disorders, (ii) identify associated molecular pathways and (iii) explore candidate protein markers capable of differentiating β-amyloid negative corticobasal syndrome. Methods We quantified 127 CSF proteins using the Nucleic acid Linked Immuno-Sandwich ",
+   "first_seen": "2026-12-15"
+  },
+  "https://doi.org/10.1093/brain/awag429": {
+   "title": "Five-year benefit of bilateral lenadogene nolparvovec gene therapy for Leber hereditary optic neuropathy",
+   "source": "Brain",
+   "published": "2026-12-14T14:21:19+00:00",
+   "summary": "Abstract Lenadogene nolparvovec is an AAV2-based gene therapy for patients with Leber hereditary optic neuropathy carrying the m.11778G&gt;A MT-ND4 variant. REFLECT (NCT03293524) is a randomized, double-masked, placebo-controlled phase-3 study designed to evaluate the efficacy and safety of lenadogene nolparvovec bilateral injections. The first-affected eye received lenadogene nolparvovec; the other eye was randomly injected with lenadogene nolparvovec or placebo. Final data at 5 years are presented. Forty-eight patients were treated bilaterally and 50 unilaterally. The mean improvement in best-corrected visual acuity from nadir to 5 years was -0.38 (+19 ETDRS letters) and -0.35 (+18 letters",
+   "first_seen": "2026-12-15"
+  },
+  "https://doi.org/10.1002/ana.78424": {
+   "title": "American Neurological Association Annual Meeting 2026",
+   "source": "Annals of Neurology",
+   "published": "2026-12-15T14:36:01+00:00",
+   "summary": "",
+   "first_seen": "2026-12-15"
+  },
+  "https://doi.org/10.1002/ana.78425": {
+   "title": "Patient with Very Late-Onset CLCN 2 -Related Leukodystrophy with Ataxia",
+   "source": "Annals of Neurology",
+   "published": "2026-12-15T14:30:08+00:00",
+   "summary": "",
+   "first_seen": "2026-12-15"
+  },
+  "https://doi.org/10.1016/j.neurobiolaging.2026.12.004": {
+   "title": "Corrigendum to “Predicted brain-regional gene expression patterns in individuals living with Alzheimer's disease” [Neurobiol. Aging 166C (2026) 11932]",
+   "source": "Neurobiology of Aging",
+   "published": "2026-12-15T22:01:35+00:00",
+   "summary": "",
+   "first_seen": "2026-12-15"
+  },
+  "https://doi.org/10.1186/s13195-026-02276-1": {
+   "title": "Utilizing a cell culture based novel cellular thermal shift assay to understand the isoform-dependent thermal stability of ApoE variants",
+   "source": "Alzheimer's Research & Therapy",
+   "published": "2026-12-15T17:08:16+00:00",
+   "summary": "Abstract Background Apolipoprotein E (ApoE) is the primary genetic risk modifier of late-onset Alzheimer’s disease, with the ε4 allele increasing risk up to 15-fold relative to ε3. ApoE4 exhibits reduced thermal stability compared to ApoE3, but prior characterisation has relied on purified recombinant protein. Methods We employed the cellular thermal shift assay (CETSA) on brain tissue from humanised APOE knock-in mice and post-mortem human brain and developed a bioluminescence-based thermal stability assay (BiTSA) using split-luciferase HiBiT tags in living cells. Results We confirm that ApoE4 exhibits significantly reduced thermal stability compared to ApoE3 in native tissue and that BiTSA",
+   "first_seen": "2026-12-15"
+  },
+  "https://elifesciences.org/articles/109286": {
+   "title": "Increased layer 5 Martinotti cell excitation reduces pyramidal cell population plasticity and improves learned motor execution",
+   "source": "eLife",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "During motor activity and motor learning, pyramidal cells (PCs) in the motor cortex receive inputs from local interneurons, as well as deeper structures. Layer 5 PCs in the primary motor cortex then feed commands to spinal circuits for motor execution. The genetic ablation of layer 5 Chrna2 (cholinergic receptor nicotinic alpha 2) Martinotti cells (MCs), which selectively target pyramidal tract PCs, resulted in disturbed fine motor functions. Using calcium imaging combined with chemogenetics in mice, we show that activation of layer 5 Chrna2 MCs during training increases PC tuning, changes temporal response patterns, and decreases assembly reconfiguration, without affecting motor learning su",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773423v1?rss=1": {
+   "title": "Multiomic profiling of ReNcell VM differentiation reveals regulatory genome remodeling and prioritizes candidate effector genes for neuropsychiatric and behavioral traits",
+   "source": "bioRxiv Genomics",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Genome-wide association studies (GWAS) have identified numerous loci associated with neuropsychiatric and behavioral traits, but the regulatory mechanisms and effector genes underlying these associations remain difficult to resolve. Here, we generated an integrated transcriptomic and regulatory genomic resource in ReNcell VM, an expandable human ventral midbrain neural progenitor line that differentiates into neurons with dopaminergic and GABAergic features. Using RNA-seq, ATAC-seq, and Hi-C, we characterized changes in gene expression, chromatin accessibility, and three-dimensional genome organization during neuronal differentiation. RNA-seq revealed a transition from proliferative progenit",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23629": {
+   "title": "DuET-MD: Training-Free Rare-Event Steering for Frozen Molecular Dynamics Surrogates",
+   "source": "arXiv cs.LG",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23629v1 Announce Type: new Abstract: Protein dynamics is central to understanding biological function, while atomistic molecular dynamics simulation is too costly to observe rare transitions across high free-energy barriers. Recent MD surrogates accelerate trajectory generation by learning ps-to-ns finite-lag transitions, but faster propagation alone does not solve rare-event sampling: their default rollouts remain dominated by common transitions, making rare conformational transitions difficult to observe. We introduce DuET-MD, a training-free inference-time framework for steering frozen iterative MD surrogates. DuET-MD couples two particle processes along distinct inference axes",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.24351": {
+   "title": "From Wasserstein Distances to Wasserstein Barycenters: Prediction-Space Ensembling in Set-Valued Knowledge Distillation",
+   "source": "arXiv cs.LG",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.24351v1 Announce Type: new Abstract: Distilling a model that predicts entire cell populations requires a student to reproduce a set of gene expression profiles. A common strategy is to refine the loss, on the premise that it compares the two sets too coarsely. Yet the primary score on our perturbation benchmark measures only the correlation of mean changes in expression. Variation across training runs accounts for an estimated quarter of the gap to perfect correlation. We therefore propose Distill, Then Average, which pools the predictions of students trained with the same moment matching loss and different random seeds. The pool shares its mean with the Wasserstein barycenter of ",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23001": {
+   "title": "An Adaptive EEG Learning Framework for Early Mild Cognitive Impairment Detection Using Knowledge Distillation",
+   "source": "arXiv cs.LG",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23001v1 Announce Type: cross Abstract: Early and accurate detection of Mild Cognitive Impairment and Dementia remains an open issue in electroencephalogram (EEG)-based decision support systems. In this article, the researchers introduced an end-to-end adaptive EEG classification framework that combines multi-branch feature learning with knowledge distillation to improve the accuracy of classifying Normal, Mild Cognitive Impairment (MCI), and Dementia. They developed the framework to learn EEG features from multichannel resting-state EEG signals. The researchers used the EEG signal with three branches: graph-based Chebyshev graph convolutional features, temporal convolutional featu",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23016": {
+   "title": "An Approach to Quantifying the Impact of Artificial Intelligence on the Sciences: Perspectives from Biomedicine",
+   "source": "arXiv cs.LG",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23016v1 Announce Type: cross Abstract: Machine learning (ML) is ubiquitous in biomedical science, yet prior evidence on its implementation relies almost entirely on manual systematic reviews that do not scale beyond a few hundred papers. We present a literature-scale audit using an LLM-based pipeline to screen 27,200 open-access biomedical papers from OpenAlex---11,736 classified as using ML---against failure modes from published leakage taxonomies. The pipeline incorporates a frequency-matched non-ML comparison arm, cross-model-family validation of classification labels, blind human review of a stratified validation set, and a sandboxed execution audit following every code-availa",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23428": {
+   "title": "Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials",
+   "source": "arXiv cs.LG",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23428v1 Announce Type: cross Abstract: Objective: To develop and evaluate an agentic AI framework for optimizing clinical trial eligibility by integrating protocol information, real-world feasibility, and treatment-outcome heterogeneity, using Alzheimer's disease trial NCT00428389 and Mayo Clinic data. Methods: We adapted the trial to longitudinal medication trajectories, defining donepezil-only, donepezil-to-rivastigmine switching, and rivastigmine-only cohorts. Criteria were classified as strict inclusion, strict exclusion, confounder, or operational/drop using protocol information, clinical knowledge, observability, and physician review. We assessed 25-week adverse events using",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23719": {
+   "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
+   "source": "arXiv cs.LG",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23719v1 Announce Type: cross Abstract: Discrete structural representations provide a crucial foundation for applying modern machine learning frameworks, including language modeling and large multimodal models to protein structures and their integration with sequences and functional annotations. Despite the central role of antibodies in therapeutic development, effective tokenization of antibody-antigen complex structures remains a challenging problem. In particular, accurately capturing binding sites is difficult due to their high sensitivity to local geometric and energetic perturbations. To address this challenge, we propose a structure tokenization method that preserves binding",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23740": {
+   "title": "Controlling False Discoveries via Auditing Scientific Agents",
+   "source": "arXiv cs.LG",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23740v1 Announce Type: cross Abstract: Scientific discovery agents can test hundreds of hypotheses on a single dataset, but the same agent typically decides what to report. We evaluate five agent systems in synthetic and semi-synthetic environments with known ground truth. Although the agents find many true candidates, 18-66% of their reported claims are false. To control false discoveries, we introduce Audited Discovery, an agent-agnostic protocol that separates exploration from reporting. The agent explores one portion of the data and registers candidate claims for an audit. The audit tests these candidates on data withheld from exploration and selects claims to report under fal",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.17759": {
+   "title": "Diagnosing and Mitigating Uneven Response-Space Recovery in Yeast Gene-Deletion Phenotype Prediction",
+   "source": "arXiv cs.LG",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.17759v2 Announce Type: replace Abstract: Predicting the condition-specific phenotypic effects of gene deletions in yeast is a central task in functional genomics for characterizing gene function and prioritizing unmeasured perturbations. However, these prediction tasks are commonly formulated as regression problems and optimized and evaluated using sample-averaged objectives and metrics. Such averaging can place greater emphasis on densely populated response regions while obscuring systematic prediction failures in sparsely observed but potentially informative portions of the response range. We study this problem across ten yeast phenotype datasets, multiple sequence-derived gene ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.14.773992v1?rss=1": {
+   "title": "Loss of Basal Body Function and Cilia Homeostasis in Acquired Respiratory Ciliopathies",
+   "source": "bioRxiv Cell Biology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Multiciliated cells (MCC) contain hundreds of motile cilia that generate fluid flow essential for airway, brain, and reproductive functions. The half-life of airway MCC is long, roughly 6-12 months, dictating the need for strict homeostatic programs to preserve cilia ultrastructure and motility. Importantly, loss of cilia maintenance resulting in short or absent cilia is observed in motile ciliopathy patients with acquired and genetic airways diseases. While mechanisms of cilia assembly are widely studied, the processes for cilia maintenance in mature MCC are unknown. Here, we define a key role for basal bodies (BB) in the regulation of cilia homeostasis. We show that loss of ciliary homeost",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.15.774089v1?rss=1": {
+   "title": "Ca2+ influx induces mitochondria-ER contact formation by MTCH1 to maintain Ca2+ homeostasis and cell viability",
+   "source": "bioRxiv Cell Biology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "The crosstalk between mitochondria and the endoplasmic reticulum (ER) through mitochondria-ER contact sites (MERCS) is essential for cellular functions including lipid metabolism and Ca2+ signaling, and its disruption has been implicated in several pathological conditions including neurodegeneration and cancer. However, the molecular mechanisms underlying their formation and dynamics are not fully understood. Here, we show that excessive Ca2+ influx into cytosol induces MERCS formation. Ca2+ entering the cytosol is rapidly incorporated by the ER, followed by a gradual increase in mitochondrial Ca2+. The Ca2+ transport from the ER to mitochondria via MERCS was critical for maintaining cytosol",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.09.772687v1?rss=1": {
+   "title": "Cysteine and Glycine Rich Protein 2 is a copper-binding regulator of myoblast proliferation and skeletal muscle regeneration",
+   "source": "bioRxiv Molecular Biology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Copper (Cu) is essential for skeletal muscle development, yet the mechanisms linking Cu availability to transcriptional regulation during myogenesis remain incompletely understood. Here, we identify cysteine- and glycine-rich protein 2 (CSRP2), a LIM-domain protein, as a high-affinity Cu-binding protein that binds gene regulatory sequences and regulates myoblast proliferation and differentiation. Recombinant human CSRP2 bound up to four Cu ions per monomer, with sub-femtomolar affinity for Cu+, and exhibited increased resistance to proteolysis upon metal binding. In murine primary myoblasts, mCSRP2 was predominantly nuclear and more abundant during proliferation than differentiation. CRISPR/",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.12.773547v1?rss=1": {
+   "title": "ANKRD17 mediates widespread nascent polypeptide-dependent mRNA decay (NPMD)",
+   "source": "bioRxiv Molecular Biology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Translation influences the decay of many mRNAs. For Fos, whose transcript has one of the shortest half-lives among mammalian mRNAs, this translation-dependent decay was previously attributed to a nucleotide-sequence determinant in its coding region. Here, we show that this determinant is instead encoded in the nascent polypeptide. A genome-wide CRISPR screen and biochemical capture of factors associated with the translating Fos mRNA reveal involvement of ANKRD17 in this decay pathway. This ankyrin-repeat protein, whose heterozygous loss causes Chopra-Amiel-Gordon syndrome, engages the FOS nascent polypeptide as it emerges from the ribosome and recruits the CCR4-NOT deadenylase complex to pro",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773667v1?rss=1": {
+   "title": "DBT kinase is acetylated and its interaction with HDAC6 regulates circadian rhythms",
+   "source": "bioRxiv Molecular Biology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "The circadian DBT kinase phosphorylates PER. One potential mechanism for DBT regulation is via post-translational modifications. In clock mutants pero and ClkJrk, a slow mobility form of DBT was detected. In wild type, this slow mobility DBT was detected at ZT13 when per transcription is peaking. The cytosolic HDAC6 deacetylase was identified by RNAi knock-down with tim-GAL4 as one which produces slower electrophoretic mobility of DBT and arrhythmic and long period flies. Acetylated DBT is detected in wild type, pero, ClkJrk and HDAC6 RNAi flies with anti-acetyl lysine antibodies. PER, DBT and the circadian neuropeptide PDF are expressed at low levels in the lateral neurons that produce acti",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.12.773549v1?rss=1": {
+   "title": "GPCR-GRK molecular glues for G protein-independent control of β-arrestin and receptor fate",
+   "source": "bioRxiv Molecular Biology",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "G protein-coupled receptors (GPCRs) activate both G proteins and {beta}-arrestins to mediate distinct effects. Selective pathway activation expected to produce more effective therapeutics. Ligand-induced {beta}-arrestin activation, however, is classically a consequence of G protein activation-dependent GPCR kinase 2/3 (GRK2/3) recruitment. Here, we overturn this model, showing that {beta}-arrestin activation can occur independent of G proteins via direct control of GPCR-GRK coupling. For the prototypical class A GPCR neurotensin receptor 1 (NTSR1), we find that the intracellular ligand SBI-553 stimulates receptor {beta}-arrestin recruitment, internalization, and degradation independent of G ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.09.772690v1?rss=1": {
+   "title": "DNA methylation landscape during tail regeneration in the garden slug Deroceras laeve",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "DNA methylation shapes cell identity during vertebrate development and regeneration, however its role in invertebrates is largely uncharacterized, particularly in Mollusca, a phylum with high regeneration capacity. We profiled the methylome of intact and regenerating tails of the slug Deroceras laeve by whole genome bisulfite sequencing, compared it with gene expression, and examined body wall methylation with PacBio long reads. It is remarkable that even in the absence of the DNMT3 gene, the de novo methyltransferase, D. laeve remodels its epigenome at thousands of positions enriched in exons and promoters, with more gains than losses. These changes do not track with the expression changes ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773759v1?rss=1": {
+   "title": "PertRake: Calibrated Poisson raking enables efficient single-cell perturbation prediction",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Predicting how individual cells respond to chemical perturbations is essential for studying drug mechanisms and untested contexts. Because single-cell sequencing is destructive, treated and control profiles are unpaired, sparse, and noisy, so single networks modeling population shifts and cell distributions simultaneously often trail simple baselines or distort count variance. Yet most chemical exposures remodel gene expression atop existing control co-expression, while population aggregation sharply reduces undersampling noise. Here we present PertRake, which decouples prediction through an explicit population target: a neural anchor predicts treated gene proportions, while a variational au",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773717v1?rss=1": {
+   "title": "RNA Zoo: a collection of AI models for RNA function prediction",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Task-specific RNA deep learning models predict translation, structure, splicing, and chemical modification of RNA from sequence, and RNA foundation models produce information-rich embeddings that can be used as features for many prediction tasks. Each model depends on its own environment, input format, weights, and license, making them hard to run, compare, or check. Here we present RNA Zoo, a Nextflow pipeline that packages 23 RNA deep learning models, 13 task-specific models and 10 foundation models, and allows running them from one interface in tailored containers on CPU or GPU. We used this framework to compare models for similar tasks and to interrogate what foundation-model embeddings ",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.13.773765v1?rss=1": {
+   "title": "Polynomial-time enumeration of Louvain clusterings across all resolution values in single-cell RNA sequencing",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "In single-cell RNA sequencing, researchers typically compare Louvain clusterings at a finite set of resolutions. Resolution selection is largely subjective, and finite sampling can miss better partitions. We present MML, which enumerates all final Louvain partitions across nonnegative resolutions. We prove that on Jaccard shared nearest-neighbor graphs with fixed neighborhood size and deterministic Louvain rules, MML requires polynomially many exact arithmetic operations. MML exactly optimizes any polynomial-time clustering criterion over these partitions without manual resolution tuning. Across 16 datasets, the relative performance of clustering criteria varied markedly with resolution rang",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.11.773398v1?rss=1": {
+   "title": "Ultra-short exon discovery reveals an overlooked layer of transcript diversity and complex RPS24 splicing",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Ultra-short exons are difficult to detect using standard RNA-seq pipelines and are poorly characterized. We developed a computational framework that combines a pseudogene-masked reference genome with a modified two-pass STAR alignment with an insertion-signature workflow to identify ultra-short exons. Within this framework, we implemented both annotation-assisted and annotation-independent approaches that detected candidate micro-exons through characteristic insertion signatures in read alignments and subsequent splice-junction validation. This genome-wide approach identified 21 high-confidence 3-nt micro-exons and 5 high-confidence 2-nt micro-exons. Application of this approach to ribosomal",
+   "first_seen": "2026-12-15"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.12.12.773500v1?rss=1": {
+   "title": "Acquisition-Robust Change Verification in Longitudinal Brain MRI Using Local Control-Ring Evidence",
+   "source": "bioRxiv Bioinformatics",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Background: Apparent interval changes on serial medical images often reflect acquisition differences rather than true biological progression, leaving local intensity shifts difficult to interpret even after spatial registration. Methods: We introduce DeltaAudit, a lightweight verification framework that combines subpixel translation alignment, background intensity normalization outside a supplied candidate mask, and local control-ring residual statistics within a regularized logistic classifier. We evaluated the method on 600 paired two-dimensional axial T2-FLAIR MRI regions curated from 100 patients in the multi-scanner MICCAI 2021 MSSEG-2 longitudinal cohort (180 held-out test pairs from u",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23625": {
+   "title": "Finding scientific opportunities for artificial intelligence",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23625v1 Announce Type: new Abstract: Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported proposals for AI addressed specific scientific subgo",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23640": {
+   "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23640v1 Announce Type: new Abstract: Biomedical AI agents solve research tasks through iterative reasoning, retrieval, tool use, and code execution, yet evaluation typically emphasizes final-answer accuracy rather than end-to-end resource use. We instrument the open-source Biomni framework and serialize visible trajectories as normalized, step-aligned traces of outcomes, tokens, rounds, model-call and execution time, and tool activity. We benchmark four reasoning-model conditions on Biomni Eval1-100 and CompBioBench-100. Eval1 accuracy ranges from 62% to 68% despite a 17-fold difference in mean main-model tokens, while CompBioBench shows wider variation in accuracy (39-78%), compl",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23698": {
+   "title": "R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23698v1 Announce Type: new Abstract: Reaction-to-enzyme design requires translating reaction knowledge into coordinated protein sequence and all-atom structure. We introduce R2E, a reaction-grounded co-design framework whose flow-matching model, R2E-Flow, jointly generates sequence, backbone, and side chains under explicit catalytic specifications. Agent-RAG compiles reaction mechanisms, three-dimensional intermediates, and retrieved evidence into catalytic roles, functional-atom contacts, geometric windows, and provenance. R2E-Flow encodes these requirements as structured conditioning and is trained with direct functional-atom supervision through a frozen all-atom decoder. R2E ch",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.23943": {
+   "title": "An AI scientist for verifiable wireless communications research",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23943v1 Announce Type: new Abstract: Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and verifiable results. Here we present WiScientist, a wireless AI scientist that autonomously identifies open problems in the literature, conducts studies, and produces manuscripts accompanied by code, numerical data, and verification records. WiScientist supports optimization-based system design and performance analysis using statistical channel models and site-specific ray tracing. It pairs an off-the-shelf large language model coding agent with an independent research harness comprising a research contract and",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.24873": {
+   "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.24873v1 Announce Type: new Abstract: Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep from its experience before knowing whether it was co",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2612.24852": {
+   "title": "FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.24852v1 Announce Type: cross Abstract: The increasing prevalence of neurodegenerative diseases and the aging population demand innovative solutions for continuous patient monitoring and remote healthcare. This paper presents a FIWARE-based Internet of Robotic Things (IoRT) platform designed to enhance real-time patient monitoring, system interoperability, and data security. The proposed architecture integrates wearable sensors, telepresence robotics, and gesture recognition technologies within a modular, scalable, and privacy-preserving framework. The system leverages edge computing and event-driven communication to minimize latency, optimize bandwidth usage, and ensure efficient ",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2601.04770": {
+   "title": "SciIF: Benchmarking Scientific Instruction Following Towards Rigorous Scientific Intelligence",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2601.04770v3 Announce Type: replace Abstract: As large language models (LLMs) transition from general knowledge retrieval to complex scientific discovery, their evaluation standards must also incorporate the rigorous norms of scientific inquiry. Existing benchmarks exhibit a critical blind spot: general instruction-following metrics focus on superficial formatting, while domain-specific scientific benchmarks assess only final-answer correctness, often rewarding models that arrive at the right result for the wrong reasons. To address this gap, we introduce scientific instruction following: the capability to solve problems while strictly adhering to the constraints that establish scienti",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2606.10298": {
+   "title": "From Context-Aware to Conflict-Aware: Generalizing Contrastive Decoding for Knowledge Conflict in LLMs",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2606.10298v2 Announce Type: replace Abstract: Conflicts between external context and parametric priors remain a central challenge for reliable generation in large language models. Existing contrastive decoding methods rely on context-aware amplification, magnifying context-induced logit shifts even when they favor an incorrect answer. We therefore recast decoding as conflict-aware authority allocation, using conflict signals to adjust the relative weights of the prior and context. We show that an affine combination of prior and context logits with weights $1-\\tau$ and $\\tau$ yields a power family. This family unifies existing contrastive decoding methods and separates into two regimes,",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2610.38882": {
+   "title": "Aligning Autoresearch: Co-Improvement between Agents and Humans",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2610.38882v2 Announce Type: replace Abstract: Autoresearch agents can now attempt long-horizon AI research end-to-end, i.e., self-improvement. However, best results are still obtained by research agents interacting with human researchers, and improving AI's ability to perform this co-research will only reinforce this effect---a process termed co-improvement (Weston and Foerster, 2025). Further, aligning with human expectations is likely a safer path for research agents, especially given recent agent reward hacking phenomena (OpenAI, 2026b). In this work we address these issues in four ways: (i) we empirically study the role of humans in directing autoresearch agents, focusing on the do",
+   "first_seen": "2026-12-15"
+  },
+  "https://arxiv.org/abs/2606.02080": {
+   "title": "Agentic-J: An AI Agent for Biological Microscopy Image Analysis",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2606.02080v2 Announce Type: replace-cross Abstract: Biological image analysis increasingly demands integration across heterogeneous tools, programming environments, and domain knowledge that few researchers can command simultaneously. We present Agentic-J, a containerised, multi-agent AI assistant, primarily for ImageJ/Fiji that enables biologists to specify analysis tasks in natural language, from nuclei segmentation and cell tracking to multi-condition quantification. The agent generates executable scripts organised into a documented project structure, so every analysis decision is traceable and the workflow can be reproduced or shared. The specialised sub-agents handle plugin manage",
+   "first_seen": "2026-12-15"
   }
  },
  "feed_status": {
-  "Nature Neuroscience": "0 new of 8",
-  "bioRxiv Neuroscience": "4 new of 30",
-  "medRxiv Neurology": "0 new of 30",
-  "arXiv q-bio.NC": "0 new of 20",
+  "Nature Neuroscience": "1 new of 8",
+  "bioRxiv Neuroscience": "30 new of 30",
+  "medRxiv Neurology": "19 new of 30",
+  "arXiv q-bio.NC": "9 new of 11",
   "Nature Medicine": "0 new of 8",
-  "Nature Genetics": "0 new of 8",
-  "Nature Aging": "0 new of 8",
-  "Nature Reviews Neuroscience": "0 new of 8",
+  "Nature Genetics": "1 new of 8",
+  "Nature Aging": "1 new of 8",
+  "Nature Reviews Neuroscience": "2 new of 8",
   "Nature Reviews Neurology": "0 new of 8",
   "Nature Methods": "0 new of 8",
   "Nature Biotechnology": "0 new of 8",
-  "Molecular Psychiatry": "0 new of 8",
+  "Molecular Psychiatry": "1 new of 8",
   "Nature Machine Intelligence": "0 new of 8",
   "Neuron": "0 new of 12",
   "Cell Stem Cell": "0 new of 12",
   "Stem Cell Reports": "0 new of 12",
-  "Alzheimer's & Dementia": "0 new of 2935",
+  "Alzheimer's & Dementia": "2 new of 2937",
   "Lancet Neurology": "0 new of 23",
-  "Acta Neuropathologica": "0 new of 1 (via Crossref)",
-  "Molecular Neurodegeneration": "0 new of 2 (via Crossref)",
-  "Brain": "0 new of 3 (via Crossref)",
+  "Acta Neuropathologica": "0 new of 100 (via Crossref)",
+  "Molecular Neurodegeneration": "2 new of 4 (via Crossref)",
+  "Brain": "1 new of 4 (via Crossref)",
   "JAMA Neurology": "0 new of 5 (via Crossref)",
-  "Annals of Neurology": "0 new of 100 (via Crossref)",
-  "Neurobiology of Aging": "0 new of 100 (via Crossref)",
-  "Alzheimer's Research & Therapy": "0 new of 5 (via Crossref)",
+  "Annals of Neurology": "2 new of 2 (via Crossref)",
+  "Neurobiology of Aging": "1 new of 1 (via Crossref)",
+  "Alzheimer's Research & Therapy": "1 new of 5 (via Crossref)",
   "Nature Reviews Drug Discovery": "0 new of 8",
   "Nature Biomedical Engineering": "0 new of 8",
-  "Molecular Therapy": "0 new of 2 (via Crossref)",
+  "Molecular Therapy": "0 new of 3 (via Crossref)",
   "Journal of Clinical Investigation": "0 new of 100 (via Crossref)",
-  "Cell Reports Medicine": "0 new of 100 (via Crossref)",
+  "Cell Reports Medicine": "0 new of 1 (via Crossref)",
   "Nature": "0 new of 75",
   "Nature Communications": "0 new of 8",
   "Scientific Reports (Neuroscience)": "0 new of 30",
-  "eLife": "0 new of 50",
-  "bioRxiv Genomics": "0 new of 30",
-  "arXiv q-bio.GN": "0 new of 7",
-  "arXiv q-bio.QM": "0 new of 10",
-  "arXiv cs.LG": "17 new of 836",
+  "eLife": "1 new of 100",
+  "bioRxiv Genomics": "1 new of 30",
+  "arXiv q-bio.GN": "0 new of 2",
+  "arXiv q-bio.QM": "1 new of 7",
+  "arXiv cs.LG": "16 new of 389",
   "Science": "0 new of 42",
   "Science Translational Medicine": "0 new of 6",
   "Cell": "0 new of 22",
   "Cell Reports": "0 new of 1",
-  "bioRxiv Genetics": "1 new of 30",
-  "bioRxiv Cell Biology": "0 new of 30",
-  "bioRxiv Molecular Biology": "0 new of 30",
-  "bioRxiv Bioinformatics": "3 new of 30",
-  "arXiv cs.AI": "8 new of 751",
-  "arXiv stat.ML": "1 new of 120",
+  "bioRxiv Genetics": "0 new of 30",
+  "bioRxiv Cell Biology": "5 new of 30",
+  "bioRxiv Molecular Biology": "5 new of 30",
+  "bioRxiv Bioinformatics": "6 new of 30",
+  "arXiv cs.AI": "16 new of 453",
+  "arXiv stat.ML": "0 new of 62",
   "American Journal of Human Genetics": "0 new of 9",
   "Cell Genomics": "0 new of 12",
   "Genome Research": "0 new of 3 (via Crossref)",
-  "Genome Biology": "0 new of 2 (via Crossref)"
+  "Genome Biology": "0 new of 4 (via Crossref)"
  },
- "updated": "Tue Dec 15, 2:56 AM PST"
+ "updated": "Tue Dec 15, 10:02 PM PST"
 }
