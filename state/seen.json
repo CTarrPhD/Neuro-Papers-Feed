@@ -42927,8 +42927,8 @@
  },
  "feed_status": {
   "Nature Neuroscience": "0 new of 8",
-  "bioRxiv Neuroscience": "9 new of 30",
-  "medRxiv Neurology": "6 new of 30",
+  "bioRxiv Neuroscience": "0 new of 30",
+  "medRxiv Neurology": "0 new of 30",
   "arXiv q-bio.NC": "no entries (HTTP 200)",
   "Nature Medicine": "0 new of 8",
   "Nature Genetics": "0 new of 8",
@@ -42942,7 +42942,7 @@
   "Neuron": "0 new of 12",
   "Cell Stem Cell": "0 new of 12",
   "Stem Cell Reports": "0 new of 12",
-  "Alzheimer's & Dementia": "1280 new of 5058",
+  "Alzheimer's & Dementia": "0 new of 5058",
   "Lancet Neurology": "0 new of 30",
   "Acta Neuropathologica": "0 new of 100 (via Crossref)",
   "Molecular Neurodegeneration": "0 new of 2 (via Crossref)",
@@ -42950,7 +42950,7 @@
   "JAMA Neurology": "0 new of 100 (via Crossref)",
   "Annals of Neurology": "0 new of 1 (via Crossref)",
   "Neurobiology of Aging": "0 new of 2 (via Crossref)",
-  "Alzheimer's Research & Therapy": "1 new of 4 (via Crossref)",
+  "Alzheimer's Research & Therapy": "0 new of 4 (via Crossref)",
   "Nature Reviews Drug Discovery": "0 new of 8",
   "Nature Biomedical Engineering": "0 new of 8",
   "Molecular Therapy": "0 new of 4 (via Crossref)",
@@ -42958,8 +42958,8 @@
   "Cell Reports Medicine": "0 new of 7 (via Crossref)",
   "Nature": "0 new of 75",
   "Nature Communications": "0 new of 8",
-  "Scientific Reports (Neuroscience)": "3 new of 30",
-  "eLife": "0 new of 50",
+  "Scientific Reports (Neuroscience)": "0 new of 30",
+  "eLife": "0 new of 100",
   "bioRxiv Genomics": "0 new of 30",
   "arXiv q-bio.GN": "no entries (HTTP 200)",
   "arXiv q-bio.QM": "no entries (HTTP 200)",
@@ -42971,7 +42971,7 @@
   "bioRxiv Genetics": "2 new of 30",
   "bioRxiv Cell Biology": "2 new of 30",
   "bioRxiv Molecular Biology": "0 new of 30",
-  "bioRxiv Bioinformatics": "3 new of 30",
+  "bioRxiv Bioinformatics": "1 new of 30",
   "arXiv cs.AI": "no entries (HTTP 200)",
   "arXiv stat.ML": "no entries (HTTP 200)",
   "American Journal of Human Genetics": "0 new of 9",
@@ -42979,5 +42979,5 @@
   "Genome Research": "0 new of 2 (via Crossref)",
   "Genome Biology": "0 new of 4 (via Crossref)"
  },
- "updated": "Sat Dec 19, 9:13 AM PST"
+ "updated": "Sat Dec 19, 9:47 AM PST"
 }
