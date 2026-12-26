@@ -51383,8 +51383,8 @@
  },
  "feed_status": {
   "Nature Neuroscience": "0 new of 100 (via Crossref)",
-  "bioRxiv Neuroscience": "17 new of 30",
-  "medRxiv Neurology": "1 new of 30",
+  "bioRxiv Neuroscience": "0 new of 30",
+  "medRxiv Neurology": "0 new of 30",
   "arXiv q-bio.NC": "no entries (HTTP 200)",
   "Nature Medicine": "0 new of 100 (via Crossref)",
   "Nature Genetics": "0 new of 100 (via Crossref)",
@@ -51402,10 +51402,10 @@
   "Lancet Neurology": "0 new of 30",
   "Acta Neuropathologica": "0 new of 100 (via Crossref)",
   "Molecular Neurodegeneration": "0 new of 100 (via Crossref)",
-  "Brain": "2 new of 3 (via Crossref)",
+  "Brain": "0 new of 3 (via Crossref)",
   "JAMA Neurology": "0 new of 100 (via Crossref)",
   "Annals of Neurology": "0 new of 2 (via Crossref)",
-  "Neurobiology of Aging": "1 new of 1 (via Crossref)",
+  "Neurobiology of Aging": "0 new of 1 (via Crossref)",
   "Alzheimer's Research & Therapy": "0 new of 100 (via Crossref)",
   "Nature Reviews Drug Discovery": "0 new of 100 (via Crossref)",
   "Nature Biomedical Engineering": "0 new of 100 (via Crossref)",
@@ -51425,7 +51425,7 @@
   "Cell": "0 new of 30",
   "Cell Reports": "0 new of 59",
   "bioRxiv Genetics": "0 new of 30",
-  "bioRxiv Cell Biology": "2 new of 30",
+  "bioRxiv Cell Biology": "1 new of 30",
   "bioRxiv Molecular Biology": "1 new of 30",
   "bioRxiv Bioinformatics": "0 new of 30",
   "arXiv cs.AI": "no entries (HTTP 200)",
@@ -51435,5 +51435,5 @@
   "Genome Research": "0 new of 100 (via Crossref)",
   "Genome Biology": "0 new of 100 (via Crossref)"
  },
- "updated": "Sat Dec 26, 9:46 AM PST"
+ "updated": "Sat Dec 26, 10:16 AM PST"
 }
