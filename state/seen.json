@@ -51425,8 +51425,8 @@
  },
  "feed_status": {
   "Nature Neuroscience": "0 new of 100 (via Crossref)",
-  "bioRxiv Neuroscience": "11 new of 30",
-  "medRxiv Neurology": "4 new of 30",
+  "bioRxiv Neuroscience": "0 new of 30",
+  "medRxiv Neurology": "0 new of 30",
   "arXiv q-bio.NC": "no entries (HTTP 200)",
   "Nature Medicine": "0 new of 100 (via Crossref)",
   "Nature Genetics": "0 new of 100 (via Crossref)",
@@ -51458,7 +51458,7 @@
   "Nature Communications": "0 new of 100 (via Crossref)",
   "Scientific Reports (Neuroscience)": "0 new of 3 (via Crossref)",
   "eLife": "0 new of 100",
-  "bioRxiv Genomics": "1 new of 30",
+  "bioRxiv Genomics": "0 new of 30",
   "arXiv q-bio.GN": "no entries (HTTP 200)",
   "arXiv q-bio.QM": "no entries (HTTP 200)",
   "arXiv cs.LG": "no entries (HTTP 200)",
@@ -51469,7 +51469,7 @@
   "bioRxiv Genetics": "0 new of 30",
   "bioRxiv Cell Biology": "1 new of 30",
   "bioRxiv Molecular Biology": "1 new of 30",
-  "bioRxiv Bioinformatics": "1 new of 30",
+  "bioRxiv Bioinformatics": "0 new of 30",
   "arXiv cs.AI": "no entries (HTTP 200)",
   "arXiv stat.ML": "no entries (HTTP 200)",
   "American Journal of Human Genetics": "0 new of 9",
@@ -51477,5 +51477,5 @@
   "Genome Research": "0 new of 100 (via Crossref)",
   "Genome Biology": "0 new of 100 (via Crossref)"
  },
- "updated": "Sun Dec 27, 10:10 AM PST"
+ "updated": "Sun Dec 27, 10:32 AM PST"
 }
