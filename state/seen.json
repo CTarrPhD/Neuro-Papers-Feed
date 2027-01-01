@@ -37911,13 +37911,160 @@
    "published": "2027-01-01T05:00:00+00:00",
    "summary": "arXiv:2604.06177v2 Announce Type: replace-cross Abstract: Specialized web tasks in finance, biomedicine, and pharmaceuticals remain challenging due to missing domain priors: queries drift, evidence is noisy, and reasoning is brittle. We present WebExpert, a domain-aware web agent featuring: (i) sentence-level experience retrieval with topic merging and rule distillation, (ii) schema-light facet induction that bootstraps time/region/policy/industry facets from weak supervision instead of static hand-written lexicons, and (iii) preference-optimized planning that jointly improves query planning and retrieval via pairwise preference learning alongside a coverage-aware objective. At inference, a ",
    "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00442-4/fulltext?rss=yes": {
+   "title": "[Editorial] A balancing act for amyotrophic lateral sclerosis research",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "The Accelerating Access to Critical Therapies for ALS Reauthorization Act was signed into US law on Nov 3, 2026. The new Act reauthorises and amends programmes to support research and development of therapies for amyotrophic lateral sclerosis (ALS) and other rare neurodegenerative diseases in the USA. This renewed, bipartisan commitment has been welcomed by many researchers and patient groups. Funders and researchers must now ensure that this opportunity translates into advances in understanding of ALS and real benefits for patients.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00411-4/fulltext?rss=yes": {
+   "title": "[2026 Round-up] Stroke research in 2026: advances in thrombectomy, thrombolysis, and secondary prevention",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "Research advances in 2026 have led to the expansion of the boundaries of eligibility for endovascular thrombectomy to patients with extensive ischaemic injury, patients who are mildly affected (National Institutes of Health Stroke Scale [NIHSS] score 0–5), and patients presenting beyond 24 h after symptom onset. Furthermore, evidence has indicated which patients might benefit from endovascular thrombectomy for distal occlusions, clarity has been provided for the role of intravenous thrombolysis in extended time windows and before endovascular thrombectomy, and a new class of secondary prevention medications has emerged.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00440-0/fulltext?rss=yes": {
+   "title": "[2026 Round-up] Advances and challenges in dementia research and care in 2026",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "In 2026, dementia care and research advanced rapidly, with increasing attention to the use of Alzheimer's disease biomarkers in routine clinical care.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00436-9/fulltext?rss=yes": {
+   "title": "[2026 Round-up] Traumatic brain injury in 2026: shifting focus from acute injury to the continuum of care",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "In 2026, traumatic brain injury (TBI) was confirmed as a growing global public health issue, with increasing evidence emphasising the need for prioritisation of TBI in health policy and the development of a World Health Assembly resolution to recognise it as a chronic and notifiable disease.1 The clinical, biomarker, imaging, and modifiers (CBI-M) framework published this year supports these notions, acknowledging the role of contextual factors in patient outcome.2 Building on advances from previous years, where the chronicity of TBI was shown by the presence of brain injury biomarkers and structural changes on brain imaging long after the acute injury, its chronic sequelae and the need for ",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00435-7/fulltext?rss=yes": {
+   "title": "[2026 Round-up] Epilepsy research in 2026: advances in aetiology, precision medicine, and artificial intelligence",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "The year 2026 has marked a paradigm shift in epilepsy therapy from one-size-fits-all antiseizure medications to precision therapies targeting specific disease mechanisms. Several developments have signalled an era of preventive, predictive, personalised, and participatory medicine (referred to as 4P medicine): the recognition of aetiology, mainly genetic, as a powerful driver of epilepsy science; the acceleration of genetic and small-molecule therapies and artificial intelligence (AI) tools; and, above all, the involvement of patient advocacy in approaches to care and cure.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00450-3/fulltext?rss=yes": {
+   "title": "[2026 Round-up] Movement disorders in 2026: in transition towards personalised medicine",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "The transition from clinically defined disease towards biologically informed diagnosis and treatment progressed in 2026. Although α-synuclein seed amplification assays (SAA) are sensitive markers of synucleinopathy, recent studies highlight a complex reality: clinical syndromes cannot be uniquely identified by single biomarkers and, in most patients, copathology might be the rule rather than the exception. Multiple biomarkers might be therefore needed to characterise individuals with neurodegenerative parkinsonism.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00430-8/fulltext?rss=yes": {
+   "title": "[2026 Round-up] Multiple sclerosis in 2026: advances in biology and therapy",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "Substantial changes in the treatment and understanding of multiple sclerosis in the past decade have enabled clearer recognition of the greatest unmet needs and key crossroads faced by the community. 2026 has provided further insights into how to chart the path forwards, with renewed hope in drug development and for personalised medicine, a roadmap for devising a new biologically based framework for multiple sclerosis course descriptors, and important new data linking Epstein–Barr virus (EBV) and multiple sclerosis pathophysiology.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00438-2/fulltext?rss=yes": {
+   "title": "[2026 Round-up] Neuromuscular disorders: benefits and limits of gene therapy",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "A short time ago, gene therapy for adult-onset neuromuscular disorders would have been controversial and considered unproven. With successes such as approval of tofersen for people with amyotrophic lateral sclerosis associated with mutations in SOD1, this position has changed and a wide range of treatments and therapeutic approaches for neuromuscular disorders are moving towards the clinic. Since the advent of next-generation sequencing, we have a better understanding of the genetic basis of neuromuscular disorders; this means that, once robust protocols have been established for delivery of gene therapy to the relevant cell types, a pipeline of effective therapies is likely to follow.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00434-5/fulltext?rss=yes": {
+   "title": "[2026 Round-up] Sleep research in 2026: implications for clinical practice",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "Sleep research in 2026 offered advances that could have direct effects on patient care and set the stage for future changes to clinical practice. In two phase 3 randomised controlled trials (RCTs), 273 older adolescents and adults with narcolepsy type 1 were randomised to receive either oveporexton, a first-in-class orexin receptor-2 agonist, or placebo for 12 weeks.1 Compared with placebo, oveporexton resulted in robust improvements in objective sleepiness (maintenance of wakefulness increased by 14·3–19·8 min with oveporexton but decreased by 0·4–0·8 min with placebo), self-reported sleepiness (Epworth sleepiness scores decreased by 9·7–11·8 points with oveporexton vs 1·5–1·7 points with p",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00449-7/fulltext?rss=yes": {
+   "title": "[2026 Round-up] Neurological infections in 2026: the limits of uniform adjunctive immunotherapy",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "Neurological infections remain a leading cause of death and disability worldwide. The most informative advances of 2026 concerned not new antimicrobials, but the question of whether, and in whom, the host inflammatory response should be suppressed. Adjunctive corticosteroids are recommended in several CNS infections, based on trials that showed modest and heterogeneous survival benefit. In other infections, corticosteroids have been given empirically, on the reasoning that the host inflammatory response, rather than the pathogen itself, drives much of the tissue injury that determines outcome.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00439-4/fulltext?rss=yes": {
+   "title": "[2026 Round-up] Neuroscience in 2026: the advances to watch",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "During 2026, substantial advances have been achieved in diverse fields encompassed by neuroscience. For the sake of space, only a few will be commented on here. A long-term, sustained challenge in neuroscience has been the resolution at the synaptic level of the circuits that support behaviour, in the hope that connectomics could move from wiring maps towards mechanistic explanations of behaviour. This year's Nobel Prize in Physiology or Medicine, awarded to researchers whose work led to the discovery of optogenetics, recognised how this technique has revolutionised our understanding of the synaptic basis of behaviour by enabling the precise, causal manipulation of defined neuronal populatio",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00441-2/fulltext?rss=yes": {
+   "title": "[Correspondence] Epilepsy prevention: the missing dimension of global epilepsy care",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "We highly appreciate your recent Editorial entitled Epilepsy care must look beyond seizure control.1 The Editorial highlights the need for equitable access to epilepsy diagnosis and treatment, reducing stigma and discrimination, improving safety, and integrating psychiatric and reproductive health care, however, we believe that epilepsy prevention deserves greater attention.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00401-1/fulltext?rss=yes": {
+   "title": "[Correspondence] Intensive task-specific training after recent spinal cord injury",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "We read with interest the Article by Glinsky and colleagues,1 reporting a pragmatic, randomised trial of intensive task-specific training in people with subacute spinal cord injury (SCI). We do not dispute the conduct of the trial or its primary finding, but we are concerned that two aspects of its conclusions might be misread: the intervention tested as intensive task-specific training, and findings from preclinical literature cited in the Article.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00402-3/fulltext?rss=yes": {
+   "title": "[Correspondence] Intensive task-specific training after recent spinal cord injury – Authors' reply",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "We thank Karim Fouad and colleagues for their interest in our SCI-MT trial.1 They raise three issues.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00454-0/fulltext?rss=yes": {
+   "title": "[Correspondence] Visual snow syndrome in the art of Yayoi Kusama",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "Yayoi Kusama (Japan, 1929–2026) was one of the most influential avant-garde artists of the modern era. Her world of polka dots, mirrored rooms, and immersive installations has mesmerised generations of art lovers worldwide, and dots have been her hallmark since the start of her career. If Kusama's art is a direct channel into her perception of reality, it shows striking similarities with the recently defined neurological condition visual snow syndrome.1",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00443-6/fulltext?rss=yes": {
+   "title": "[In Context] Nadine Attal: pioneer in neuropathic pain care",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "Pain researcher Nadine Attal describes herself as an extrovert who is meticulous and “a little bit obsessive”. She also works quickly. “When I was a resident, they used to call me ‘Speedy Nadine’. That's the way I am”, she reveals. Her career, however, began at a time when pain was poorly recognised as a field of clinical and academic medicine. Attal helped raise the profile of the specialty and is now a leader in pain research whose work has improved the diagnosis and treatment of neuropathic pain.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00453-9/fulltext?rss=yes": {
+   "title": "[In Context] Guidetti, a pioneer of Italian neurosurgery",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "Beniamino Guidetti was born on Mar 14, 1918, in Frattamaggiore, near Naples, Italy. After graduating from the University of Naples Medical School in 1942, he trained at the Karolinska Institute in Stockholm, Sweden, under Herbert Olivecrona. Over 3 years, Guidetti acquired expertise in the diagnosis and treatment of brain tumours, cerebral aneurysms, and arteriovenous malformations. Back in Italy, he practised general and emergency surgery at the Pellegrini Hospital in Naples. In 1950, he moved to the USA, where he worked in neurosurgical units, first at the Lahey Clinic in Boston and then at Temple University Hospital in Philadelphia.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00444-8/fulltext?rss=yes": {
+   "title": "[In Context] Nirosen Vijiaratnam",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "Nirosen Vijiaratnam leads the Monash Health Movement Disorders Service and is an honorary senior lecturer at Monash University, in Melbourne, Australia. He trained as a neurologist in Melbourne before completing fellowships at the Royal Free Hospital and Queen Square in London, UK, and a PhD at University College London. As a National Health and Medical Research Council investigator, he leads clinical trials and other biomarker studies.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00445-X/fulltext?rss=yes": {
+   "title": "[In Context] The evolving role of brain banks for movement disorders",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "Few disciplines have been shaped by clinicopathological correlation as profoundly as neurology. For much of its history, neurological diagnosis began at the bedside but was ultimately resolved at post-mortem examination. Relating a clinical syndrome to the distribution and nature of pathology in the human brain established many disease entities that remain central to neurological practice. Brain banks formalised and preserved this tradition, connecting donated tissue with clinical presentation, disease course and, increasingly, neuroimaging, genetics, and molecular biomarkers.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00455-2/fulltext?rss=yes": {
+   "title": "[In Context] Alzheimer's disease prevention: planning for success",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "An estimated 60 million people have symptomatic Alzheimer's disease (AD), and several times that number are incubating it without knowing. Four decades of research have defined the brain lesions, mapped their sequence of development, identified causative genes, and produced diagnostic tools (appendix). They have also produced the first treatments that clear the lesions and slow cognitive decline. Two large secondary prevention trials of amyloid immunotherapy will conclude in 2027 and 2028, and they might show that AD symptoms can be prevented.",
+   "first_seen": "2027-01-01"
+  },
+  "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00447-3/fulltext?rss=yes": {
+   "title": "[In Context] Academics take to the stage at the Edinburgh Festival Fringe",
+   "source": "Lancet Neurology",
+   "published": "2027-01-01T00:00:00+00:00",
+   "summary": "Each Summer, scientists from Scotland's universities take to the stage at the Edinburgh Festival Fringe, the world's largest arts festival, to speak about their research. Yet these are no ordinary public lectures; The Provocateurs series, known previously as The Cabaret of Dangerous Ideas (CODI), presents its talks in the style of stand-up comedy routines, with lots of light-hearted jokes and then questions from the audience after each talk. Alan Gow, a professor of psychology at Heriot-Watt University, in Edinburgh, UK, is an adept performer, having appeared previously at the Fringe, including 2019’s This Show Will Make You Sharper! as part of CODI.",
+   "first_seen": "2027-01-01"
   }
  },
  "feed_status": {
-  "Nature Neuroscience": "1 new of 8",
+  "Nature Neuroscience": "0 new of 8",
   "bioRxiv Neuroscience": "0 new of 30",
   "medRxiv Neurology": "0 new of 30",
-  "arXiv q-bio.NC": "5 new of 5",
+  "arXiv q-bio.NC": "0 new of 5",
   "Nature Medicine": "0 new of 8",
   "Nature Genetics": "0 new of 8",
   "Nature Aging": "0 new of 8",
@@ -37931,7 +38078,7 @@
   "Cell Stem Cell": "0 new of 12",
   "Stem Cell Reports": "0 new of 12",
   "Alzheimer's & Dementia": "0 new of 7455",
-  "Lancet Neurology": "0 new of 30",
+  "Lancet Neurology": "21 new of 30",
   "Acta Neuropathologica": "0 new of 100 (via Crossref)",
   "Molecular Neurodegeneration": "0 new of 100 (via Crossref)",
   "Brain": "0 new of 100 (via Crossref)",
@@ -37947,11 +38094,11 @@
   "Nature": "0 new of 75",
   "Nature Communications": "0 new of 8",
   "Scientific Reports (Neuroscience)": "0 new of 30",
-  "eLife": "0 new of 100",
+  "eLife": "0 new of 50",
   "bioRxiv Genomics": "0 new of 30",
   "arXiv q-bio.GN": "0 new of 3",
-  "arXiv q-bio.QM": "2 new of 10",
-  "arXiv cs.LG": "11 new of 415",
+  "arXiv q-bio.QM": "0 new of 10",
+  "arXiv cs.LG": "6 new of 415",
   "Science": "0 new of 43",
   "Science Translational Medicine": "0 new of 10",
   "Cell": "0 new of 30",
@@ -37960,12 +38107,12 @@
   "bioRxiv Cell Biology": "2 new of 30",
   "bioRxiv Molecular Biology": "1 new of 30",
   "bioRxiv Bioinformatics": "0 new of 30",
-  "arXiv cs.AI": "10 new of 334",
+  "arXiv cs.AI": "3 new of 334",
   "arXiv stat.ML": "0 new of 63",
   "American Journal of Human Genetics": "0 new of 9",
   "Cell Genomics": "0 new of 12",
   "Genome Research": "0 new of 2 (via Crossref)",
   "Genome Biology": "0 new of 100 (via Crossref)"
  },
- "updated": "Fri Jan 1, 12:13 PM PST"
+ "updated": "Fri Jan 1, 12:57 PM PST"
 }
